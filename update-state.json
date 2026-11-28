@@ -1,8 +1,8 @@
 {
   "lastBundle": {
-    "file": "/static/js/welxxc.main.ffac0572.js",
-    "url": "https://bloxd.io/static/js/welxxc.main.ffac0572.js",
-    "sha256": "59b1414de1fb41e6498640a5f066a269b546d7ae8c867be3a768ab67d0b2cc29"
+    "file": "/static/js/2ftl9.main.b431fc5e.js",
+    "url": "https://bloxd.io/static/js/2ftl9.main.b431fc5e.js",
+    "sha256": "70381a4718f6de2330a5a1c8dd762520e3eea989462b452c9b9dcc679cf47b4a"
   },
   "lastDiff": {
     "firstRun": false,
@@ -13,5 +13,5 @@
     "idChanged": 0,
     "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-11-28T12:24:21.236Z"
+  "lastRunAt": "2026-11-28T17:00:13.905Z"
 }
