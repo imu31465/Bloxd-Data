@@ -2,12 +2,33 @@
   "id": 8562,
   "name": "Placed Water|Flow2",
   "kind": "block",
-  "textureInfo": [
-    0.42,
-    0.56,
-    0.86,
-    0.9
-  ],
+  "textureInfo": {
+    "colour": [
+      0.42,
+      0.56,
+      0.86,
+      0.9
+    ],
+    "animTextures": [
+      "flowing_water0",
+      "flowing_water0~flowing_water1~50",
+      "flowing_water1",
+      "flowing_water1~flowing_water2~50",
+      "flowing_water2",
+      "flowing_water2~flowing_water3~50",
+      "flowing_water3",
+      "flowing_water3~flowing_water4~50",
+      "flowing_water4",
+      "flowing_water4~flowing_water5~50",
+      "flowing_water5",
+      "flowing_water5~flowing_water6~50",
+      "flowing_water6",
+      "flowing_water6~flowing_water7~50",
+      "flowing_water7",
+      "flowing_water7~flowing_water0~50"
+    ],
+    "animationInterval": 150
+  },
   "vK": true,
   "drops": null,
   "harvestType": "rock",
@@ -17,5 +38,23 @@
     "rootName": "Placed Water",
     "rootId": 8559,
     "metaStr": "Flow2"
-  }
+  },
+  "atlasIdx": [
+    74,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531
+  ]
 }
