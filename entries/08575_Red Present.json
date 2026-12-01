@@ -1,0 +1,26 @@
+{
+  "id": 8575,
+  "name": "Red Present",
+  "kind": "block",
+  "displayName": {
+    "key": "item:redPresent",
+    "text": "Red Present"
+  },
+  "textureInfo": "red_present_top",
+  "ttb": 600,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "cloth",
+    "place": "cloth"
+  },
+  "model": "CustomModel",
+  "modelScale": 8,
+  "blockModel": "Red Present",
+  "blockModelItem": true,
+  "heldItemScale": 4,
+  "itemTexture": "red_present",
+  "customModelInfo": {
+    "yOffset": -0.5
+  },
+  "stackable": true
+}

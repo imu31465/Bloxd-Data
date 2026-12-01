@@ -1,0 +1,26 @@
+{
+  "id": 8577,
+  "name": "Blue Present",
+  "kind": "block",
+  "displayName": {
+    "key": "item:bluePresent",
+    "text": "Blue Present"
+  },
+  "textureInfo": "blue_present_top",
+  "ttb": 600,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "cloth",
+    "place": "cloth"
+  },
+  "model": "CustomModel",
+  "modelScale": 8,
+  "blockModel": "Blue Present",
+  "blockModelItem": true,
+  "heldItemScale": 4,
+  "itemTexture": "blue_present",
+  "customModelInfo": {
+    "yOffset": -0.5
+  },
+  "stackable": true
+}

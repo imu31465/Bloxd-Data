@@ -1,0 +1,15 @@
+{
+  "id": 9456,
+  "name": "Caught Mob Tiki_Terror Titan",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_tiki_terror_titan",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Tiki_Terror Titan",
+    "rootId": 9456,
+    "caughtMobType": "Tiki Terror"
+  }
+}

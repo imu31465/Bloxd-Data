@@ -1,0 +1,19 @@
+{
+  "id": 10027,
+  "name": "Sky Pack",
+  "kind": "item",
+  "displayName": {
+    "key": "item:skyPack",
+    "text": "Sky Pack"
+  },
+  "description": {
+    "key": "item:skyPackDescription",
+    "text": "Tap to boost up. 20 charges; Charging Pad or Voltite Cells refill it. Made at the Tool Bench."
+  },
+  "type": "Item",
+  "textureInfo": "sky_pack",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "showInCreativeInven": false
+}

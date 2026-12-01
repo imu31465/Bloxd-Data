@@ -1,0 +1,30 @@
+{
+  "id": 8998,
+  "name": "Instant Healing Potion",
+  "kind": "item",
+  "displayName": {
+    "key": "item:instantHealingPotion",
+    "text": "Instant Healing Potion"
+  },
+  "description": {
+    "key": "item:instantHealingPotionDescription",
+    "text": "Temporarily increases health regeneration"
+  },
+  "type": "Chargeable",
+  "textureInfo": "heal_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "eatable": true,
+  "chargeSound": "drink",
+  "afterEatenItem": "Empty Bottle",
+  "stackable": false,
+  "chargeStages": 1,
+  "chargeTime": 1600,
+  "rootMetaDesc": "Instant Healing Potion|meta|charging1",
+  "meta": {
+    "rootName": "Instant Healing Potion",
+    "rootId": 8998,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

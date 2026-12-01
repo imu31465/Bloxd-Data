@@ -1,0 +1,15 @@
+{
+  "id": 9394,
+  "name": "Caught Mob Slime Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_slime_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Slime Default",
+    "rootId": 9394,
+    "caughtMobType": "Slime"
+  }
+}

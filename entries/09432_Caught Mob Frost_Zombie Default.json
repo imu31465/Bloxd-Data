@@ -1,0 +1,15 @@
+{
+  "id": 9432,
+  "name": "Caught Mob Frost_Zombie Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_frost_zombie_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Frost_Zombie Default",
+    "rootId": 9432,
+    "caughtMobType": "Frost Zombie"
+  }
+}

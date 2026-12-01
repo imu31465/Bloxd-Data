@@ -1,0 +1,22 @@
+{
+  "id": 8580,
+  "name": "Stone Pickaxe",
+  "kind": "item",
+  "displayName": {
+    "key": "item:stonePickaxe",
+    "text": "Stone Pickaxe"
+  },
+  "description": {
+    "key": "item:pickaxeDescription",
+    "text": "Mines stone"
+  },
+  "type": "Tool",
+  "textureInfo": "stone_pickaxe",
+  "weight": 1,
+  "heldItemScale": 1,
+  "damage": 22,
+  "stackable": false,
+  "harvests": "rock",
+  "multiplier": 3.5,
+  "level": 2
+}

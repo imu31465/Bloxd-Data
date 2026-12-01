@@ -1,0 +1,22 @@
+{
+  "id": 8590,
+  "name": "Diamond Axe",
+  "kind": "item",
+  "displayName": {
+    "key": "item:diamondAxe",
+    "text": "Diamond Axe"
+  },
+  "description": {
+    "key": "item:axeDescription",
+    "text": "Chops wood"
+  },
+  "type": "Tool",
+  "textureInfo": "diamond_axe",
+  "weight": 1,
+  "heldItemScale": 1,
+  "damage": 36,
+  "stackable": false,
+  "harvests": "wood",
+  "multiplier": 8,
+  "level": 5
+}

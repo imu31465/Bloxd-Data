@@ -1,0 +1,11 @@
+{
+  "id": 8755,
+  "name": "INTERNAL_MESH_Iron Hang Glider",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "hang_glider_iron",
+  "heldItemGlb": "Iron Hang Glider",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

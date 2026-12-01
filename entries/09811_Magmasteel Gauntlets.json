@@ -1,0 +1,15 @@
+{
+  "id": 9811,
+  "name": "Magmasteel Gauntlets",
+  "kind": "item",
+  "displayName": {
+    "text": "Magmasteel Gauntlets"
+  },
+  "type": "Armour",
+  "textureInfo": "magmasteel_gauntlets",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.11,
+  "heldItemGlb": "magmasteel_gauntlets"
+}

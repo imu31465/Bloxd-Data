@@ -1,0 +1,29 @@
+{
+  "id": 9285,
+  "name": "Gray Paint Bow|meta|charging4",
+  "kind": "item",
+  "displayName": {
+    "key": "item:grayPaintBow",
+    "text": "Gray Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "gray_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "gray_paint_bow_charging_4",
+  "meta": {
+    "rootName": "Gray Paint Bow",
+    "rootId": 9282,
+    "metaStr": "meta|charging4",
+    "charging": 4
+  }
+}

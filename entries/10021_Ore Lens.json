@@ -1,0 +1,19 @@
+{
+  "id": 10021,
+  "name": "Ore Lens",
+  "kind": "item",
+  "displayName": {
+    "key": "item:oreLens",
+    "text": "Ore Lens"
+  },
+  "description": {
+    "key": "item:oreLensDescription",
+    "text": "Tap with it in the Wilds to point to the nearest rare ore. Made at the Tool Bench."
+  },
+  "type": "Item",
+  "textureInfo": "ore_lens",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "showInCreativeInven": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": 9428,
+  "name": "Caught Mob Draugr_Zombie Corrupted",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_draugr_zombie_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "heldItemGlb": "Caught Mob Draugr_Zombie Default",
+  "meta": {
+    "rootName": "Caught Mob Draugr_Zombie Corrupted",
+    "rootId": 9428,
+    "caughtMobType": "Draugr Zombie"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": 9278,
+  "name": "Green Paint Bow",
+  "kind": "item",
+  "displayName": {
+    "key": "item:greenPaintBow",
+    "text": "Green Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "green_paint_bow",
+  "rootMetaDesc": "Green Paint Bow|meta|charging1",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "green_paint_bow",
+  "meta": {
+    "rootName": "Green Paint Bow",
+    "rootId": 9278,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

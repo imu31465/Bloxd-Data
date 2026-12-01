@@ -1,0 +1,19 @@
+{
+  "id": 9086,
+  "name": "Light Gray Balloon",
+  "kind": "item",
+  "displayName": {
+    "key": "item:lightGrayBalloon",
+    "text": "Light Gray Balloon"
+  },
+  "description": {
+    "key": "item:balloonDescription",
+    "text": "Go up high and fall down slowly"
+  },
+  "textureInfo": "light_gray_balloon",
+  "heldItemGlb": "Light Gray Balloon Item",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

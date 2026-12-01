@@ -1,0 +1,15 @@
+{
+  "id": 9476,
+  "name": "Caught Mob Glass_Gremlin Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_glass_gremlin_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Glass_Gremlin Default",
+    "rootId": 9476,
+    "caughtMobType": "Glass Gremlin"
+  }
+}

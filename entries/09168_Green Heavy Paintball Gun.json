@@ -1,0 +1,22 @@
+{
+  "id": 9168,
+  "name": "Green Heavy Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:greenHeavyPaintballGun",
+    "text": "Green Heavy Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "green_heavy_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "fireInterval": 1015,
+  "secondaryDamage": 250,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

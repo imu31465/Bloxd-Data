@@ -1,0 +1,24 @@
+{
+  "id": 8885,
+  "name": "Compass|meta|dir10",
+  "kind": "item",
+  "displayName": {
+    "text": "Compass"
+  },
+  "description": {
+    "key": "item:compassDescription",
+    "text": "Points to (0, 0, 0)"
+  },
+  "type": "Directional",
+  "textureName": "compass",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "textureInfo": "compass_dir_10",
+  "meta": {
+    "rootName": "Compass",
+    "rootId": 8876,
+    "metaStr": "meta|dir10",
+    "direction": 1
+  }
+}

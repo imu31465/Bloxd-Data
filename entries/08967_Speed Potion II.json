@@ -1,0 +1,31 @@
+{
+  "id": 8967,
+  "name": "Speed Potion II",
+  "kind": "item",
+  "displayName": {
+    "key": "item:speedPotionII",
+    "text": "Speed Potion II"
+  },
+  "description": {
+    "key": "item:speedPotionDescription",
+    "text": "Gotta go fast"
+  },
+  "type": "Chargeable",
+  "textureInfo": "speed_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "heldItemGlb": "Speed Potion",
+  "eatable": true,
+  "chargeSound": "drink",
+  "stackable": false,
+  "afterEatenItem": "Empty Bottle",
+  "chargeStages": 1,
+  "chargeTime": 1600,
+  "rootMetaDesc": "Speed Potion II|meta|charging1",
+  "meta": {
+    "rootName": "Speed Potion II",
+    "rootId": 8967,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

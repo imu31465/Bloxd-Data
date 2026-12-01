@@ -1,0 +1,15 @@
+{
+  "id": 8662,
+  "name": "Yellow Wood Gauntlets",
+  "kind": "item",
+  "displayName": {
+    "key": "item:yellowWoodGauntlets",
+    "text": "Yellow Wood Gauntlets"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_gauntlets",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.06
+}

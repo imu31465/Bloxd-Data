@@ -1,0 +1,18 @@
+{
+  "id": 9187,
+  "name": "Brown Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:brownPaintballExplosive",
+    "text": "Brown Paintball Explosive"
+  },
+  "description": {
+    "key": "item:paintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_brown",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

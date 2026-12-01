@@ -1,0 +1,18 @@
+{
+  "id": 9184,
+  "name": "Green Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:greenPaintballExplosive",
+    "text": "Green Paintball Explosive"
+  },
+  "description": {
+    "key": "item:paintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_green",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

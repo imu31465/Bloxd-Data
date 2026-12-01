@@ -1,0 +1,22 @@
+{
+  "id": 8595,
+  "name": "Iron Spade",
+  "kind": "item",
+  "displayName": {
+    "key": "item:ironSpade",
+    "text": "Iron Spade"
+  },
+  "description": {
+    "key": "item:spadeDescription",
+    "text": "Digs dirt"
+  },
+  "type": "Tool",
+  "textureInfo": "iron_shovel",
+  "weight": 1,
+  "heldItemScale": 1,
+  "damage": 24,
+  "stackable": false,
+  "harvests": "granule",
+  "multiplier": 6,
+  "level": 3
+}

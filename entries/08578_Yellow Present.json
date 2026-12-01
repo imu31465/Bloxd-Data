@@ -1,0 +1,26 @@
+{
+  "id": 8578,
+  "name": "Yellow Present",
+  "kind": "block",
+  "displayName": {
+    "key": "item:yellowPresent",
+    "text": "Yellow Present"
+  },
+  "textureInfo": "yellow_present_top",
+  "ttb": 600,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "cloth",
+    "place": "cloth"
+  },
+  "model": "CustomModel",
+  "modelScale": 8,
+  "blockModel": "Yellow Present",
+  "blockModelItem": true,
+  "heldItemScale": 4,
+  "itemTexture": "yellow_present",
+  "customModelInfo": {
+    "yOffset": -0.5
+  },
+  "stackable": true
+}

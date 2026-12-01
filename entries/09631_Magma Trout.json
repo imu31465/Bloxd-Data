@@ -1,0 +1,14 @@
+{
+  "id": 9631,
+  "name": "Magma Trout",
+  "kind": "item",
+  "displayName": {
+    "key": "item:magmaTrout",
+    "text": "Magma Trout"
+  },
+  "type": "Item",
+  "textureInfo": "magma_trout",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

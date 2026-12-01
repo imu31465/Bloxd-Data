@@ -1,0 +1,18 @@
+{
+  "id": 9495,
+  "name": "Splash Aura XP Potion",
+  "kind": "item",
+  "displayName": {
+    "key": "item:splashAuraXpPotion",
+    "text": "Splash Aura XP Potion"
+  },
+  "description": {
+    "key": "item:splashAuraXpPotionDescription",
+    "text": "Give Aura XP to your friends (or enemies?)"
+  },
+  "type": "Item",
+  "textureInfo": "splash_aura_xp_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

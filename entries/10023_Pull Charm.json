@@ -1,0 +1,19 @@
+{
+  "id": 10023,
+  "name": "Pull Charm",
+  "kind": "item",
+  "displayName": {
+    "key": "item:pullCharm",
+    "text": "Pull Charm"
+  },
+  "description": {
+    "key": "item:pullCharmDescription",
+    "text": "Keep it in your hotbar to pull nearby drops to you. Made at the Tool Bench."
+  },
+  "type": "Item",
+  "textureInfo": "pull_charm",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "showInCreativeInven": false
+}

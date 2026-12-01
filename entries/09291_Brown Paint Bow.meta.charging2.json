@@ -1,0 +1,29 @@
+{
+  "id": 9291,
+  "name": "Brown Paint Bow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:brownPaintBow",
+    "text": "Brown Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "brown_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "brown_paint_bow_charging_2",
+  "meta": {
+    "rootName": "Brown Paint Bow",
+    "rootId": 9290,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

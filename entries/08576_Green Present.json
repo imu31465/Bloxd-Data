@@ -1,0 +1,26 @@
+{
+  "id": 8576,
+  "name": "Green Present",
+  "kind": "block",
+  "displayName": {
+    "key": "item:greenPresent",
+    "text": "Green Present"
+  },
+  "textureInfo": "green_present_top",
+  "ttb": 600,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "cloth",
+    "place": "cloth"
+  },
+  "model": "CustomModel",
+  "modelScale": 8,
+  "blockModel": "Green Present",
+  "blockModelItem": true,
+  "heldItemScale": 4,
+  "itemTexture": "green_present",
+  "customModelInfo": {
+    "yOffset": -0.5
+  },
+  "stackable": true
+}

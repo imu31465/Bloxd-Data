@@ -1,0 +1,19 @@
+{
+  "id": 10001,
+  "name": "Charcoal",
+  "kind": "item",
+  "displayName": {
+    "key": "item:charcoal",
+    "text": "Charcoal"
+  },
+  "description": {
+    "key": "item:charcoalDescription",
+    "text": "Fuel made by smelting logs."
+  },
+  "type": "Item",
+  "textureInfo": "charcoal",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": 10050,
+  "name": "Wood Guard",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodGuard",
+    "text": "Wood Guard"
+  },
+  "description": {
+    "key": "item:swordGuardDescription",
+    "text": "A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword."
+  },
+  "type": "Item",
+  "textureInfo": "wood_guard",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

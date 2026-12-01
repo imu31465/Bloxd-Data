@@ -1,0 +1,22 @@
+{
+  "id": 8589,
+  "name": "Gold Axe",
+  "kind": "item",
+  "displayName": {
+    "key": "item:goldAxe",
+    "text": "Gold Axe"
+  },
+  "description": {
+    "key": "item:axeDescription",
+    "text": "Chops wood"
+  },
+  "type": "Tool",
+  "textureInfo": "golden_axe",
+  "weight": 1,
+  "heldItemScale": 1,
+  "damage": 33,
+  "stackable": false,
+  "harvests": "wood",
+  "multiplier": 7,
+  "level": 4
+}

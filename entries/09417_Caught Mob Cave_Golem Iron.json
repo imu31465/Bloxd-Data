@@ -1,0 +1,15 @@
+{
+  "id": 9417,
+  "name": "Caught Mob Cave_Golem Iron",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_cave_golem_iron",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Cave_Golem Iron",
+    "rootId": 9417,
+    "caughtMobType": "Cave Golem"
+  }
+}

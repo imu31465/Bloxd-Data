@@ -1,0 +1,18 @@
+{
+  "id": 9178,
+  "name": "Pink Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:pinkPaintballExplosive",
+    "text": "Pink Paintball Explosive"
+  },
+  "description": {
+    "key": "item:paintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_pink",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

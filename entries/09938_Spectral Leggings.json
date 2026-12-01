@@ -1,0 +1,16 @@
+{
+  "id": 9938,
+  "name": "Spectral Leggings",
+  "kind": "item",
+  "displayName": {
+    "key": "item:spectralLeggings",
+    "text": "Spectral Leggings"
+  },
+  "type": "Armour",
+  "textureInfo": "spectral_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.19,
+  "heldItemGlb": "spectral_leggings"
+}

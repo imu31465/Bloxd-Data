@@ -1,0 +1,18 @@
+{
+  "id": 9112,
+  "name": "Red Popup Tower",
+  "kind": "item",
+  "displayName": {
+    "key": "item:redPopupTower",
+    "text": "Red Popup Tower"
+  },
+  "description": {
+    "key": "item:popupTowerDescription",
+    "text": "Pop up a tower to defend yourself"
+  },
+  "textureInfo": "red_popup_tower",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

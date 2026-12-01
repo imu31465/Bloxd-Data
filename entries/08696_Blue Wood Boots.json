@@ -1,0 +1,15 @@
+{
+  "id": 8696,
+  "name": "Blue Wood Boots",
+  "kind": "item",
+  "displayName": {
+    "key": "item:blueWoodBoots",
+    "text": "Blue Wood Boots"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_boots",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.05
+}

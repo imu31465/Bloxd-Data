@@ -1,0 +1,15 @@
+{
+  "id": 9369,
+  "name": "Caught Mob Iron_Goofy_Golem Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_iron_goofy_golem_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Iron_Goofy_Golem Default",
+    "rootId": 9369,
+    "caughtMobType": "Iron Goofy Golem"
+  }
+}

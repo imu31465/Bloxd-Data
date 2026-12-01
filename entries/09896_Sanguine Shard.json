@@ -1,0 +1,19 @@
+{
+  "id": 9896,
+  "name": "Sanguine Shard",
+  "kind": "item",
+  "displayName": {
+    "key": "item:sanguineShard",
+    "text": "Sanguine Shard"
+  },
+  "description": {
+    "key": "item:forgeFragmentDescription",
+    "text": "Dropped by Lord Vulcan. Crafted into sword parts at a Workbench."
+  },
+  "type": "Item",
+  "textureInfo": "sanguine_shard",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "heldItemGlb": "sanguine_shard"
+}

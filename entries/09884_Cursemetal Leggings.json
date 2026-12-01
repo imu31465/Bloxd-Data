@@ -1,0 +1,16 @@
+{
+  "id": 9884,
+  "name": "Cursemetal Leggings",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cursemetalLeggings",
+    "text": "Cursemetal Leggings"
+  },
+  "type": "Armour",
+  "textureInfo": "cursemetal_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.19,
+  "heldItemGlb": "cursemetal_leggings"
+}

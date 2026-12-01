@@ -1,7 +1,7 @@
 # Bloxd.io Block/Item Data
 
-Source: bloxd.io main bundle (/static/js/2goem.main.1258214c.js)
-Extracted: 2026-12-01T01:40:18.797Z
+Source: bloxd.io main bundle (/static/js/1zrnn8.main.1a81ae0c.js)
+Extracted: 2026-12-01T15:56:14.683Z
 
 Extraction executes the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses.
 IDs and properties therefore match the live game (verified against the hardcoded ID table in the bundle).
@@ -31,7 +31,7 @@ The `meta` field (rootName / rootId / metaStr) refers back to the base entry.
 ## ID Scheme
 
 - 0 = Air (special value). 1 = Unloaded (unloaded chunk).
-- Blocks: 0..8574 / Items: 8575..10113
+- Blocks: 0..8578 / Items: 8579..10117
 - Blocks and items share one contiguous ID space (items start at the highest block ID + 1).
 
 ## Common Fields (all entries)

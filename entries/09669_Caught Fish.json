@@ -1,0 +1,30 @@
+{
+  "id": 9669,
+  "name": "Caught Fish",
+  "kind": "item",
+  "displayName": {
+    "key": "item:caughtFish",
+    "text": "Caught Fish"
+  },
+  "description": {
+    "key": "item:caughtFishDescription",
+    "text": "Combine to make Fish Fillet to give you Pickpocketing."
+  },
+  "type": "Chargeable",
+  "textureInfo": "caught_fish",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 500,
+  "eatHealAmt": 3,
+  "rootMetaDesc": "Caught Fish|meta|charging1",
+  "meta": {
+    "rootName": "Caught Fish",
+    "rootId": 9669,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

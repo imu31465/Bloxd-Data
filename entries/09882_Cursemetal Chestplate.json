@@ -1,0 +1,16 @@
+{
+  "id": 9882,
+  "name": "Cursemetal Chestplate",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cursemetalChestplate",
+    "text": "Cursemetal Chestplate"
+  },
+  "type": "Armour",
+  "textureInfo": "cursemetal_chestplate",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.24,
+  "heldItemGlb": "cursemetal_chestplate"
+}

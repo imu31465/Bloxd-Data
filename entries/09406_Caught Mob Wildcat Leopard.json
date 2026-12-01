@@ -1,0 +1,15 @@
+{
+  "id": 9406,
+  "name": "Caught Mob Wildcat Leopard",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_wildcat_leopard",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Wildcat Leopard",
+    "rootId": 9406,
+    "caughtMobType": "Wildcat"
+  }
+}

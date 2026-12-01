@@ -1,0 +1,30 @@
+{
+  "id": 9675,
+  "name": "Truffle",
+  "kind": "item",
+  "displayName": {
+    "key": "item:truffle",
+    "text": "Truffle"
+  },
+  "description": {
+    "key": "item:truffleDescription",
+    "text": "Combine to make Truffle Oil to give you Bounciness"
+  },
+  "type": "Chargeable",
+  "textureInfo": "truffle",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 500,
+  "eatHealAmt": 3,
+  "rootMetaDesc": "Truffle|meta|charging1",
+  "meta": {
+    "rootName": "Truffle",
+    "rootId": 9675,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

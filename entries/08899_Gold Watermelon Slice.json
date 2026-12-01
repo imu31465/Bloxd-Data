@@ -1,0 +1,29 @@
+{
+  "id": 8899,
+  "name": "Gold Watermelon Slice",
+  "kind": "item",
+  "displayName": {
+    "key": "item:goldWatermelonSlice",
+    "text": "Gold Watermelon Slice"
+  },
+  "description": {
+    "key": "item:watermelonSliceDescription",
+    "text": "Eat to get a jump boost"
+  },
+  "type": "Chargeable",
+  "textureInfo": "glistering_watermelon_slice",
+  "weight": 1,
+  "heldItemScale": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "stackable": true,
+  "chargeStages": 1,
+  "chargeTime": 1600,
+  "rootMetaDesc": "Gold Watermelon Slice|meta|charging1",
+  "meta": {
+    "rootName": "Gold Watermelon Slice",
+    "rootId": 8899,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

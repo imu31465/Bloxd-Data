@@ -1,0 +1,24 @@
+{
+  "id": 9748,
+  "name": "Wood Clock|meta|early_night",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodClock",
+    "text": "Wood Clock"
+  },
+  "description": {
+    "key": "item:clockDescription",
+    "text": "Shows the time of day."
+  },
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "heldItemGlb": "clock_wood_early_night",
+  "textureInfo": "clock_wood_early_night",
+  "meta": {
+    "rootName": "Wood Clock",
+    "rootId": 9741,
+    "metaStr": "meta|early_night"
+  }
+}

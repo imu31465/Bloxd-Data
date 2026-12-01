@@ -1,0 +1,16 @@
+{
+  "id": 9361,
+  "name": "Caught Mob Sheep Lime",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_sheep_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "heldItemGlb": "Caught Mob Sheep Default",
+  "meta": {
+    "rootName": "Caught Mob Sheep Lime",
+    "rootId": 9361,
+    "caughtMobType": "Sheep"
+  }
+}

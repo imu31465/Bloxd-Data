@@ -1,0 +1,19 @@
+{
+  "id": 10012,
+  "name": "Deposit Seed (Coal)",
+  "kind": "item",
+  "displayName": {
+    "key": "item:depositSeedCoal",
+    "text": "Deposit Seed (Coal)"
+  },
+  "description": {
+    "key": "item:depositSeedCoalDescription",
+    "text": "From a Coal Deposit you picked up, or a Coal Ore vein. Hold it on your island and tap open ground to plant it there."
+  },
+  "type": "Item",
+  "textureInfo": "deposit_seed_coal",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

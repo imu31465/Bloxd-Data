@@ -1,0 +1,14 @@
+{
+  "id": 9575,
+  "name": "Giant Moray",
+  "kind": "item",
+  "displayName": {
+    "key": "item:giantMoray",
+    "text": "Giant Moray"
+  },
+  "type": "Item",
+  "textureInfo": "giant_moray",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": true
+}

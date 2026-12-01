@@ -1,0 +1,29 @@
+{
+  "id": 9273,
+  "name": "Light Gray Paint Bow|meta|charging4",
+  "kind": "item",
+  "displayName": {
+    "key": "item:lightGrayPaintBow",
+    "text": "Light Gray Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "light_gray_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "light_gray_paint_bow_charging_4",
+  "meta": {
+    "rootName": "Light Gray Paint Bow",
+    "rootId": 9270,
+    "metaStr": "meta|charging4",
+    "charging": 4
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 8867,
+  "name": "Diamond Crossbow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:diamondCrossbow",
+    "text": "Diamond Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "diamond_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "diamond_crossbow_charging_2",
+  "meta": {
+    "rootName": "Diamond Crossbow",
+    "rootId": 8866,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

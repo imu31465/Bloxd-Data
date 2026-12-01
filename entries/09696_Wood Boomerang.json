@@ -1,0 +1,23 @@
+{
+  "id": 9696,
+  "name": "Wood Boomerang",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodBoomerang",
+    "text": "Wood Boomerang"
+  },
+  "description": {
+    "key": "item:boomerangDescription",
+    "text": "Throw to do damage, returns automatically"
+  },
+  "type": "Tool",
+  "textureInfo": "wood_boomerang",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 11,
+  "secondaryDamage": 11,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 1
+}

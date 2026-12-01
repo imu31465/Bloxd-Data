@@ -1,0 +1,30 @@
+{
+  "id": 8909,
+  "name": "Raw Potato",
+  "kind": "item",
+  "displayName": {
+    "key": "item:rawPotato",
+    "text": "Raw Potato"
+  },
+  "description": {
+    "key": "item:rawFoodDescription",
+    "text": "Cook and eat to gain health (or eat RAW for a nasty surprise...)"
+  },
+  "type": "Chargeable",
+  "textureInfo": "raw_potato",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "eatHealAmt": 20,
+  "chargeStages": 1,
+  "chargeTime": 1050,
+  "rootMetaDesc": "Raw Potato|meta|charging1",
+  "meta": {
+    "rootName": "Raw Potato",
+    "rootId": 8909,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

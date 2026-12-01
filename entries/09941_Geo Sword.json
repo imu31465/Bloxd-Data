@@ -1,0 +1,23 @@
+{
+  "id": 9941,
+  "name": "Geo Sword",
+  "kind": "item",
+  "displayName": {
+    "key": "item:geoSword",
+    "text": "Geo Sword"
+  },
+  "description": {
+    "key": "item:swordDescription",
+    "text": "Does damage"
+  },
+  "type": "Tool",
+  "textureInfo": "geo_sword",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 40,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 5,
+  "heldItemGlb": "geo_sword"
+}

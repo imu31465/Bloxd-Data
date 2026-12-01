@@ -1,0 +1,15 @@
+{
+  "id": 9400,
+  "name": "Caught Mob Wildcat Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_wildcat_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Wildcat Default",
+    "rootId": 9400,
+    "caughtMobType": "Wildcat"
+  }
+}

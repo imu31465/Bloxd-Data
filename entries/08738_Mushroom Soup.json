@@ -1,0 +1,27 @@
+{
+  "id": 8738,
+  "name": "Mushroom Soup",
+  "kind": "item",
+  "displayName": {
+    "key": "item:mushroomSoup",
+    "text": "Mushroom Soup"
+  },
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1,
+  "eatable": true,
+  "eatHealAmt": 15,
+  "chargeSound": "eat1",
+  "chargeStages": 1,
+  "chargeTime": 375,
+  "stackable": false,
+  "afterEatenItem": "Bowl",
+  "textureInfo": "mushroom_soup",
+  "rootMetaDesc": "Mushroom Soup|meta|charging1",
+  "meta": {
+    "rootName": "Mushroom Soup",
+    "rootId": 8738,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 8860,
+  "name": "Iron Crossbow|meta|charging3",
+  "kind": "item",
+  "displayName": {
+    "key": "item:ironCrossbow",
+    "text": "Iron Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "iron_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "iron_crossbow_charging_3",
+  "meta": {
+    "rootName": "Iron Crossbow",
+    "rootId": 8858,
+    "metaStr": "meta|charging3",
+    "charging": 3
+  }
+}
