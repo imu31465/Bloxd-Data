@@ -1,0 +1,23 @@
+{
+  "id": 9903,
+  "name": "Rubellite Mace",
+  "kind": "item",
+  "displayName": {
+    "text": "Rubellite Mace"
+  },
+  "description": {
+    "key": "item:maceDescription",
+    "text": "Does more damage the faster you move"
+  },
+  "type": "Tool",
+  "textureInfo": "rubellite_mace",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 20,
+  "velocityMultiplier": 3,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 5,
+  "heldItemGlb": "rubellite_mace"
+}

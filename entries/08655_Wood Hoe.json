@@ -1,0 +1,22 @@
+{
+  "id": 8655,
+  "name": "Wood Hoe",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodHoe",
+    "text": "Wood Hoe"
+  },
+  "description": {
+    "key": "item:hoeDescription",
+    "text": "Cuts leaves and tills soil"
+  },
+  "type": "Tool",
+  "textureInfo": "wooden_hoe",
+  "weight": 1,
+  "heldItemScale": 1,
+  "damage": 15,
+  "stackable": false,
+  "harvests": "cuttable",
+  "multiplier": 2,
+  "level": 1
+}

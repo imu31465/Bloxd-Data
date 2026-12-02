@@ -1,0 +1,29 @@
+{
+  "id": 9350,
+  "name": "Black Paint Bow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:blackPaintBow",
+    "text": "Black Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "black_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "black_paint_bow_charging_2",
+  "meta": {
+    "rootName": "Black Paint Bow",
+    "rootId": 9349,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

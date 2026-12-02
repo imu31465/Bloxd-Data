@@ -1,0 +1,29 @@
+{
+  "id": 9717,
+  "name": "Acorn Jelly",
+  "kind": "item",
+  "displayName": {
+    "key": "item:acornJelly",
+    "text": "Acorn Jelly"
+  },
+  "description": {
+    "key": "item:acornJellyDescription",
+    "text": "Eat for mining haste."
+  },
+  "type": "Chargeable",
+  "textureInfo": "acorn_jelly",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 750,
+  "rootMetaDesc": "Acorn Jelly|meta|charging1",
+  "meta": {
+    "rootName": "Acorn Jelly",
+    "rootId": 9717,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

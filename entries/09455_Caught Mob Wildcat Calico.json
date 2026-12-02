@@ -1,0 +1,15 @@
+{
+  "id": 9455,
+  "name": "Caught Mob Wildcat Calico",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_wildcat_calico",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Wildcat Calico",
+    "rootId": 9455,
+    "caughtMobType": "Wildcat"
+  }
+}

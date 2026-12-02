@@ -1,0 +1,15 @@
+{
+  "id": 9831,
+  "name": "Amethite Helmet",
+  "kind": "item",
+  "displayName": {
+    "text": "Amethite Helmet"
+  },
+  "type": "Armour",
+  "textureInfo": "amethite_helmet",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.13,
+  "heldItemGlb": "amethite_helmet"
+}

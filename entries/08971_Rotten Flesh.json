@@ -1,0 +1,30 @@
+{
+  "id": 8971,
+  "name": "Rotten Flesh",
+  "kind": "item",
+  "displayName": {
+    "key": "item:rottenFlesh",
+    "text": "Rotten Flesh"
+  },
+  "description": {
+    "key": "item:rottenFleshDescription",
+    "text": "Eat for a nasty surprise..."
+  },
+  "type": "Chargeable",
+  "textureInfo": "rotten_flesh",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "eatHealAmt": 15,
+  "chargeStages": 1,
+  "chargeTime": 850,
+  "rootMetaDesc": "Rotten Flesh|meta|charging1",
+  "meta": {
+    "rootName": "Rotten Flesh",
+    "rootId": 8971,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

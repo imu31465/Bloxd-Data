@@ -1,0 +1,30 @@
+{
+  "id": 9718,
+  "name": "Cow's Milk",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cowsMilk",
+    "text": "Cow's Milk"
+  },
+  "description": {
+    "key": "item:cowsMilkDescription",
+    "text": "Combine to make Cheese to give you Air Walking."
+  },
+  "type": "Chargeable",
+  "textureInfo": "cows_milk",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "drink",
+  "chargeTime": 500,
+  "eatHealAmt": 3,
+  "rootMetaDesc": "Cow's Milk|meta|charging1",
+  "meta": {
+    "rootName": "Cow's Milk",
+    "rootId": 9718,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

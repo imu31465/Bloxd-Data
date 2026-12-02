@@ -1,0 +1,11 @@
+{
+  "id": 8853,
+  "name": "INTERNAL_MESH_Iron Mining Drill",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Iron Mining Drill",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

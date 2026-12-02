@@ -1,0 +1,24 @@
+{
+  "id": 8593,
+  "name": "Dash Road 26",
+  "kind": "block",
+  "displayName": {
+    "text": "Dash Road"
+  },
+  "ttb": 500000000000,
+  "textureInfo": "gray_concrete",
+  "harvestType": "rock",
+  "drops": null,
+  "showInCreativeInven": false,
+  "soundType": {
+    "break": "glass",
+    "place": "glass"
+  },
+  "surfaceVelocity": [
+    0,
+    0,
+    26
+  ],
+  "stackable": true,
+  "atlasIdx": 614
+}

@@ -1,0 +1,11 @@
+{
+  "id": 9149,
+  "name": "INTERNAL_MESH_Pink Balloon",
+  "kind": "item",
+  "textureInfo": "pink_balloon",
+  "heldItemGlb": "Pink Balloon",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 4,
+  "stackable": false
+}

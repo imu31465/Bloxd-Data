@@ -1,0 +1,11 @@
+{
+  "id": 10178,
+  "name": "INTERNAL_MESH_Dash Amphibious Buggy Silhouette",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Car Dash Amphibious Buggy Silhouette",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

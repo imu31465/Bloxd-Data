@@ -1,0 +1,19 @@
+{
+  "id": 9778,
+  "name": "Omelette",
+  "kind": "item",
+  "displayName": {
+    "key": "item:omelette",
+    "text": "Omelette"
+  },
+  "description": {
+    "key": "item:omeletteDescription",
+    "text": "A fluffy golden omelette"
+  },
+  "type": "Item",
+  "textureInfo": "omelette",
+  "heldItemGlb": "omelette",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

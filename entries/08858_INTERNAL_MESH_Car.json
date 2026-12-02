@@ -1,0 +1,11 @@
+{
+  "id": 8858,
+  "name": "INTERNAL_MESH_Car",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "light_blue_car",
+  "heldItemGlb": "Car",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

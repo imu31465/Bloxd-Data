@@ -1,0 +1,22 @@
+{
+  "id": 8650,
+  "name": "Stone Sword",
+  "kind": "item",
+  "displayName": {
+    "key": "item:stoneSword",
+    "text": "Stone Sword"
+  },
+  "description": {
+    "key": "item:swordDescription",
+    "text": "Does damage"
+  },
+  "type": "Tool",
+  "textureInfo": "stone_sword",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 27,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 2
+}

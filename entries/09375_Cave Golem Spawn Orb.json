@@ -1,0 +1,21 @@
+{
+  "id": 9375,
+  "name": "Cave Golem Spawn Orb",
+  "kind": "item",
+  "displayName": {
+    "key": "item:caveGolemSpawnOrb",
+    "text": "Cave Golem Spawn Orb"
+  },
+  "description": {
+    "key": "item:caveGolemSpawnOrbDescription",
+    "text": "Throw to spawn a Cave Golem at the landing location",
+    "params": {
+      "mob": "Cave Golem"
+    }
+  },
+  "type": "Item",
+  "textureInfo": "cave_golem_spawn_orb",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

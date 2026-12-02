@@ -1,0 +1,19 @@
+{
+  "id": 10056,
+  "name": "Copper Wire",
+  "kind": "item",
+  "displayName": {
+    "key": "item:copperWire",
+    "text": "Copper Wire"
+  },
+  "description": {
+    "key": "item:copperWireDescription",
+    "text": "Used in Motors and the Core."
+  },
+  "type": "Item",
+  "textureInfo": "copper_wire",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

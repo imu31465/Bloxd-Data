@@ -1,0 +1,15 @@
+{
+  "id": 9436,
+  "name": "Caught Mob Diamond_Goofy_Golem Bare",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_diamond_goofy_golem_bare",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Diamond_Goofy_Golem Bare",
+    "rootId": 9436,
+    "caughtMobType": "Diamond Goofy Golem"
+  }
+}

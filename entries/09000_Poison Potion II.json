@@ -1,0 +1,31 @@
+{
+  "id": 9000,
+  "name": "Poison Potion II",
+  "kind": "item",
+  "displayName": {
+    "key": "item:poisonPotionII",
+    "text": "Poison Potion II"
+  },
+  "description": {
+    "key": "item:poisonPotionDescription",
+    "text": "Drink me..."
+  },
+  "type": "Chargeable",
+  "textureInfo": "poison",
+  "weight": 1,
+  "heldItemScale": 1,
+  "heldItemGlb": "Poison Potion",
+  "eatable": true,
+  "chargeSound": "drink",
+  "stackable": false,
+  "afterEatenItem": "Empty Bottle",
+  "chargeStages": 1,
+  "chargeTime": 1600,
+  "rootMetaDesc": "Poison Potion II|meta|charging1",
+  "meta": {
+    "rootName": "Poison Potion II",
+    "rootId": 9000,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

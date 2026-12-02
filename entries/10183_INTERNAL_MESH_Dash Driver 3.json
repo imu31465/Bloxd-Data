@@ -1,0 +1,11 @@
+{
+  "id": 10183,
+  "name": "INTERNAL_MESH_Dash Driver 3",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Car Dash Driver 3",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

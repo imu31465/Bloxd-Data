@@ -1,0 +1,25 @@
+{
+  "id": 10026,
+  "name": "Astral Club",
+  "kind": "item",
+  "displayName": {
+    "key": "item:astralClub",
+    "text": "Astral Club"
+  },
+  "description": {
+    "key": "item:clubDescription",
+    "text": "Does damage with increased knockback"
+  },
+  "type": "Tool",
+  "textureInfo": "astral_club",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 40,
+  "knockbackHorizontalScalar": 2.5,
+  "knockbackVerticalScalar": 1.2,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 5,
+  "heldItemGlb": "astral_club"
+}

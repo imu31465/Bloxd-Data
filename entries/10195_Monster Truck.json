@@ -1,0 +1,16 @@
+{
+  "id": 10195,
+  "name": "Monster Truck",
+  "kind": "item",
+  "displayName": {
+    "key": "item:monsterTruck",
+    "text": "Monster Truck"
+  },
+  "type": "Item",
+  "textureInfo": "monster_truck",
+  "heldItemGlb": "Monster Truck Item",
+  "showInCreativeInven": false,
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

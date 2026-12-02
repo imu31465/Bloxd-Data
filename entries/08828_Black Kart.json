@@ -1,0 +1,15 @@
+{
+  "id": 8828,
+  "name": "Black Kart",
+  "kind": "item",
+  "displayName": {
+    "key": "item:blackKart",
+    "text": "Black Kart"
+  },
+  "textureInfo": "black_kart",
+  "heldItemGlb": "Black Kart Item",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

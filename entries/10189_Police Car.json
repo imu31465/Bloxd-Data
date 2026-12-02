@@ -1,0 +1,16 @@
+{
+  "id": 10189,
+  "name": "Police Car",
+  "kind": "item",
+  "displayName": {
+    "key": "item:policeCar",
+    "text": "Police Car"
+  },
+  "type": "Item",
+  "textureInfo": "police_car",
+  "heldItemGlb": "Police Car Item",
+  "showInCreativeInven": false,
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

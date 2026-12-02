@@ -1,0 +1,18 @@
+{
+  "id": 9169,
+  "name": "Light Gray Popup Tower",
+  "kind": "item",
+  "displayName": {
+    "key": "item:lightGrayPopupTower",
+    "text": "Light Gray Popup Tower"
+  },
+  "description": {
+    "key": "item:popupTowerDescription",
+    "text": "Pop up a tower to defend yourself"
+  },
+  "textureInfo": "light_gray_popup_tower",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

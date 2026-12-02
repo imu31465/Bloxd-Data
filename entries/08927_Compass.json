@@ -1,0 +1,27 @@
+{
+  "id": 8927,
+  "name": "Compass",
+  "kind": "item",
+  "displayName": {
+    "key": "item:compass",
+    "text": "Compass"
+  },
+  "description": {
+    "key": "item:compassDescription",
+    "text": "Points to (0, 0, 0)"
+  },
+  "type": "Directional",
+  "textureName": "compass",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "rootMetaDesc": "Compass|meta|dir1",
+  "heldItemGlb": "Compass",
+  "textureInfo": "compass",
+  "meta": {
+    "rootName": "Compass",
+    "rootId": 8927,
+    "metaStr": "meta|dir1",
+    "direction": 1
+  }
+}

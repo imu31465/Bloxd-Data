@@ -1,0 +1,14 @@
+{
+  "id": 9905,
+  "name": "Serpentite",
+  "kind": "item",
+  "displayName": {
+    "text": "Serpentite"
+  },
+  "type": "Item",
+  "textureInfo": "serpentite",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "heldItemGlb": "serpentite"
+}

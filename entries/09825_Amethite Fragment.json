@@ -1,0 +1,18 @@
+{
+  "id": 9825,
+  "name": "Amethite Fragment",
+  "kind": "item",
+  "displayName": {
+    "text": "Amethite Fragment"
+  },
+  "description": {
+    "key": "item:elementalShardDescription",
+    "text": "Not used in any recipe"
+  },
+  "type": "Item",
+  "textureInfo": "amethite_fragment",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "heldItemGlb": "amethite_fragment"
+}

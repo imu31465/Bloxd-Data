@@ -1,0 +1,15 @@
+{
+  "id": 8817,
+  "name": "Pink Kart",
+  "kind": "item",
+  "displayName": {
+    "key": "item:pinkKart",
+    "text": "Pink Kart"
+  },
+  "textureInfo": "pink_kart",
+  "heldItemGlb": "Pink Kart Item",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

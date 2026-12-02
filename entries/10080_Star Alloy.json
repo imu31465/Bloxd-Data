@@ -1,0 +1,19 @@
+{
+  "id": 10080,
+  "name": "Star Alloy",
+  "kind": "item",
+  "displayName": {
+    "key": "item:starAlloy",
+    "text": "Star Alloy"
+  },
+  "description": {
+    "key": "item:starAlloyDescription",
+    "text": "The Starwright part. Made at the Parts Bench."
+  },
+  "type": "Item",
+  "textureInfo": "star_alloy",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

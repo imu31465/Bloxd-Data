@@ -1,0 +1,16 @@
+{
+  "id": 10009,
+  "name": "Geo Chestplate",
+  "kind": "item",
+  "displayName": {
+    "key": "item:geoChestplate",
+    "text": "Geo Chestplate"
+  },
+  "type": "Armour",
+  "textureInfo": "geo_chestplate",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.24,
+  "heldItemGlb": "geo_chestplate"
+}

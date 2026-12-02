@@ -1,0 +1,15 @@
+{
+  "id": 9048,
+  "name": "Arrow of Regeneration",
+  "kind": "item",
+  "displayName": {
+    "key": "item:arrowOfRegeneration",
+    "text": "Arrow of Regeneration"
+  },
+  "type": "Item",
+  "textureInfo": "regen_arrow",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 1
+}

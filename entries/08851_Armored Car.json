@@ -1,0 +1,15 @@
+{
+  "id": 8851,
+  "name": "Armored Car",
+  "kind": "item",
+  "displayName": {
+    "key": "item:armoredCar",
+    "text": "Armored Car"
+  },
+  "type": "Item",
+  "textureInfo": "armored_car",
+  "heldItemGlb": "Armored Car Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

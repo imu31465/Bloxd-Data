@@ -1,0 +1,30 @@
+{
+  "id": 9632,
+  "name": "Moonstone Pupfish",
+  "kind": "item",
+  "displayName": {
+    "key": "item:moonstonePupfish",
+    "text": "Moonstone Pupfish"
+  },
+  "description": {
+    "key": "item:moonstonePupfishDescription",
+    "text": "Eat to restore 10 HP and gain Jump Boost for 30 seconds. Found only in oasis waters in Survival."
+  },
+  "type": "Chargeable",
+  "textureInfo": "moonstone_pupfish",
+  "weight": 1,
+  "heldItemScale": 0.75,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 750,
+  "eatHealAmt": 10,
+  "rootMetaDesc": "Moonstone Pupfish|meta|charging1",
+  "meta": {
+    "rootName": "Moonstone Pupfish",
+    "rootId": 9632,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

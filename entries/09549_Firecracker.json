@@ -1,0 +1,19 @@
+{
+  "id": 9549,
+  "name": "Firecracker",
+  "kind": "item",
+  "displayName": {
+    "key": "item:firecracker",
+    "text": "Firecracker"
+  },
+  "description": {
+    "key": "item:firecrackerDescription",
+    "text": "Click or tap your Hang Glider with me in your inventory, and I'll give you a boost!"
+  },
+  "type": "Item",
+  "textureInfo": "firecracker",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 15
+}

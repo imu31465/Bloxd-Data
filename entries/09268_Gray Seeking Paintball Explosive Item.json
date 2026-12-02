@@ -1,0 +1,18 @@
+{
+  "id": 9268,
+  "name": "Gray Seeking Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:graySeekingPaintballExplosive",
+    "text": "Gray Seeking Paintball Explosive"
+  },
+  "description": {
+    "key": "item:seekingPaintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_seeking_gray",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

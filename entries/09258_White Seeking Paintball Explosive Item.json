@@ -1,0 +1,18 @@
+{
+  "id": 9258,
+  "name": "White Seeking Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:whiteSeekingPaintballExplosive",
+    "text": "White Seeking Paintball Explosive"
+  },
+  "description": {
+    "key": "item:seekingPaintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_seeking_white",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

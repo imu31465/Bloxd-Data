@@ -1,0 +1,29 @@
+{
+  "id": 9296,
+  "name": "White Paint Bow|meta|charging4",
+  "kind": "item",
+  "displayName": {
+    "key": "item:whitePaintBow",
+    "text": "White Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "white_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "white_paint_bow_charging_4",
+  "meta": {
+    "rootName": "White Paint Bow",
+    "rootId": 9293,
+    "metaStr": "meta|charging4",
+    "charging": 4
+  }
+}

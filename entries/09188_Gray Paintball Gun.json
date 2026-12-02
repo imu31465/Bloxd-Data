@@ -1,0 +1,22 @@
+{
+  "id": 9188,
+  "name": "Gray Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:grayPaintballGun",
+    "text": "Gray Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "gray_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 0.5,
+  "stackable": false,
+  "fireInterval": 167,
+  "secondaryDamage": 100,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

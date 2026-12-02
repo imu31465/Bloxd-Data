@@ -1,0 +1,30 @@
+{
+  "id": 9027,
+  "name": "Strength Potion",
+  "kind": "item",
+  "displayName": {
+    "key": "item:strengthPotion",
+    "text": "Strength Potion"
+  },
+  "description": {
+    "key": "item:strengthPotionDescription",
+    "text": "Temporarily gain increased damage"
+  },
+  "type": "Chargeable",
+  "textureInfo": "strength_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "eatable": true,
+  "chargeSound": "drink",
+  "afterEatenItem": "Empty Bottle",
+  "stackable": false,
+  "chargeStages": 1,
+  "chargeTime": 1600,
+  "rootMetaDesc": "Strength Potion|meta|charging1",
+  "meta": {
+    "rootName": "Strength Potion",
+    "rootId": 9027,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

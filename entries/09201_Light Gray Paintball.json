@@ -1,0 +1,18 @@
+{
+  "id": 9201,
+  "name": "Light Gray Paintball",
+  "kind": "item",
+  "displayName": {
+    "key": "item:lightGrayPaintball",
+    "unresolved": true
+  },
+  "description": {
+    "key": "item:paintballDescription",
+    "unresolved": true
+  },
+  "textureInfo": "light_gray_paintball",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

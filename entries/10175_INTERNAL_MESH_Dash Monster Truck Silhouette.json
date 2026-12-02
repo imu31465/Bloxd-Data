@@ -1,0 +1,11 @@
+{
+  "id": 10175,
+  "name": "INTERNAL_MESH_Dash Monster Truck Silhouette",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Car Dash Monster Truck Silhouette",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

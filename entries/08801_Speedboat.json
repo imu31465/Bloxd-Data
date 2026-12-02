@@ -1,0 +1,15 @@
+{
+  "id": 8801,
+  "name": "Speedboat",
+  "kind": "item",
+  "displayName": {
+    "key": "item:speedboat",
+    "text": "Speedboat"
+  },
+  "type": "Item",
+  "textureInfo": "speedboat",
+  "heldItemGlb": "Speedboat Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

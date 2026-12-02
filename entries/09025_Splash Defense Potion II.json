@@ -1,0 +1,19 @@
+{
+  "id": 9025,
+  "name": "Splash Defense Potion II",
+  "kind": "item",
+  "displayName": {
+    "key": "item:splashDefensePotionII",
+    "text": "Splash Defense Potion II"
+  },
+  "description": {
+    "key": "item:splashDefensePotionDescription",
+    "text": "Launch defense buffs at your friends (or enemies?)"
+  },
+  "type": "Item",
+  "textureInfo": "splash_defense_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "heldItemGlb": "Splash Defense Potion",
+  "stackable": false
+}

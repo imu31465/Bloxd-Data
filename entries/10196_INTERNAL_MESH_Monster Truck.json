@@ -1,0 +1,11 @@
+{
+  "id": 10196,
+  "name": "INTERNAL_MESH_Monster Truck",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "monster_truck",
+  "heldItemGlb": "Monster Truck",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

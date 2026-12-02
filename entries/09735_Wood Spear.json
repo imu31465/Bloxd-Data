@@ -1,0 +1,25 @@
+{
+  "id": 9735,
+  "name": "Wood Spear",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodSpear",
+    "text": "Wood Spear"
+  },
+  "description": {
+    "key": "item:spearDescription",
+    "text": "Does damage and lunges forwards"
+  },
+  "type": "Tool",
+  "textureInfo": "wood_spear",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 18,
+  "attackRange": 5,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 1,
+  "abilityCooldownMs": 1600,
+  "dashImpulse": 18
+}

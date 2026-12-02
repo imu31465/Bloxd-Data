@@ -1,0 +1,29 @@
+{
+  "id": 8906,
+  "name": "Stone Crossbow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:stoneCrossbow",
+    "text": "Stone Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "stone_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "stone_crossbow_charging_2",
+  "meta": {
+    "rootName": "Stone Crossbow",
+    "rootId": 8905,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

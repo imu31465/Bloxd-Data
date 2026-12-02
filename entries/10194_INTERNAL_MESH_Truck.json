@@ -1,0 +1,11 @@
+{
+  "id": 10194,
+  "name": "INTERNAL_MESH_Truck",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "truck",
+  "heldItemGlb": "Truck",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

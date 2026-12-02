@@ -1,0 +1,15 @@
+{
+  "id": 9888,
+  "name": "Rubellite Boots",
+  "kind": "item",
+  "displayName": {
+    "text": "Rubellite Boots"
+  },
+  "type": "Armour",
+  "textureInfo": "rubellite_boots",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.1,
+  "heldItemGlb": "rubellite_boots"
+}

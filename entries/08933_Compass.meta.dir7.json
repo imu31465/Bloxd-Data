@@ -1,0 +1,24 @@
+{
+  "id": 8933,
+  "name": "Compass|meta|dir7",
+  "kind": "item",
+  "displayName": {
+    "text": "Compass"
+  },
+  "description": {
+    "key": "item:compassDescription",
+    "text": "Points to (0, 0, 0)"
+  },
+  "type": "Directional",
+  "textureName": "compass",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "textureInfo": "compass_dir_7",
+  "meta": {
+    "rootName": "Compass",
+    "rootId": 8927,
+    "metaStr": "meta|dir7",
+    "direction": 7
+  }
+}

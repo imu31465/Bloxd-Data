@@ -1,0 +1,19 @@
+{
+  "id": 10077,
+  "name": "Voltite Cell",
+  "kind": "item",
+  "displayName": {
+    "key": "item:voltiteCell",
+    "text": "Voltite Cell"
+  },
+  "description": {
+    "key": "item:voltiteCellDescription",
+    "text": "Burn it in a Volt Engine, or carry it to refill your Sky Pack. Made at the Parts Bench."
+  },
+  "type": "Item",
+  "textureInfo": "voltite_cell",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

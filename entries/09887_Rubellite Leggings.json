@@ -1,0 +1,15 @@
+{
+  "id": 9887,
+  "name": "Rubellite Leggings",
+  "kind": "item",
+  "displayName": {
+    "text": "Rubellite Leggings"
+  },
+  "type": "Armour",
+  "textureInfo": "rubellite_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.19,
+  "heldItemGlb": "rubellite_leggings"
+}

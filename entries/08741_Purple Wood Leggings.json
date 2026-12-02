@@ -1,0 +1,15 @@
+{
+  "id": 8741,
+  "name": "Purple Wood Leggings",
+  "kind": "item",
+  "displayName": {
+    "key": "item:purpleWoodLeggings",
+    "text": "Purple Wood Leggings"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.1
+}

@@ -1,0 +1,15 @@
+{
+  "id": 9500,
+  "name": "Caught Mob Stalker Void",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_stalker_void",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Stalker Void",
+    "rootId": 9500,
+    "caughtMobType": "Stalker"
+  }
+}

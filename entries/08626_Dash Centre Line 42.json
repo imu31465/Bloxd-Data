@@ -1,0 +1,24 @@
+{
+  "id": 8626,
+  "name": "Dash Centre Line 42",
+  "kind": "block",
+  "displayName": {
+    "text": "Dash Centre Line"
+  },
+  "ttb": 500000000000,
+  "textureInfo": "yellow_concrete",
+  "harvestType": "rock",
+  "drops": null,
+  "showInCreativeInven": false,
+  "soundType": {
+    "break": "glass",
+    "place": "glass"
+  },
+  "surfaceVelocity": [
+    0,
+    0,
+    42
+  ],
+  "stackable": true,
+  "atlasIdx": 629
+}

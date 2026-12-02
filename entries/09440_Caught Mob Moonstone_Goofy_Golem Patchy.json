@@ -1,0 +1,15 @@
+{
+  "id": 9440,
+  "name": "Caught Mob Moonstone_Goofy_Golem Patchy",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_moonstone_goofy_golem_patchy",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Moonstone_Goofy_Golem Patchy",
+    "rootId": 9440,
+    "caughtMobType": "Moonstone Goofy Golem"
+  }
+}

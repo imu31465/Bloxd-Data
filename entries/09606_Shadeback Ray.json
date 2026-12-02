@@ -1,0 +1,14 @@
+{
+  "id": 9606,
+  "name": "Shadeback Ray",
+  "kind": "item",
+  "displayName": {
+    "key": "item:shadebackRay",
+    "text": "Shadeback Ray"
+  },
+  "type": "Item",
+  "textureInfo": "shadeback_ray",
+  "weight": 2,
+  "heldItemScale": 1,
+  "stackable": true
+}

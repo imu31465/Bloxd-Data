@@ -1,0 +1,15 @@
+{
+  "id": 9516,
+  "name": "Caught Mob NPC Enoch",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_npc_enoch",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob NPC Enoch",
+    "rootId": 9516,
+    "caughtMobType": "NPC"
+  }
+}

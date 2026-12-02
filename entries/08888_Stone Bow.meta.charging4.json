@@ -1,0 +1,30 @@
+{
+  "id": 8888,
+  "name": "Stone Bow|meta|charging4",
+  "kind": "item",
+  "displayName": {
+    "key": "item:stoneBow",
+    "text": "Stone Bow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "stone_bow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "secondaryDamage": 45,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "stone_bow_charging_4",
+  "meta": {
+    "rootName": "Stone Bow",
+    "rootId": 8885,
+    "metaStr": "meta|charging4",
+    "charging": 4
+  }
+}

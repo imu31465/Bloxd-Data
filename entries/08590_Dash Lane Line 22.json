@@ -1,0 +1,24 @@
+{
+  "id": 8590,
+  "name": "Dash Lane Line 22",
+  "kind": "block",
+  "displayName": {
+    "text": "Dash Lane Line"
+  },
+  "ttb": 500000000000,
+  "textureInfo": "white_concrete",
+  "harvestType": "rock",
+  "drops": null,
+  "showInCreativeInven": false,
+  "soundType": {
+    "break": "glass",
+    "place": "glass"
+  },
+  "surfaceVelocity": [
+    0,
+    0,
+    22
+  ],
+  "stackable": true,
+  "atlasIdx": 627
+}

@@ -1,0 +1,30 @@
+{
+  "id": 9317,
+  "name": "Lime Paint Bow",
+  "kind": "item",
+  "displayName": {
+    "key": "item:limePaintBow",
+    "text": "Lime Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "lime_paint_bow",
+  "rootMetaDesc": "Lime Paint Bow|meta|charging1",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "lime_paint_bow",
+  "meta": {
+    "rootName": "Lime Paint Bow",
+    "rootId": 9317,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

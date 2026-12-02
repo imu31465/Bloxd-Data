@@ -1,0 +1,18 @@
+{
+  "id": 9068,
+  "name": "Splash Heat Resistance Potion",
+  "kind": "item",
+  "displayName": {
+    "key": "item:splashHeatResistancePotion",
+    "text": "Splash Heat Resistance Potion"
+  },
+  "description": {
+    "key": "item:splashHeatResistancePotionDescription",
+    "text": "Gives other players heat resistance"
+  },
+  "type": "Item",
+  "textureInfo": "splash_heat_resistance_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

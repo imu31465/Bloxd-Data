@@ -1,0 +1,15 @@
+{
+  "id": 8751,
+  "name": "Brown Wood Leggings",
+  "kind": "item",
+  "displayName": {
+    "key": "item:brownWoodLeggings",
+    "text": "Brown Wood Leggings"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.1
+}

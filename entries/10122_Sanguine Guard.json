@@ -1,0 +1,19 @@
+{
+  "id": 10122,
+  "name": "Sanguine Guard",
+  "kind": "item",
+  "displayName": {
+    "key": "item:sanguineGuard",
+    "text": "Sanguine Guard"
+  },
+  "description": {
+    "key": "item:swordGuardDescription",
+    "text": "A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword."
+  },
+  "type": "Item",
+  "textureInfo": "sanguine_guard",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

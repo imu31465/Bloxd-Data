@@ -1,0 +1,15 @@
+{
+  "id": 9914,
+  "name": "Serpentite Leggings",
+  "kind": "item",
+  "displayName": {
+    "text": "Serpentite Leggings"
+  },
+  "type": "Armour",
+  "textureInfo": "serpentite_leggings",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.19,
+  "heldItemGlb": "serpentite_leggings"
+}

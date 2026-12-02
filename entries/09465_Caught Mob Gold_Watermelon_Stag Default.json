@@ -1,0 +1,15 @@
+{
+  "id": 9465,
+  "name": "Caught Mob Gold_Watermelon_Stag Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_gold_watermelon_stag_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Gold_Watermelon_Stag Default",
+    "rootId": 9465,
+    "caughtMobType": "Gold Watermelon Stag"
+  }
+}

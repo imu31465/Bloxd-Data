@@ -1,0 +1,11 @@
+{
+  "id": 8800,
+  "name": "INTERNAL_MESH_Obsidian Boat",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "obsidian_boat",
+  "heldItemGlb": "Obsidian Boat",
+  "weight": 1,
+  "heldItemScale": 4,
+  "stackable": false
+}

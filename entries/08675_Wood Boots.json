@@ -1,0 +1,15 @@
+{
+  "id": 8675,
+  "name": "Wood Boots",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodBoots",
+    "text": "Wood Boots"
+  },
+  "type": "Armour",
+  "textureInfo": "wood_boots",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.05
+}

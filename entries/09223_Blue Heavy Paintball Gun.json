@@ -1,0 +1,22 @@
+{
+  "id": 9223,
+  "name": "Blue Heavy Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:blueHeavyPaintballGun",
+    "text": "Blue Heavy Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "blue_heavy_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "fireInterval": 1015,
+  "secondaryDamage": 250,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

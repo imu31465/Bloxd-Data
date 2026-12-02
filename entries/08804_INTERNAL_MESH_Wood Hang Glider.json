@@ -1,0 +1,11 @@
+{
+  "id": 8804,
+  "name": "INTERNAL_MESH_Wood Hang Glider",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "hang_glider",
+  "heldItemGlb": "Wood Hang Glider",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

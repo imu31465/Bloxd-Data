@@ -1,0 +1,11 @@
+{
+  "id": 8812,
+  "name": "INTERNAL_MESH_Hovercraft",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "hovercraft",
+  "heldItemGlb": "Hovercraft",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

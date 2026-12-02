@@ -1,0 +1,21 @@
+{
+  "id": 9979,
+  "name": "Spectral Crossbow Charged",
+  "kind": "item",
+  "displayName": {
+    "key": "item:spectralCrossbowCharged",
+    "text": "Spectral Crossbow Charged"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureInfo": "spectral_crossbow_charged",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "secondaryDamage": 68,
+  "holdAsAiming": true,
+  "heldItemGlb": "spectral_crossbow_charged"
+}

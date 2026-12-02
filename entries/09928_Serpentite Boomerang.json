@@ -1,0 +1,23 @@
+{
+  "id": 9928,
+  "name": "Serpentite Boomerang",
+  "kind": "item",
+  "displayName": {
+    "text": "Serpentite Boomerang"
+  },
+  "description": {
+    "key": "item:boomerangDescription",
+    "text": "Throw to do damage, returns automatically"
+  },
+  "type": "Tool",
+  "textureInfo": "serpentite_boomerang",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 20,
+  "secondaryDamage": 20,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 5,
+  "heldItemGlb": "serpentite_boomerang"
+}

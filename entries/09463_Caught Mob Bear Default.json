@@ -1,0 +1,15 @@
+{
+  "id": 9463,
+  "name": "Caught Mob Bear Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_bear_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Bear Default",
+    "rootId": 9463,
+    "caughtMobType": "Bear"
+  }
+}

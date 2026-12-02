@@ -1,0 +1,11 @@
+{
+  "id": 10169,
+  "name": "INTERNAL_MESH_Dash Off Roader Silhouette",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Car Dash Off Roader Silhouette",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

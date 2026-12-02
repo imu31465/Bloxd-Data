@@ -1,0 +1,30 @@
+{
+  "id": 9840,
+  "name": "Amethite Crossbow",
+  "kind": "item",
+  "displayName": {
+    "text": "Amethite Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "diamond_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "rootMetaDesc": "Amethite Crossbow|meta|charging1",
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "amethite_crossbow",
+  "heldItemGlb": "amethite_crossbow",
+  "meta": {
+    "rootName": "Amethite Crossbow",
+    "rootId": 9840,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}
