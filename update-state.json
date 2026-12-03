@@ -1,17 +1,17 @@
 {
   "lastBundle": {
-    "file": "/static/js/rnibpp.main.06cc369f.js",
-    "url": "https://bloxd.io/static/js/rnibpp.main.06cc369f.js",
-    "sha256": "e98139009aedde8c4f6e2d96be2c0574d26cfb90db3a5025d3fe363d039d4c4c"
+    "file": "/static/js/gn1nl.main.b9ab5dee.js",
+    "url": "https://bloxd.io/static/js/gn1nl.main.b9ab5dee.js",
+    "sha256": "16b430d1c563204420f5425aa1bbd4c27c86e7631467a68c2b6383cd2a756ab1"
   },
   "lastDiff": {
     "firstRun": false,
-    "prevCount": 10118,
+    "prevCount": 10201,
     "nextCount": 10201,
-    "added": 83,
+    "added": 0,
     "removed": 0,
-    "idChanged": 1539,
-    "entryFilesChanged": 1622
+    "idChanged": 0,
+    "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-12-02T15:39:17.302Z"
+  "lastRunAt": "2026-12-03T16:12:23.560Z"
 }

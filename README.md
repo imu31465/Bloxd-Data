@@ -1,7 +1,7 @@
 # Bloxd.io Block/Item Data
 
-Source: bloxd.io main bundle (/static/js/rnibpp.main.06cc369f.js)
-Extracted: 2026-12-02T15:39:17.302Z
+Source: bloxd.io main bundle (/static/js/gn1nl.main.b9ab5dee.js)
+Extracted: 2026-12-03T16:12:23.560Z
 
 Extraction executes the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses.
 IDs and properties therefore match the live game (verified against the hardcoded ID table in the bundle).
@@ -16,8 +16,8 @@ Run it manually with `node update.js`, `--force` (re-extract even if unchanged),
 
 ## Layout
 
-- CHANGES.md : latest additions/removals for blocks and items; names, kind, item type, and optional display names come from each matching `entries/*.json` record
-- ID-CHANGES.md : latest ID changes for blocks and items, using the same per-entry JSON source. Current entry names link directly to their JSON file.
+- CHANGES.md : diff produced by the most recent update (added / removed, with texture thumbnails)
+- ID-CHANGES.md : ID changes from the most recent update, with texture thumbnails
 - HISTORY.md : diffs from older updates, text-only (thumbnails would exceed GitHub's 512 KB render limit)
 - entries.json : id↔name map for all entries (block+item) as [{id, name}] (sorted by id, contiguous 0..N)
 - entries/     : one JSON per entry (file name starts with the 5-digit zero-padded ID, so name order = ID order; `kind` distinguishes block/item)
