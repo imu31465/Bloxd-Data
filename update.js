@@ -2055,7 +2055,7 @@ Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md 
   fs.writeFileSync(path.join(STAGING, 'README.md'), readme);
 
   const prevMaps = mapsFromArrays(prevSnap);
-  const nextMaps = mapsFromArrays({ blocks: staged.blocksArr, items: staged.itemsArr, dir: STAGING });
+  const nextMaps = mapsFromArrays({ entries: staged.entriesArr, dir: STAGING });
   const diff = diffNameToId(prevMaps, nextMaps);
   const s = diff.summary;
   const isZeroDiff = !diff.firstRun && !s.added && !s.removed && !s.idChanged;
