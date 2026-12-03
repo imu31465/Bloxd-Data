@@ -1561,7 +1561,7 @@ function fmtList(rows, snap, texIdx, options = {}) {
       : '';
     const entryFile = options.linkJson && snap && snap.entryFileByName && snap.entryFileByName[r.name];
     const nameLabel = entryFile
-      ? '[' + escapeMarkdownLabel(name) + '](entries/' + encodeURIComponent(entryFile) + ')'
+      ? '[' + escapeMarkdownLabel(name) + '](entries/' + encodeURIComponent(entryFile).replace(/[()']/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase()) + ')'
       : escapeMarkdownLabel(name);
 
     // Resolve canonical name/kind/display/type from the per-entry JSON. Keep texture
@@ -1896,6 +1896,7 @@ function selfTestChangelogEntryJson() {
     writeSnapshot(nextDir, [
       { id: 42, name: 'Moved Block', kind: 'block', displayName: { text: 'Decorative Block' } },
       { id: 43, name: 'New Block', kind: 'block' },
+      { id: 44, name: 'Deposit Seed (Copper)', kind: 'item', type: 'Resource' },
       { id: 51, name: 'Moved Item', kind: 'item', type: 'Tool', displayName: { text: 'Example Tool' } },
     ]);
 
@@ -1912,6 +1913,7 @@ function selfTestChangelogEntryJson() {
     const idChanges = idChangesMarkdown(diff, { nextSnap: next, texIdx: new Map() });
 
     assert.ok(changes.includes('[New Block](entries/00043_New%20Block.json) (block): **43**'));
+    assert.ok(changes.includes('[Deposit Seed (Copper)](entries/00044_Deposit%20Seed%20%28Copper%29.json) (item · Resource): **44**'));
     assert.ok(changes.includes('Removed Block (block)'));
     assert.ok(idChanges.includes('[Moved Block](entries/00042_Moved%20Block.json) (block) — display: Decorative Block: 41 -> **42**'));
     assert.ok(idChanges.includes('[Moved Item](entries/00051_Moved%20Item.json) (item · Tool) — display: Example Tool: 50 -> **51**'));
