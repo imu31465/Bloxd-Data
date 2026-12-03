@@ -64,40 +64,10 @@
 - ![Dash Road 44](textures/08627_Dash%20Road%2044.png "texture") Dash Road 44 (block): **8627**
 - ![Dash Lane Line 44](textures/08628_Dash%20Lane%20Line%2044.png "texture") Dash Lane Line 44 (block): **8628**
 - ![Dash Centre Line 44](textures/08629_Dash%20Centre%20Line%2044.png "texture") Dash Centre Line 44 (block): **8629**
-- ![INTERNAL_MESH_Dash Off Roader Silhouette](textures/10169_INTERNAL_MESH_Dash%20Off%20Roader%20Silhouette.png "texture") INTERNAL_MESH_Dash Off Roader Silhouette (item): **10169**
-- ![INTERNAL_MESH_Dash Hovercraft Silhouette](textures/10170_INTERNAL_MESH_Dash%20Hovercraft%20Silhouette.png "texture") INTERNAL_MESH_Dash Hovercraft Silhouette (item): **10170**
-- ![INTERNAL_MESH_Dash Armored Car Silhouette](textures/10171_INTERNAL_MESH_Dash%20Armored%20Car%20Silhouette.png "texture") INTERNAL_MESH_Dash Armored Car Silhouette (item): **10171**
-- ![INTERNAL_MESH_Dash Motorcycle Silhouette](textures/10172_INTERNAL_MESH_Dash%20Motorcycle%20Silhouette.png "texture") INTERNAL_MESH_Dash Motorcycle Silhouette (item): **10172**
-- ![INTERNAL_MESH_Dash Muscle Car Silhouette](textures/10173_INTERNAL_MESH_Dash%20Muscle%20Car%20Silhouette.png "texture") INTERNAL_MESH_Dash Muscle Car Silhouette (item): **10173**
-- ![INTERNAL_MESH_Dash Truck Silhouette](textures/10174_INTERNAL_MESH_Dash%20Truck%20Silhouette.png "texture") INTERNAL_MESH_Dash Truck Silhouette (item): **10174**
-- ![INTERNAL_MESH_Dash Monster Truck Silhouette](textures/10175_INTERNAL_MESH_Dash%20Monster%20Truck%20Silhouette.png "texture") INTERNAL_MESH_Dash Monster Truck Silhouette (item): **10175**
-- ![INTERNAL_MESH_Dash F1 Racer Silhouette](textures/10176_INTERNAL_MESH_Dash%20F1%20Racer%20Silhouette.png "texture") INTERNAL_MESH_Dash F1 Racer Silhouette (item): **10176**
-- ![INTERNAL_MESH_Dash Police Interceptor Silhouette](textures/10177_INTERNAL_MESH_Dash%20Police%20Interceptor%20Silhouette.png "texture") INTERNAL_MESH_Dash Police Interceptor Silhouette (item): **10177**
-- ![INTERNAL_MESH_Dash Amphibious Buggy Silhouette](textures/10178_INTERNAL_MESH_Dash%20Amphibious%20Buggy%20Silhouette.png "texture") INTERNAL_MESH_Dash Amphibious Buggy Silhouette (item): **10178**
-- ![INTERNAL_MESH_Dash City Mini Silhouette](textures/10179_INTERNAL_MESH_Dash%20City%20Mini%20Silhouette.png "texture") INTERNAL_MESH_Dash City Mini Silhouette (item): **10179**
-- ![INTERNAL_MESH_Dash Driver 0](textures/10180_INTERNAL_MESH_Dash%20Driver%200.png "texture") INTERNAL_MESH_Dash Driver 0 (item): **10180**
-- ![INTERNAL_MESH_Dash Driver 1](textures/10181_INTERNAL_MESH_Dash%20Driver%201.png "texture") INTERNAL_MESH_Dash Driver 1 (item): **10181**
-- ![INTERNAL_MESH_Dash Driver 2](textures/10182_INTERNAL_MESH_Dash%20Driver%202.png "texture") INTERNAL_MESH_Dash Driver 2 (item): **10182**
-- ![INTERNAL_MESH_Dash Driver 3](textures/10183_INTERNAL_MESH_Dash%20Driver%203.png "texture") INTERNAL_MESH_Dash Driver 3 (item): **10183**
-- ![INTERNAL_MESH_Dash Driver 4](textures/10184_INTERNAL_MESH_Dash%20Driver%204.png "texture") INTERNAL_MESH_Dash Driver 4 (item): **10184**
-- ![City Mini](textures/10185_City%20Mini.png "texture") City Mini (item): **10185**
-- ![INTERNAL_MESH_City Mini](textures/10186_INTERNAL_MESH_City%20Mini.png "texture") INTERNAL_MESH_City Mini (item): **10186**
-- ![Muscle Car](textures/10187_Muscle%20Car.png "texture") Muscle Car (item): **10187**
-- ![INTERNAL_MESH_Muscle Car](textures/10188_INTERNAL_MESH_Muscle%20Car.png "texture") INTERNAL_MESH_Muscle Car (item): **10188**
-- ![Police Car](textures/10189_Police%20Car.png "texture") Police Car (item): **10189**
-- ![INTERNAL_MESH_Police Car](textures/10190_INTERNAL_MESH_Police%20Car.png "texture") INTERNAL_MESH_Police Car (item): **10190**
-- ![F1 Racer](textures/10191_F1%20Racer.png "texture") F1 Racer (item): **10191**
-- ![INTERNAL_MESH_F1 Racer](textures/10192_INTERNAL_MESH_F1%20Racer.png "texture") INTERNAL_MESH_F1 Racer (item): **10192**
-- ![Truck](textures/10193_Truck.png "texture") Truck (item): **10193**
-- ![INTERNAL_MESH_Truck](textures/10194_INTERNAL_MESH_Truck.png "texture") INTERNAL_MESH_Truck (item): **10194**
-- ![Monster Truck](textures/10195_Monster%20Truck.png "texture") Monster Truck (item): **10195**
-- ![INTERNAL_MESH_Monster Truck](textures/10196_INTERNAL_MESH_Monster%20Truck.png "texture") INTERNAL_MESH_Monster Truck (item): **10196**
-- ![Amphibious Buggy](textures/10197_Amphibious%20Buggy.png "texture") Amphibious Buggy (item): **10197**
-- ![INTERNAL_MESH_Amphibious Buggy](textures/10198_INTERNAL_MESH_Amphibious%20Buggy.png "texture") INTERNAL_MESH_Amphibious Buggy (item): **10198**
-- ![Motorcycle](textures/10199_Motorcycle.png "texture") Motorcycle (item): **10199**
-- ![INTERNAL_MESH_Motorcycle](textures/10200_INTERNAL_MESH_Motorcycle.png "texture") INTERNAL_MESH_Motorcycle (item): **10200**
 
 </details>
+
+- 32 item entries omitted from the public changelog.
 
 ID changes: [ID-CHANGES.md](ID-CHANGES.md)
 Older updates: [HISTORY.md](HISTORY.md)

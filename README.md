@@ -16,8 +16,8 @@ Run it manually with `node update.js`, `--force` (re-extract even if unchanged),
 
 ## Layout
 
-- CHANGES.md : diff produced by the most recent update (added / removed, with texture thumbnails)
-- ID-CHANGES.md : ID changes from the most recent update, with texture thumbnails
+- CHANGES.md : latest block additions/removals; names, kind, and optional display names are read from each matching `entries/*.json` record
+- ID-CHANGES.md : latest block ID changes, using the same per-entry JSON source. Individual item names/IDs are omitted from the public changelog.
 - HISTORY.md : diffs from older updates, text-only (thumbnails would exceed GitHub's 512 KB render limit)
 - entries.json : id↔name map for all entries (block+item) as [{id, name}] (sorted by id, contiguous 0..N)
 - entries/     : one JSON per entry (file name starts with the 5-digit zero-padded ID, so name order = ID order; `kind` distinguishes block/item)

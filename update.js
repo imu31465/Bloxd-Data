@@ -1212,19 +1212,38 @@ function sanitizeFilename(name) {
   return s;
 }
 
-// Restore kind from entries.json ([{id,name}]) (search new format, then legacy folders)
-function guessKind(baseDir, name, id) {
-  const fname = `${String(id).padStart(5, '0')}_${sanitizeFilename(name)}.json`;
-  for (const d of ['entries', 'blocks', 'items']) {
+// Read the canonical per-entry JSON. entries.json is only the compact ID/name index;
+// changelog labels and display metadata come from the matching entries/*.json record.
+function readEntryRecord(baseDir, name, id) {
+  const fname = String(id).padStart(5, '0') + '_' + sanitizeFilename(name) + '.json';
+  const entriesDir = path.join(baseDir, 'entries');
+  if (fs.existsSync(entriesDir)) {
+    const fp = path.join(entriesDir, fname);
+    if (!fs.existsSync(fp)) throw new Error('Missing per-entry JSON: ' + fp);
+    let entry;
     try {
-      const fp = path.join(baseDir, d, fname);
-      if (!fs.existsSync(fp)) continue;
-      const j = JSON.parse(fs.readFileSync(fp, 'utf8'));
-      if (j.kind) return j.kind;
-      return d === 'items' ? 'item' : 'block';
+      entry = JSON.parse(fs.readFileSync(fp, 'utf8'));
+    } catch (e) {
+      throw new Error('Invalid per-entry JSON ' + fp + ': ' + e.message);
+    }
+    if (!entry || Number(entry.id) !== Number(id) || entry.name !== name) {
+      throw new Error('Per-entry JSON identity mismatch: ' + fp + ' (expected ' + id + '/' + name + ')');
+    }
+    return { entry, folder: 'entries' };
+  }
+
+  // Backward compatibility for snapshots created with the legacy layout.
+  for (const folder of ['blocks', 'items']) {
+    const fp = path.join(baseDir, folder, fname);
+    if (!fs.existsSync(fp)) continue;
+    try {
+      const entry = JSON.parse(fs.readFileSync(fp, 'utf8'));
+      if (entry && Number(entry.id) === Number(id) && entry.name === name) {
+        return { entry, folder };
+      }
     } catch (_) {}
   }
-  return '';
+  return null;
 }
 
 // Omit meta for base entries (only {rootName, rootId, metaStr}) and drop null keys as well
@@ -1356,16 +1375,24 @@ function readSnapshot(dir) {
 function mapsFromArrays(snap) {
   if (!snap) return null;
   const nameToId = {}, idToName = {}, kindOf = {};
+  const entryDataByName = Object.create(null);
   if (snap.entries) {
-    // entries.json only has [{id,name}], so restore kind from the per-entry JSON
-    for (const e of snap.entries) { nameToId[e.name] = e.id; idToName[String(e.id)] = e.name; }
+    // entries.json remains the compact diff index; display fields are read from
+    // the matching entries/<id>_<name>.json record.
     const baseDir = snap.dir || OUT;
-    for (const e of snap.entries) kindOf[e.name] = guessKind(baseDir, e.name, e.id);
-    return { nameToId, idToName, kindOf };
+    for (const e of snap.entries) {
+      nameToId[e.name] = e.id;
+      idToName[String(e.id)] = e.name;
+      const record = readEntryRecord(baseDir, e.name, e.id);
+      if (!record) continue;
+      entryDataByName[e.name] = record.entry;
+      kindOf[e.name] = record.entry.kind || (record.folder === 'items' ? 'item' : 'block');
+    }
+    return { nameToId, idToName, kindOf, entryDataByName };
   }
   for (const e of snap.blocks || []) { nameToId[e.name] = e.id; idToName[String(e.id)] = e.name; kindOf[e.name] = 'block'; }
   for (const e of snap.items || []) { nameToId[e.name] = e.id; idToName[String(e.id)] = e.name; kindOf[e.name] = 'item'; }
-  return { nameToId, idToName, kindOf };
+  return { nameToId, idToName, kindOf, entryDataByName };
 }
 
 function diffNameToId(prev, next) {
@@ -1504,28 +1531,55 @@ function countChangedEntryFiles(stagingDir, outDir) {
   return changed;
 }
 
+function escapeMarkdownLabel(value) {
+  return String(value).replace(/\[/g, '\\[').replace(/\]/g, '\\]');
+}
+
 function fmtList(rows, snap, texIdx) {
   if (!rows.length) return '_none_';
-  const lines = rows.map((r) => {
-    const kind = kindOfEntry(snap, r.name);
-    const tag = kind ? ` (${kind === 'block' ? 'block' : 'item'})` : '';
-    // texture thumbnail to the left of the name (only when the PNG exists in textures/)
-    // encode ( ) too: a ')' inside the URL would end the markdown link destination
-    let img = '';
-    if (texIdx && texIdx.has(r.name)) img = `![${r.name.replace(/[\[\]]/g, '')}](textures/${encodeURIComponent(texIdx.get(r.name)).replace(/[()']/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase())} "texture") `;
-    if (r.from !== undefined) return `- ${img}${r.name}${tag}: ${r.from} -> **${r.to}**`;
-    return `- ${img}${r.name}${tag}: **${r.id}**`;
+
+  // Item entries can include weapon-related game data. Keep the public changelog to
+  // block records rather than turning item records into a browsable item catalogue.
+  const visibleRows = rows.filter((r) => {
+    const data = snap && snap.entryDataByName && snap.entryDataByName[r.name];
+    const kind = (data && data.kind) || kindOfEntry(snap, r.name);
+    return kind !== 'item';
   });
-  return lines.join('\n');
+  const omittedItems = rows.length - visibleRows.length;
+  const lines = visibleRows.map((r) => {
+    const data = snap && snap.entryDataByName && snap.entryDataByName[r.name];
+    const name = data && typeof data.name === 'string' ? data.name : r.name;
+    const kind = (data && data.kind) || kindOfEntry(snap, r.name);
+    const tag = kind ? ' (' + (kind === 'block' ? 'block' : 'item') + ')' : '';
+    const displayName = data && data.displayName && typeof data.displayName.text === 'string'
+      ? data.displayName.text.trim().replace(/\s+/g, ' ')
+      : '';
+    const displayTag = displayName && displayName !== name ? ' — display: ' + displayName : '';
+
+    // Keep the existing texture thumbnail, but resolve label/kind/display metadata
+    // from the canonical per-entry JSON rather than the compact diff index.
+    let img = '';
+    if (texIdx && texIdx.has(r.name)) {
+      img = '![' + name.replace(/[\[\]]/g, '') + '](textures/' +
+        encodeURIComponent(texIdx.get(r.name)).replace(/[()']/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase()) +
+        ' "texture") ';
+    }
+    if (r.from !== undefined) return '- ' + img + escapeMarkdownLabel(name) + tag + displayTag + ': ' + r.from + ' -> **' + r.to + '**';
+    return '- ' + img + escapeMarkdownLabel(name) + tag + displayTag + ': **' + r.id + '**';
+  });
+  if (omittedItems) {
+    lines.push('- ' + omittedItems + ' item entr' + (omittedItems === 1 ? 'y' : 'ies') + ' omitted from the public changelog');
+  }
+  return lines.length ? lines.join('\n') : '_No block entries in this section._';
 }
 
 function sectionBlock(title, rows, snap, texIdx) {
   if (!rows.length) return null;
-  const label = `${title} (${rows.length})`;
+  const label = title + ' (' + rows.length + ')';
   if (rows.length <= INLINE_LIST_MAX) {
-    return [`## ${label}`, '', fmtList(rows, snap, texIdx), ''].join('\n');
+    return ['## ' + label, '', fmtList(rows, snap, texIdx), ''].join('\n');
   }
-  return ['<details>', `<summary>${label}</summary>`, '', fmtList(rows, snap, texIdx), '', '</details>', ''].join('\n');
+  return ['<details>', '<summary>' + label + '</summary>', '', fmtList(rows, snap, texIdx), '', '</details>', ''].join('\n');
 }
 
 // Remove the H1 and every check-status line ("Latest checked build" / legacy "Last check" /
@@ -1545,7 +1599,9 @@ function slimHistory(md) {
 function stripHistoryImages(md) {
   return String(md || '')
     .split('\n')
-    .map((l) => l.replace(/!\[[^\]]*\]\(textures\/[^)]*\s"texture"\)\s*/g, ''))
+    .map((line) => line
+      .replace(/!\[[^\]]*\]\(textures\/[^)]*\s"texture"\)\s*/g, '')
+      .replace(/\[([^\]]+)\]\(entries\/[^)]*\.json\)/g, '$1'))
     .join('\n');
 }
 
@@ -1809,10 +1865,67 @@ The \`meta\` field (rootName / rootId / metaStr) refers back to the base entry.
 `;
 }
 
+// Offline regression test for JSON-backed changelog labels and display metadata.
+function selfTestChangelogEntryJson() {
+  const assert = require('assert').strict;
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'bloxd-changelog-json-test-'));
+  const previousDir = path.join(root, 'previous');
+  const nextDir = path.join(root, 'next');
+  const writeSnapshot = (dir, entries) => {
+    const entryDir = path.join(dir, 'entries');
+    fs.mkdirSync(entryDir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'entries.json'), JSON.stringify(entries.map(({ id, name }) => ({ id, name })), null, 2));
+    for (const entry of entries) {
+      const filename = String(entry.id).padStart(5, '0') + '_' + sanitizeFilename(entry.name) + '.json';
+      fs.writeFileSync(path.join(entryDir, filename), JSON.stringify(entry, null, 2));
+    }
+  };
+
+  try {
+    writeSnapshot(previousDir, [
+      { id: 1, name: 'Removed Ore', kind: 'block', displayName: { text: 'Old Ore' } },
+      { id: 41, name: 'Test Block', kind: 'block', displayName: { text: 'Decorative Block' } },
+      { id: 50, name: 'Hidden Entry', kind: 'item' },
+    ]);
+    writeSnapshot(nextDir, [
+      { id: 42, name: 'Test Block', kind: 'block', displayName: { text: 'Decorative Block' } },
+      { id: 43, name: 'New Block', kind: 'block' },
+      { id: 51, name: 'Hidden Entry', kind: 'item' },
+    ]);
+
+    const previous = mapsFromArrays(readSnapshot(previousDir));
+    const next = mapsFromArrays(readSnapshot(nextDir));
+    const diff = diffNameToId(previous, next);
+    const changes = changesMarkdown(diff, {
+      runAt: '2026-01-01T00:00:00.000Z',
+      bundleUrl: 'https://bloxd.io/test.bundle.js',
+      nextSnap: next,
+      prevSnap: previous,
+      texIdx: new Map(),
+    });
+    const idChanges = idChangesMarkdown(diff, { nextSnap: next, texIdx: new Map() });
+
+    assert.ok(changes.includes('New Block (block): **43**'));
+    assert.ok(changes.includes('Removed Ore (block)'));
+    assert.ok(changes.includes('1 item entry omitted from the public changelog'));
+    assert.ok(idChanges.includes('Test Block (block) — display: Decorative Block: 41 -> **42**'));
+    assert.ok(idChanges.includes('1 item entry omitted from the public changelog'));
+    assert.ok(!changes.includes('Hidden Entry'));
+    assert.ok(!idChanges.includes('Hidden Entry'));
+    console.log('Changelog JSON self-test: PASS (block labels, display metadata, and item suppression)');
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+}
+
 // ============================================================================
 // 10. Main
 // ============================================================================
 async function main() {
+  if (process.argv.includes('--self-test-changelog-json')) {
+    selfTestChangelogEntryJson();
+    return;
+  }
   if (process.argv.includes('--help') || process.argv.includes('-h')) {
     console.log(`Bloxd.io data update script
 
@@ -1965,6 +2078,7 @@ Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md 
   fs.writeFileSync(path.join(STAGING, 'ID-CHANGES.md'), idChangesMarkdown(diff, {
     runAt: extractedAt,
     bundleUrl: info ? `${info.url}` : null,
+    nextSnap: nextMaps,
     texIdx,
   }));
 

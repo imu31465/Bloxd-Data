@@ -37,6 +37,9 @@ jobs:
       - name: Validate update script
         run: node --check update.js
 
+      - name: Test JSON-backed changelog rendering
+        run: node update.js --self-test-changelog-json
+
       - name: Run update.js
         run: node update.js
         env:
