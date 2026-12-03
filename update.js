@@ -1229,7 +1229,7 @@ function readEntryRecord(baseDir, name, id) {
     if (!entry || Number(entry.id) !== Number(id) || entry.name !== name) {
       throw new Error('Per-entry JSON identity mismatch: ' + fp + ' (expected ' + id + '/' + name + ')');
     }
-    return { entry, folder: 'entries' };
+    return { entry, folder: 'entries', fileName: fname };
   }
 
   // Backward compatibility for snapshots created with the legacy layout.
@@ -1376,9 +1376,10 @@ function mapsFromArrays(snap) {
   if (!snap) return null;
   const nameToId = {}, idToName = {}, kindOf = {};
   const entryDataByName = Object.create(null);
+  const entryFileByName = Object.create(null);
   if (snap.entries) {
-    // entries.json remains the compact diff index; display fields are read from
-    // the matching entries/<id>_<name>.json record.
+    // entries.json is the compact diff index; all item/block metadata is loaded from
+    // the canonical per-entry JSON and validated against the index identity.
     const baseDir = snap.dir || OUT;
     for (const e of snap.entries) {
       nameToId[e.name] = e.id;
@@ -1387,12 +1388,13 @@ function mapsFromArrays(snap) {
       if (!record) continue;
       entryDataByName[e.name] = record.entry;
       kindOf[e.name] = record.entry.kind || (record.folder === 'items' ? 'item' : 'block');
+      if (record.folder === 'entries') entryFileByName[e.name] = record.fileName;
     }
-    return { nameToId, idToName, kindOf, entryDataByName };
+    return { nameToId, idToName, kindOf, entryDataByName, entryFileByName };
   }
   for (const e of snap.blocks || []) { nameToId[e.name] = e.id; idToName[String(e.id)] = e.name; kindOf[e.name] = 'block'; }
   for (const e of snap.items || []) { nameToId[e.name] = e.id; idToName[String(e.id)] = e.name; kindOf[e.name] = 'item'; }
-  return { nameToId, idToName, kindOf, entryDataByName };
+  return { nameToId, idToName, kindOf, entryDataByName, entryFileByName };
 }
 
 function diffNameToId(prev, next) {
@@ -1535,51 +1537,55 @@ function escapeMarkdownLabel(value) {
   return String(value).replace(/\[/g, '\\[').replace(/\]/g, '\\]');
 }
 
-function fmtList(rows, snap, texIdx) {
-  if (!rows.length) return '_none_';
+function escapeMarkdownLabel(value) {
+  return String(value).replace(/\\/g, '\\\\').replace(/\[/g, '\\[').replace(/\]/g, '\\]');
+}
 
-  // Item entries can include weapon-related game data. Keep the public changelog to
-  // block records rather than turning item records into a browsable item catalogue.
-  const visibleRows = rows.filter((r) => {
-    const data = snap && snap.entryDataByName && snap.entryDataByName[r.name];
-    const kind = (data && data.kind) || kindOfEntry(snap, r.name);
-    return kind !== 'item';
-  });
-  const omittedItems = rows.length - visibleRows.length;
-  const lines = visibleRows.map((r) => {
+function fmtList(rows, snap, texIdx, options = {}) {
+  if (!rows.length) return '_none_';
+  const lines = rows.map((r) => {
     const data = snap && snap.entryDataByName && snap.entryDataByName[r.name];
     const name = data && typeof data.name === 'string' ? data.name : r.name;
     const kind = (data && data.kind) || kindOfEntry(snap, r.name);
-    const tag = kind ? ' (' + (kind === 'block' ? 'block' : 'item') + ')' : '';
+    const itemType = kind === 'item' && data && typeof data.type === 'string'
+      ? data.type.trim().replace(/\s+/g, ' ')
+      : '';
+    const tag = kind
+      ? ' (' + (kind === 'block' ? 'block' : 'item') + (itemType ? ' · ' + itemType : '') + ')'
+      : '';
     const displayName = data && data.displayName && typeof data.displayName.text === 'string'
       ? data.displayName.text.trim().replace(/\s+/g, ' ')
       : '';
-    const displayTag = displayName && displayName !== name ? ' — display: ' + displayName : '';
+    const displayTag = displayName && displayName !== name
+      ? ' — display: ' + escapeMarkdownLabel(displayName)
+      : '';
+    const entryFile = options.linkJson && snap && snap.entryFileByName && snap.entryFileByName[r.name];
+    const nameLabel = entryFile
+      ? '[' + escapeMarkdownLabel(name) + '](entries/' + encodeURIComponent(entryFile) + ')'
+      : escapeMarkdownLabel(name);
 
-    // Keep the existing texture thumbnail, but resolve label/kind/display metadata
-    // from the canonical per-entry JSON rather than the compact diff index.
+    // Resolve canonical name/kind/display/type from the per-entry JSON. Keep texture
+    // thumbnails alongside them. Only current entries are linked: removed rows refer
+    // to the previous snapshot, whose files are not present after the directory swap.
     let img = '';
     if (texIdx && texIdx.has(r.name)) {
       img = '![' + name.replace(/[\[\]]/g, '') + '](textures/' +
         encodeURIComponent(texIdx.get(r.name)).replace(/[()']/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase()) +
         ' "texture") ';
     }
-    if (r.from !== undefined) return '- ' + img + escapeMarkdownLabel(name) + tag + displayTag + ': ' + r.from + ' -> **' + r.to + '**';
-    return '- ' + img + escapeMarkdownLabel(name) + tag + displayTag + ': **' + r.id + '**';
+    if (r.from !== undefined) return '- ' + img + nameLabel + tag + displayTag + ': ' + r.from + ' -> **' + r.to + '**';
+    return '- ' + img + nameLabel + tag + displayTag + ': **' + r.id + '**';
   });
-  if (omittedItems) {
-    lines.push('- ' + omittedItems + ' item entr' + (omittedItems === 1 ? 'y' : 'ies') + ' omitted from the public changelog');
-  }
-  return lines.length ? lines.join('\n') : '_No block entries in this section._';
+  return lines.join('\n');
 }
 
-function sectionBlock(title, rows, snap, texIdx) {
+function sectionBlock(title, rows, snap, texIdx, options = {}) {
   if (!rows.length) return null;
   const label = title + ' (' + rows.length + ')';
   if (rows.length <= INLINE_LIST_MAX) {
-    return ['## ' + label, '', fmtList(rows, snap, texIdx), ''].join('\n');
+    return ['## ' + label, '', fmtList(rows, snap, texIdx, options), ''].join('\n');
   }
-  return ['<details>', '<summary>' + label + '</summary>', '', fmtList(rows, snap, texIdx), '', '</details>', ''].join('\n');
+  return ['<details>', '<summary>' + label + '</summary>', '', fmtList(rows, snap, texIdx, options), '', '</details>', ''].join('\n');
 }
 
 // Remove the H1 and every check-status line ("Latest checked build" / legacy "Last check" /
@@ -1649,7 +1655,7 @@ function changesMarkdown(diff, info = {}) {
     L.push(`| Removed | ${s.removed} |`);
     L.push(`| ID changed | ${s.idChanged} |`);
     L.push('');
-    if (s.added) { L.push(sectionBlock('Added', diff.added, info.nextSnap, info.texIdx)); L.push(''); }
+    if (s.added) { L.push(sectionBlock('Added', diff.added, info.nextSnap, info.texIdx, { linkJson: true })); L.push(''); }
     if (s.removed) { L.push(sectionBlock('Removed', diff.removed, info.prevSnap, info.texIdx)); L.push(''); }
   }
   L.push('ID changes: [ID-CHANGES.md](ID-CHANGES.md)');
@@ -1676,7 +1682,7 @@ function idChangesMarkdown(diff, info = {}) {
   }
   L.push('');
   if (!diff.firstRun && s.idChanged) {
-    L.push(sectionBlock('ID changed', diff.idChanged, info.nextSnap, info.texIdx));
+    L.push(sectionBlock('ID changed', diff.idChanged, info.nextSnap, info.texIdx, { linkJson: true }));
     L.push('');
   } else {
     L.push('No ID changes in this update.');
@@ -1883,14 +1889,14 @@ function selfTestChangelogEntryJson() {
 
   try {
     writeSnapshot(previousDir, [
-      { id: 1, name: 'Removed Ore', kind: 'block', displayName: { text: 'Old Ore' } },
-      { id: 41, name: 'Test Block', kind: 'block', displayName: { text: 'Decorative Block' } },
-      { id: 50, name: 'Hidden Entry', kind: 'item' },
+      { id: 1, name: 'Removed Block', kind: 'block', displayName: { text: 'Old Block' } },
+      { id: 41, name: 'Moved Block', kind: 'block', displayName: { text: 'Decorative Block' } },
+      { id: 50, name: 'Moved Item', kind: 'item', type: 'Tool', displayName: { text: 'Example Tool' } },
     ]);
     writeSnapshot(nextDir, [
-      { id: 42, name: 'Test Block', kind: 'block', displayName: { text: 'Decorative Block' } },
+      { id: 42, name: 'Moved Block', kind: 'block', displayName: { text: 'Decorative Block' } },
       { id: 43, name: 'New Block', kind: 'block' },
-      { id: 51, name: 'Hidden Entry', kind: 'item' },
+      { id: 51, name: 'Moved Item', kind: 'item', type: 'Tool', displayName: { text: 'Example Tool' } },
     ]);
 
     const previous = mapsFromArrays(readSnapshot(previousDir));
@@ -1905,14 +1911,12 @@ function selfTestChangelogEntryJson() {
     });
     const idChanges = idChangesMarkdown(diff, { nextSnap: next, texIdx: new Map() });
 
-    assert.ok(changes.includes('New Block (block): **43**'));
-    assert.ok(changes.includes('Removed Ore (block)'));
-    assert.ok(changes.includes('1 item entry omitted from the public changelog'));
-    assert.ok(idChanges.includes('Test Block (block) — display: Decorative Block: 41 -> **42**'));
-    assert.ok(idChanges.includes('1 item entry omitted from the public changelog'));
-    assert.ok(!changes.includes('Hidden Entry'));
-    assert.ok(!idChanges.includes('Hidden Entry'));
-    console.log('Changelog JSON self-test: PASS (block labels, display metadata, and item suppression)');
+    assert.ok(changes.includes('[New Block](entries/00043_New%20Block.json) (block): **43**'));
+    assert.ok(changes.includes('Removed Block (block)'));
+    assert.ok(idChanges.includes('[Moved Block](entries/00042_Moved%20Block.json) (block) — display: Decorative Block: 41 -> **42**'));
+    assert.ok(idChanges.includes('[Moved Item](entries/00051_Moved%20Item.json) (item · Tool) — display: Example Tool: 50 -> **51**'));
+    assert.ok(stripHistoryImages('[Moved Item](entries/00051_Moved%20Item.json)').includes('Moved Item'));
+    console.log('Changelog JSON self-test: PASS (added, removed, block/item ID changes, JSON links, and display metadata)');
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
