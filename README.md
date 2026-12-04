@@ -1,7 +1,7 @@
 # Bloxd.io Block/Item Data
 
-Source: bloxd.io main bundle (/static/js/tjvbl.main.ddc90569.js)
-Extracted: 2026-12-04T16:44:24.159Z
+Source: bloxd.io main bundle (/static/js/03psyh.main.04fd175c.js)
+Extracted: 2026-12-04T17:35:20.439Z
 
 Extraction executes the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses.
 IDs and properties therefore match the live game (verified against the hardcoded ID table in the bundle).
