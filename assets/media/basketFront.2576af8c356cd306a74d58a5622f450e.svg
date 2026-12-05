@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" shape-rendering="crispEdges">
+<path fill="#cc3337" fill-rule="evenodd" d="M4 30h56v20H4z M10 33h4v4h-4z M18 33h4v4h-4z M26 33h4v4h-4z M34 33h4v4h-4z M42 33h4v4h-4z M50 33h4v4h-4z M10 41h4v4h-4z M18 41h4v4h-4z M26 41h4v4h-4z M34 41h4v4h-4z M42 41h4v4h-4z M50 41h4v4h-4z"/>
+<rect x="2" y="26" width="60" height="4" fill="#e2514f"/>
+<rect x="2" y="26" width="60" height="1" fill="#f07a72"/>
+<rect x="56" y="30" width="4" height="20" fill="#a52a2e"/>
+<rect x="6" y="50" width="52" height="4" fill="#962126"/>
+</svg>
