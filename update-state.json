@@ -1,8 +1,9 @@
 {
+  "assetsVersion": 1,
   "lastBundle": {
     "file": "/static/js/03psyh.main.04fd175c.js",
     "url": "https://bloxd.io/static/js/03psyh.main.04fd175c.js",
-    "sha256": "e7badcd96d95ccba4bc42ce1e244ccccf56c5c0df59e0de64e6b03643cc2b3e7"
+    "sha256": null
   },
   "lastDiff": {
     "firstRun": false,
@@ -13,5 +14,5 @@
     "idChanged": 0,
     "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-12-04T17:35:20.439Z"
+  "lastRunAt": "2026-12-05T06:35:17.577Z"
 }

@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="8 8 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs/>
+  <g>
+    <path stroke="none" fill="#FFFFFF" fill-rule="evenodd" d="M56 32 A24 24 0 1 1 8 32 A24 24 0 1 1 56 32 Z M20 21 L44 21 44 25 20 25 Z M20 30 L44 30 44 34 20 34 Z M20 39 L44 39 44 43 20 43 Z"/>
+  </g>
+</svg>
