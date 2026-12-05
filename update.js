@@ -14,6 +14,9 @@
 //      (the webpack runtime is reproduced on Node; both are V8, so results match the live game)
 //   4. Write to a temp folder (.update_tmp) -> verify -> swap in
 //      (a mid-run failure cannot corrupt the existing data in this folder)
+//   5. Mirror every non-bundle CDN asset into assets/ (sounds, 3D models, media,
+//      game textures, translations) - incremental, driven by a manifest rebuilt from
+//      the live bundle sources whenever the bundle changes
 //
 // Files updated (inside this folder):
 //   entries.json               id<->name map for all entries (block+item) as [{id, name}] (sorted by id, contiguous 0..N)
@@ -21,6 +24,8 @@
 //   README.md / CHANGES.md /     documentation / added+removed / ID changes from the previous run
 //   ID-CHANGES.md / HISTORY.md   older runs (text-only, no thumbnails)
 //   update-state.json          last bundle url + diff counts (committed, used by CI to skip unchanged runs)
+//   assets/                    CDN asset mirror: sounds / models / media / textures / translations
+//   assets-state.json          asset mirror manifest + sync stats (committed)
 // Compatibility: if legacy blocks.json / items.json / blocks/ / items/ exist, they are read and
 //               migrated to the unified format on a successful update (legacy files are deleted).
 //
@@ -45,6 +50,17 @@ const STATE_PATH = path.join(CACHE, 'state.json');
 const ORIGIN = 'https://bloxd.io';
 const FORCE = process.argv.includes('--force');
 const SKIP_FETCH = process.argv.includes('--skip-fetch');
+
+// ---------- Asset mirror (everything the client downloads except the JS/CSS bundles) ----------
+const ASSETS_DIR = path.join(OUT, 'assets');
+const ASSETS_STATE_PATH = path.join(OUT, 'assets-state.json');
+// static1..static8 are interchangeable CDN front ends for /sounds/, /models/ and
+// /translations/ (bloxd.io itself answers 404 there; /static/media/ and /textures/
+// are the other way round and only exist on bloxd.io).
+const STATIC_CDN_HOSTS = Array.from({ length: 8 }, (_, i) => `https://static${i + 1}.bloxd.io`);
+// A category whose fresh discovery comes back below its floor is treated as a broken
+// discovery (missing chunk, site change): the previously committed set is kept.
+const ASSET_MIN_COUNTS = { sounds: 100, media: 1000, models: 500, textures: 50, translations: 5 };
 
 const AIR_NOTE = 'Air is not instantiated in the registry; id 0 is a special value in the game code (Sj: 0 === id -> "Air").';
 
@@ -131,38 +147,43 @@ async function fetchLatestBundle() {
 
   // Committed repo state has priority: run only when the bundle differs from what the
   // current data was extracted from (this is what makes CI a cheap no-op loop).
-  if (!FORCE) {
-    const repo = readRepoState();
-    if (repo && repo.lastBundle && repo.lastBundle.url === url) {
-      logSub('Same bundle as the committed state -> nothing to do');
-      return { changed: false, url, file: rel, sha256: repo.lastBundle.sha256 || null };
-    }
+  // The asset mirror can still need the bundle sources when the bundle itself is
+  // unchanged (first mirror sync, or the last one ran against an older bundle).
+  const repo = readRepoState();
+  const repoChanged = !(repo && repo.lastBundle && repo.lastBundle.url === url);
+  const assetsState = readAssetsState();
+  const assetsCurrent = !!(assetsState && assetsState.bundle && assetsState.bundle.url === url);
+  if (!FORCE && !repoChanged && assetsCurrent) {
+    logSub('Same bundle as the committed state -> nothing to fetch');
+    return { changed: false, url, file: rel, sha256: repo.lastBundle.sha256 || null, quick: true, chunkFiles: [] };
   }
+  if (!FORCE && !repoChanged) logSub('Bundle unchanged, but the asset mirror needs the bundle sources');
 
   const state = readState();
+  let sha256;
+  let chunkMap;
   if (state.lastBundleUrl === url && fs.existsSync(SRC_PATH)) {
     logSub('Bundle is new for this repo, but already cached locally');
-    const chunkMap = findChunkMap(fs.readFileSync(SRC_PATH, 'utf8'));
-    const chunkFiles = chunkMap ? await downloadChunkFiles(chunkMap) : [];
-    return { changed: true, url, file: rel, sha256: state.lastSha256 || null, chunkFiles };
+    sha256 = state.lastSha256 || null;
+    chunkMap = findChunkMap(fs.readFileSync(SRC_PATH, 'utf8'));
+  } else {
+    logSub('Downloading ...');
+    const { buf } = await httpGet(url);
+    sha256 = crypto.createHash('sha256').update(buf).digest('hex');
+    fs.writeFileSync(SRC_PATH, buf);
+    writeState({
+      ...state,
+      lastBundleUrl: url,
+      lastBundleFile: rel,
+      lastSha256: sha256,
+      lastFetchedAt: new Date().toISOString(),
+      bytes: buf.length,
+    });
+    logSub(`Saved: ${(buf.length / 1e6).toFixed(1)} MB / sha256 ${sha256.slice(0, 16)}...`);
+    chunkMap = findChunkMap(buf.toString('utf8'));
   }
-
-  logSub('Downloading ...');
-  const { buf } = await httpGet(url);
-  const sha256 = crypto.createHash('sha256').update(buf).digest('hex');
-  fs.writeFileSync(SRC_PATH, buf);
-  writeState({
-    ...state,
-    lastBundleUrl: url,
-    lastBundleFile: rel,
-    lastSha256: sha256,
-    lastFetchedAt: new Date().toISOString(),
-    bytes: buf.length,
-  });
-  logSub(`Saved: ${(buf.length / 1e6).toFixed(1)} MB / sha256 ${sha256.slice(0, 16)}...`);
-  const chunkMap = findChunkMap(buf.toString('utf8'));
   const chunkFiles = chunkMap ? await downloadChunkFiles(chunkMap) : [];
-  return { changed: true, url, file: rel, sha256, bytes: buf.length, chunkFiles };
+  return { changed: FORCE ? true : repoChanged, url, file: rel, sha256, chunkFiles };
 }
 
 // ============================================================================
@@ -421,6 +442,350 @@ async function downloadChunkFiles(chunkMap) {
   await Promise.all(Array.from({ length: 6 }, () => worker()));
   logSub(`Async chunks: ${files.length} available / ${downloaded} downloaded / ${missing} not published / ${failed} failed`);
   return files;
+}
+
+// ============================================================================
+// 3b. Asset discovery (sound registry / model catalogue / media / textures / translations)
+// ============================================================================
+// Mirrors every CDN URL space the game client downloads at runtime. Bundle JS/CSS
+// (static/js, static/css) is intentionally excluded - that is Bloxd-Build-Monitor's
+// job (https://github.com/imu31465/Bloxd-Build-Monitor).
+
+// webpack asset modules: 49320:(my,yy,lm)=>{my.exports=lm.p+"static/media/x.png"}
+const ASSET_URL_MODULE_RE = /(?<!\d)(\d+):\((\w+),(?:\w+,)*(\w+)\)=>\{\2\.exports=\3\.p\+"([^"]+)"\}/g;
+// plain string references inside the sources
+const ASSET_MEDIA_REF_RE = /["'](static\/media\/[^"'\s]+\.[a-zA-Z0-9]+)["']/g;
+const ASSET_SOUND_REF_RE = /["'](\/sounds\/[^"'\s]+\.(?:ogg|m4a|mp3|wav))["']/g;
+const ASSET_TEXTURE_REF_RE = /["'](\/textures\/[^"'\s]+\.[a-zA-Z0-9]+)["']/g;
+const ASSET_TRANSLATION_RE = /\/translations\/([A-Za-z-]+)\.json/g;
+// the game's sound registry is embedded as JSON.parse('{"sounds":{...}}') blocks
+const ASSET_SOUND_REGISTRY_RE = /JSON\.parse\('(\{"sounds":[\s\S]*?\})'\)/g;
+
+// Normalizes a path found in the sources into a safe relative path ("a/b/c.ext") or null.
+function safeAssetRel(p) {
+  const clean = String(p || '').split('?')[0].replace(/\\/g, '/').replace(/^[./]+/, '');
+  if (!clean || clean.includes('..') || clean.includes('\0') || /^[a-z][a-z0-9+.-]*:\/\//i.test(clean)) return null;
+  if (clean.length > 300 || clean.split('/').some((s) => s.length > 200 || !s)) return null;
+  return clean;
+}
+
+function collectSoundFiles(sources) {
+  const rels = new Set();
+  const addAbs = (abs) => {
+    if (typeof abs !== 'string' || !abs.startsWith('/sounds/')) return;
+    const rel = safeAssetRel(abs.slice('/sounds/'.length));
+    if (rel) rels.add(rel);
+  };
+  for (const src of sources) {
+    for (const m of src.matchAll(ASSET_SOUND_REF_RE)) addAbs(m[1]);
+    for (const m of src.matchAll(ASSET_SOUND_REGISTRY_RE)) {
+      let o;
+      try { o = JSON.parse(m[1]); } catch (_) { continue; }
+      if (!o || !o.sounds || typeof o.sounds !== 'object') continue;
+      const walk = (v) => {
+        if (typeof v === 'string') addAbs(v);
+        else if (Array.isArray(v)) v.forEach(walk);
+        else if (v && typeof v === 'object') Object.values(v).forEach(walk);
+      };
+      walk(o.sounds);
+    }
+  }
+  return [...rels].sort();
+}
+
+function collectMediaFiles(sources) {
+  const rels = new Set();
+  for (const src of sources) {
+    for (const m of src.matchAll(ASSET_URL_MODULE_RE)) {
+      if (!m[4].startsWith('static/media/')) continue;
+      const rel = safeAssetRel(m[4].slice('static/media/'.length));
+      if (rel) rels.add(rel);
+    }
+    for (const m of src.matchAll(ASSET_MEDIA_REF_RE)) {
+      const rel = safeAssetRel(m[1].slice('static/media/'.length));
+      if (rel) rels.add(rel);
+    }
+  }
+  return [...rels].sort();
+}
+
+function collectTextureFiles(sources) {
+  const rels = new Set();
+  for (const src of sources) {
+    for (const m of src.matchAll(ASSET_TEXTURE_REF_RE)) {
+      const rel = safeAssetRel(m[1].slice('/textures/'.length));
+      if (rel) rels.add(rel);
+    }
+  }
+  return [...rels].sort();
+}
+
+function collectTranslationFiles(sources) {
+  const rels = new Set();
+  for (const src of sources) {
+    for (const m of src.matchAll(ASSET_TRANSLATION_RE)) rels.add(m[1] + '.json');
+  }
+  return [...rels].sort();
+}
+
+// The modelCatalogue chunk carries a names array ["Fence","FenceGate",...] plus a type
+// string of the same length over B (block), S (static) and L/l (lifeform). Only the S
+// names exist on the CDN /models/ URL space (B and L names 404 there - those models
+// ship as hashed static/media/*.glb files instead, covered by the media category).
+function findModelCatalogue(sources) {
+  for (const src of sources) {
+    const tm = src.match(/["']([BSLl]{500,})["']/);
+    if (!tm) continue;
+    const types = tm[1];
+    let names = null;
+    for (const am of src.matchAll(/\[(?:"[^"\\]*"(?:,"[^"\\]*"){50,})\]/g)) {
+      let arr;
+      try { arr = new Function('return ' + am[0])(); } catch (_) { continue; }
+      if (Array.isArray(arr) && arr.length === types.length && arr.every((x) => typeof x === 'string' && x)) { names = arr; break; }
+    }
+    if (names) return { names, types };
+  }
+  return null;
+}
+
+function buildAssetManifest(mainSrc, chunkSrcs) {
+  const sources = [mainSrc, ...chunkSrcs];
+  const catalogue = findModelCatalogue(sources);
+  const models = catalogue
+    ? [...new Set(catalogue.names.filter((_, i) => catalogue.types[i] === 'S').map((n) => n + '.glb'))].sort()
+    : [];
+  return {
+    sounds: collectSoundFiles(sources),
+    media: collectMediaFiles(sources),
+    models,
+    textures: collectTextureFiles(sources),
+    translations: collectTranslationFiles(sources),
+  };
+}
+
+// ============================================================================
+// 3c. Asset mirror sync (assets/ <- live CDN, incremental)
+// ============================================================================
+function readAssetsState() {
+  try { return JSON.parse(fs.readFileSync(ASSETS_STATE_PATH, 'utf8')); } catch (_) { return null; }
+}
+
+function writeAssetsState(st) {
+  fs.writeFileSync(ASSETS_STATE_PATH, JSON.stringify(st, null, 2) + '\n');
+}
+
+// A discovery that collapses must not shrink the committed archive (a chunk that
+// failed to download, or a site change): below its floor - or when losing more than
+// 10% of a committed category - the previous set is kept instead.
+function guardAssetCategory(cat, fresh, prevState) {
+  const min = ASSET_MIN_COUNTS[cat] || 0;
+  const prev = prevState && prevState.manifest ? prevState.manifest[cat] : null;
+  if (fresh.length >= min) {
+    if (prev && prev.length && fresh.length < prev.length * 0.9) {
+      logSub(`Warning: ${cat} shrank ${prev.length} -> ${fresh.length}; keeping the previous set`);
+      return prev.slice();
+    }
+    return fresh;
+  }
+  if (prev && prev.length >= fresh.length) {
+    logSub(`Warning: ${cat} discovery found only ${fresh.length} (floor ${min}); keeping the previous set (${prev.length})`);
+    return prev.slice();
+  }
+  logSub(`Warning: ${cat} discovery found only ${fresh.length} (floor ${min})`);
+  return fresh;
+}
+
+function pruneAssetCategory(cat, rels) {
+  const dir = path.join(ASSETS_DIR, cat);
+  if (!fs.existsSync(dir)) return 0;
+  const keep = new Set(rels.map((r) => path.join(dir, r)));
+  let pruned = 0;
+  const walk = (d) => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) {
+        walk(p);
+        try { if (fs.readdirSync(p).length === 0) fs.rmdirSync(p); } catch (_) {}
+      } else if (!keep.has(p)) {
+        try { fs.rmSync(p, { force: true }); pruned++; } catch (_) {}
+      }
+    }
+  };
+  walk(dir);
+  return pruned;
+}
+
+// Names that embed a content hash never change content, so an existing file is kept.
+// Hash-less files (models / game textures / translations) are re-downloaded and
+// byte-compared so silent CDN-side updates are picked up.
+function assetTaskIsHashed(cat, rel) {
+  if (cat === 'sounds' || cat === 'media') return /\.[0-9a-f]{8,}\.[a-zA-Z0-9]+$/.test(rel);
+  return false;
+}
+
+function encodeAssetPath(rel) {
+  return rel.split('/').map(encodeURIComponent).join('/');
+}
+
+async function syncAssetMirror(fetchInfo, chunkFiles) {
+  logStep('Syncing the asset mirror (sounds / models / media / textures / translations)');
+  const prevState = readAssetsState();
+  const firstRun = !prevState || !prevState.manifest;
+  let manifest = null;
+
+  if (fetchInfo && !fetchInfo.quick && chunkFiles && chunkFiles.length && fs.existsSync(SRC_PATH)) {
+    const mainSrc = fs.readFileSync(SRC_PATH, 'utf8');
+    // catalogue-named chunks first so findModelCatalogue usually stops after one source
+    const ordered = chunkFiles.slice().sort((a, b) => (/modelCatalogue/i.test(b) ? 1 : 0) - (/modelCatalogue/i.test(a) ? 1 : 0));
+    const chunkSrcs = ordered.map((f) => fs.readFileSync(f, 'utf8'));
+    const fresh = buildAssetManifest(mainSrc, chunkSrcs);
+    manifest = {
+      sounds: guardAssetCategory('sounds', fresh.sounds, prevState),
+      media: guardAssetCategory('media', fresh.media, prevState),
+      models: guardAssetCategory('models', fresh.models, prevState),
+      textures: guardAssetCategory('textures', fresh.textures, prevState),
+      translations: guardAssetCategory('translations', fresh.translations, prevState),
+    };
+  } else if (!firstRun) {
+    manifest = {
+      sounds: prevState.manifest.sounds.slice(),
+      media: prevState.manifest.media.slice(),
+      models: prevState.manifest.models.slice(),
+      textures: prevState.manifest.textures.slice(),
+      translations: prevState.manifest.translations.slice(),
+    };
+    if (fetchInfo && !fetchInfo.quick) logSub('Warning: no bundle sources available; syncing the committed manifest only');
+  }
+  if (!manifest) { logSub('No asset manifest available (nothing synced)'); return null; }
+
+  const counts = {};
+  for (const cat of Object.keys(manifest)) counts[cat] = manifest[cat].length;
+
+  const stats = { byCat: {}, pruned: 0 };
+  for (const cat of Object.keys(manifest)) {
+    stats.byCat[cat] = { n: manifest[cat].length, downloaded: 0, updated: 0, unchanged: 0, skipped: 0, failed: 0 };
+  }
+  const failures = [];
+  const tasks = [];
+  const pushCat = (cat, hostFor, urlPrefix) => {
+    for (let i = 0; i < manifest[cat].length; i++) {
+      const rel = manifest[cat][i];
+      tasks.push({
+        cat,
+        rel,
+        urlFor: (attempt) => hostFor(attempt, i) + urlPrefix + encodeAssetPath(rel),
+        hashed: assetTaskIsHashed(cat, rel),
+      });
+    }
+  };
+  // static1..static8 are interchangeable for these three; media and textures only exist on bloxd.io
+  const staticHost = (attempt, i) => STATIC_CDN_HOSTS[(i + attempt) % STATIC_CDN_HOSTS.length];
+  pushCat('sounds', staticHost, '/sounds/');
+  pushCat('models', staticHost, '/models/');
+  pushCat('translations', staticHost, '/translations/');
+  pushCat('media', () => ORIGIN, '/static/media/');
+  pushCat('textures', () => ORIGIN, '/textures/');
+
+  const fetchImpl = rawFetch || globalThis.fetch;
+  let assetPauseUntil = 0; // shared cool-down while the CDN answers 429/503
+  const queue = tasks.slice();
+  async function assetWorker() {
+    while (queue.length) {
+      const task = queue.shift();
+      const st = stats.byCat[task.cat];
+      const dest = path.join(ASSETS_DIR, task.cat, task.rel);
+      try {
+        if (task.hashed) {
+          try { if (fs.statSync(dest).size > 0) { st.skipped++; continue; } } catch (_) {}
+        }
+        let buf = null;
+        let lastErr = 'failed';
+        let permanent = false;
+        for (let attempt = 0; attempt < 5 && !buf && !permanent; attempt++) {
+          if (attempt > 0) await new Promise((r) => setTimeout(r, 400 * attempt * attempt));
+          const pause = assetPauseUntil - Date.now();
+          if (pause > 0) await new Promise((r) => setTimeout(r, pause));
+          try {
+            const res = await fetchImpl(task.urlFor(attempt), { headers: HEADERS, redirect: 'follow' });
+            if (res.status === 404) { permanent = true; break; } // not published for this build
+            if (res.status === 429 || res.status === 503) {
+              // rate limited: back off globally so every worker slows down, not just this one
+              const ra = Number(res.headers.get('retry-after'));
+              const wait = ra > 0 && ra < 120 ? ra * 1000 : 1500 * (attempt + 1);
+              assetPauseUntil = Math.max(assetPauseUntil, Date.now() + wait);
+              lastErr = 'HTTP ' + res.status;
+              continue;
+            }
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            buf = Buffer.from(await res.arrayBuffer());
+            if (!buf.length) throw new Error('empty body');
+          } catch (e) {
+            lastErr = e.message;
+          }
+        }
+        if (!buf) {
+          st.failed++;
+          if (failures.length < 10) failures.push(`${task.cat}/${task.rel} (${permanent ? '404' : lastErr})`);
+          continue;
+        }
+        if (!task.hashed && fs.existsSync(dest)) {
+          let same = false;
+          try { same = fs.readFileSync(dest).equals(buf); } catch (_) {}
+          if (same) { st.unchanged++; continue; }
+          st.updated++;
+        } else st.downloaded++;
+        fs.mkdirSync(path.dirname(dest), { recursive: true });
+        fs.writeFileSync(dest + '.part', buf);
+        fs.renameSync(dest + '.part', dest);
+      } catch (e) {
+        st.failed++;
+        if (failures.length < 10) failures.push(`${task.cat}/${task.rel} (${e.message})`);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 10 }, () => assetWorker()));
+
+  for (const cat of Object.keys(manifest)) stats.pruned += pruneAssetCategory(cat, manifest[cat]);
+
+  for (const [cat, st] of Object.entries(stats.byCat)) {
+    logSub(`${cat}: ${st.n} in manifest / ${st.downloaded} new / ${st.updated} updated / ${st.unchanged} unchanged / ${st.skipped} cached / ${st.failed} failed`);
+    if (st.failed > 0 && st.failed > st.n * 0.5) logSub(`Warning: over half of ${cat} failed to download; the mirror may be incomplete`);
+  }
+  if (stats.pruned) logSub(`Pruned ${stats.pruned} file(s) no longer referenced`);
+  if (failures.length) logSub(`Example failures: ${failures.slice(0, 5).join(', ')}`);
+
+  const info = bundleInfo(fetchInfo);
+  const bundleMoved = !!(info && (!prevState || !prevState.bundle || prevState.bundle.url !== info.url));
+  const changed = bundleMoved
+    || Object.values(stats.byCat).some((st) => st.downloaded > 0 || st.updated > 0)
+    || stats.pruned > 0;
+  if (changed) {
+    writeAssetsState({
+      bundle: info ? { url: info.url, file: info.file, hash8: info.hash8, sha256: info.sha256 } : (prevState ? prevState.bundle : null),
+      counts,
+      hosts: {
+        sounds: 'static1-8.bloxd.io/sounds/',
+        models: 'static1-8.bloxd.io/models/',
+        translations: 'static1-8.bloxd.io/translations/',
+        media: 'bloxd.io/static/media/',
+        textures: 'bloxd.io/textures/',
+      },
+      lastSync: { at: new Date().toISOString(), stats },
+      manifest,
+    });
+  } else {
+    logSub('Asset mirror is up to date');
+  }
+
+  const totals = { downloaded: 0, updated: 0, unchanged: 0, skipped: 0, failed: 0, pruned: stats.pruned };
+  for (const st of Object.values(stats.byCat)) {
+    totals.downloaded += st.downloaded;
+    totals.updated += st.updated;
+    totals.unchanged += st.unchanged;
+    totals.skipped += st.skipped;
+    totals.failed += st.failed;
+  }
+  return { changed, counts, totals };
 }
 
 // ============================================================================
@@ -1775,11 +2140,14 @@ function historyMarkdown(prevChangesMd, prevIdChangesMd, existingHistoryMd) {
 // ============================================================================
 // 9. README generation
 // ============================================================================
-function buildReadme({ sourceLabel, extractedAt, blocksArr, itemsArr }) {
+function buildReadme({ sourceLabel, extractedAt, blocksArr, itemsArr, assets }) {
   const maxBlockId = blocksArr[blocksArr.length - 1].id;
   const firstItemId = itemsArr[0].id;
   const lastItemId = itemsArr[itemsArr.length - 1].id;
-  return `# Bloxd.io Block/Item Data
+  const assetCount = (cat) => (assets && assets.counts && Number.isFinite(assets.counts[cat]) ? String(assets.counts[cat]) : '-');
+  return `# Bloxd.io Data
+
+Block/item registry plus a mirror of every other client-side static asset, extracted from the live bloxd.io client.
 
 Source: bloxd.io main bundle (${sourceLabel})
 Extracted: ${extractedAt}
@@ -1787,11 +2155,20 @@ Extracted: ${extractedAt}
 Extraction executes the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses.
 IDs and properties therefore match the live game (verified against the hardcoded ID table in the bundle).
 
+## Repository Roles
+
+| Repository | Contents |
+|---|---|
+| [Bloxd-Build-Monitor](https://github.com/imu31465/Bloxd-Build-Monitor) | The bundles: main JS/CSS, every webpack chunk and worker (\`static/js\`, \`static/css\`) |
+| This repository | The block/item registry plus all remaining client assets (\`assets/\`) |
+| [Bloxdy/texturePacks](https://github.com/Bloxdy/texturePacks) | Community texture packs (external; not mirrored here) |
+
 ## Updating
 
 bloxd.io's main bundle is polled by the external Cloudflare Worker at https://github.com/imu31465/Bloxd-Build-Monitor/tree/main/cloudflare once per minute. It dispatches this workflow only when the bundle URL differs from \`update-state.json\`. A GitHub Actions schedule runs every 6 hours as a fallback because GitHub scheduled events are best-effort and may be delayed.
 A dispatched run compares the bundle URL (its file name embeds a content hash) with \`update-state.json\`; if it changed, the data is
 re-extracted and the diff is written to CHANGES.md (added/removed) and ID-CHANGES.md (ID changes). A run notes it in CHANGES.md even when the bundle changed but no entries did. README.md and the current ID-CHANGES.md are also refreshed for every successful bundle extraction, even when the extracted entries are unchanged; the previous detailed diff is kept in HISTORY.md.
+Every networked run also syncs the asset mirror described below, even when the bundle is unchanged: hash-named files (sounds, media) are only fetched when missing, while the hash-less files (models, game textures, translations) are re-downloaded and byte-compared so silent CDN-side updates are picked up.
 The extraction script \`update.js\` is included at the repository root (single file, zero dependencies, Node >= 18).
 Run it manually with \`node update.js\`, \`--force\` (re-extract even if unchanged), or \`--skip-fetch\` (no network).
 
@@ -1803,11 +2180,25 @@ Run it manually with \`node update.js\`, \`--force\` (re-extract even if unchang
 - entries.json : id↔name map for all entries (block+item) as [{id, name}] (sorted by id, contiguous 0..N)
 - entries/     : one JSON per entry (file name starts with the 5-digit zero-padded ID, so name order = ID order; \`kind\` distinguishes block/item)
 - textures/    : one PNG per entry where a texture is available (blocks = atlas tile upscaled 2x, items = the game's sprite; CHANGES.md and ID-CHANGES.md embed these next to entry names)
+- assets/      : CDN asset mirror (see below)
 - update-state.json : internal state for the automatic update (bundle URL/hash of the last extraction)
+- assets-state.json : asset mirror manifest + sync stats
 
 State variants (orientation, open/closed, growth, charge, etc.) live in the same folder.
 File names take the form \`00165_Furnace.meta.rot2.json\` (\`|\` in the original name replaced with \`.\`).
 The \`meta\` field (rootName / rootId / metaStr) refers back to the base entry.
+
+## Asset mirror
+
+\`assets/\` mirrors every URL space the game client downloads at runtime, except the JS/CSS bundles (those live in Bloxd-Build-Monitor). The manifest is rebuilt from the live bundle sources whenever the bundle changes, so assets added or removed by a game update are picked up automatically; a category whose discovery suddenly collapses keeps the previously committed set instead of shrinking the archive.
+
+| Folder | URL space | Served from | Files |
+|---|---|---|---|
+| assets/sounds/ | \`/sounds/**\` - the game's sound registry, every sound in both ogg and m4a | static1-8.bloxd.io | ${assetCount('sounds')} |
+| assets/models/ | \`/models/<name>.glb\` - "S" entries of the model catalogue (block and lifeform models ship as hashed static/media files instead) | static1-8.bloxd.io | ${assetCount('models')} |
+| assets/media/ | \`/static/media/**\` - webpack asset modules (png, svg, glb, wasm, webp, woff2, gz, js) | bloxd.io | ${assetCount('media')} |
+| assets/textures/ | \`/textures/**\` - game thumbnails and map previews | bloxd.io | ${assetCount('textures')} |
+| assets/translations/ | \`/translations/<lang>.json\` - every language except English (English is embedded in the bundle) | static1-8.bloxd.io | ${assetCount('translations')} |
 
 ## ID Scheme
 
@@ -1865,7 +2256,7 @@ The \`meta\` field (rootName / rootId / metaStr) refers back to the base entry.
 
 ## Notes
 
-- displayName.text is resolved from the English table embedded in the bundle (other languages are fetched separately at game startup and are not included)
+- displayName.text is resolved from the English table embedded in the bundle (the other languages are mirrored under assets/translations/)
 - atlasIdx is auxiliary info that can change with the texture pack configuration at runtime
 - meta is output with null keys removed (base entries omit meta entirely)
 `;
@@ -1924,6 +2315,27 @@ function selfTestChangelogEntryJson() {
   }
 }
 
+// Optional JSON summary for CI (not written unless the caller sets the env var).
+// Written on BOTH exit paths so the workflow can always parse it once files changed.
+function writeRunSummary(payload) {
+  if (!process.env.BLOXD_UPDATE_OUT) return;
+  try {
+    fs.writeFileSync(process.env.BLOXD_UPDATE_OUT, JSON.stringify({
+      runAt: payload.runAt,
+      firstRun: !!payload.firstRun,
+      prevCount: payload.prevCount || 0,
+      nextCount: payload.nextCount || 0,
+      added: payload.added || 0,
+      removed: payload.removed || 0,
+      idChanged: payload.idChanged || 0,
+      entryFilesChanged: payload.entryFilesChanged || 0,
+      bundleChanged: !!payload.bundleChanged,
+      bundle: payload.bundle || null,
+      assets: payload.assets || null,
+    }, null, 2));
+  } catch (_) {}
+}
+
 // ============================================================================
 // 10. Main
 // ============================================================================
@@ -1936,11 +2348,11 @@ async function main() {
     console.log(`Bloxd.io data update script
 
 Usage:
-  node update.js              check the latest bundle and update this folder if it changed
+  node update.js              check the latest bundle, sync the asset mirror, and update this folder if the bundle changed
   node update.js --force      re-extract even if the bundle is the same as last time
-  node update.js --skip-fetch re-extract from the downloaded bundle (no network)
+  node update.js --skip-fetch re-extract from the downloaded bundle (no network, no asset sync)
 
-Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md / HISTORY.md`);
+Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md / HISTORY.md / assets/ / assets-state.json`);
     return;
   }
 
@@ -1963,9 +2375,16 @@ Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md 
     chunkFiles = (fetchInfo && fetchInfo.chunkFiles) || [];
   }
   const changed = fetchInfo ? fetchInfo.changed : true;
+
+  // ---------- 1b. Asset mirror (assets/: sounds / models / media / textures / translations) ----------
+  // Runs on every networked pass, including unchanged-bundle runs: the hash-less files
+  // are re-checked because the CDN can update them without a bundle change.
+  const assetResult = SKIP_FETCH ? null : await syncAssetMirror(fetchInfo, chunkFiles);
+
   const prevSnap = readSnapshot(OUT);
   if (!changed && !FORCE && prevSnap) {
-    console.log('\nBundle is unchanged since the last run -> nothing to do (use --force to re-extract)');
+    console.log('\nBundle is unchanged since the last run -> nothing else to do (use --force to re-extract)');
+    writeRunSummary({ runAt: new Date().toISOString(), bundleChanged: false, bundle: bundleInfo(fetchInfo), firstRun: false, assets: assetResult });
     return;
   }
 
@@ -2057,7 +2476,7 @@ Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md 
 
   // ---------- 5. ID/name map + README + CHANGES ----------
   logStep('Building the id/name map, README, and diff');
-  const readme = buildReadme({ sourceLabel, extractedAt, blocksArr: staged.blocksArr, itemsArr: staged.itemsArr });
+  const readme = buildReadme({ sourceLabel, extractedAt, blocksArr: staged.blocksArr, itemsArr: staged.itemsArr, assets: readAssetsState() });
   fs.writeFileSync(path.join(STAGING, 'README.md'), readme);
 
   const prevMaps = mapsFromArrays(prevSnap);
@@ -2156,30 +2575,30 @@ Files updated: entries.json / entries/ / README.md / CHANGES.md / ID-CHANGES.md 
   });
 
   // Optional JSON summary for CI (not written unless the caller sets the env var)
-  if (process.env.BLOXD_UPDATE_OUT) {
-    try {
-      fs.writeFileSync(process.env.BLOXD_UPDATE_OUT, JSON.stringify({
-        runAt: extractedAt,
-        firstRun: !!diff.firstRun,
-        prevCount: s.prevCount,
-        nextCount: s.nextCount,
-        added: s.added,
-        removed: s.removed,
-        idChanged: s.idChanged,
-        entryFilesChanged: entryFilesChanged || 0,
-        bundleChanged: !!(fetchInfo && fetchInfo.changed),
-        bundle: {
-          url: info ? info.url : null,
-          file: info ? info.file : null,
-          hash8: info ? info.hash8 : null,
-          sha256: info ? info.sha256 : null,
-        },
-      }, null, 2));
-    } catch (_) {}
-  }
+  writeRunSummary({
+    runAt: extractedAt,
+    firstRun: !!diff.firstRun,
+    prevCount: s.prevCount,
+    nextCount: s.nextCount,
+    added: s.added,
+    removed: s.removed,
+    idChanged: s.idChanged,
+    entryFilesChanged: entryFilesChanged || 0,
+    bundleChanged: !!(fetchInfo && fetchInfo.changed),
+    bundle: {
+      url: info ? info.url : null,
+      file: info ? info.file : null,
+      hash8: info ? info.hash8 : null,
+      sha256: info ? info.sha256 : null,
+    },
+    assets: assetResult ? { changed: assetResult.changed, counts: assetResult.counts, ...assetResult.totals } : null,
+  });
 
   console.log('\n==========================================');
   console.log(`Done: blocks ${staged.blocksArr.length} / items ${staged.itemsArr.length} / per-entry JSON ${staged.n}`);
+  if (assetResult) {
+    console.log(`Assets: ${assetResult.totals.downloaded} new / ${assetResult.totals.updated} updated / ${assetResult.totals.failed} failed / ${assetResult.totals.pruned} pruned`);
+  }
   console.log(diff.firstRun ? 'Diff vs previous: (first extraction)' : `Diff vs previous: added ${s.added} / removed ${s.removed} / ID changed ${s.idChanged}`);
   console.log(`Elapsed: ${elapsed()}`);
   console.log('==========================================');

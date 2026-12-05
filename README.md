@@ -1,4 +1,6 @@
-# Bloxd.io Block/Item Data
+# Bloxd.io Data
+
+Block/item registry plus a mirror of every other client-side static asset, extracted from the live bloxd.io client.
 
 Source: bloxd.io main bundle (/static/js/03psyh.main.04fd175c.js)
 Extracted: 2026-12-04T17:35:20.439Z
@@ -6,11 +8,20 @@ Extracted: 2026-12-04T17:35:20.439Z
 Extraction executes the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses.
 IDs and properties therefore match the live game (verified against the hardcoded ID table in the bundle).
 
+## Repository Roles
+
+| Repository | Contents |
+|---|---|
+| [Bloxd-Build-Monitor](https://github.com/imu31465/Bloxd-Build-Monitor) | The bundles: main JS/CSS, every webpack chunk and worker (`static/js`, `static/css`) |
+| This repository | The block/item registry plus all remaining client assets (`assets/`) |
+| [Bloxdy/texturePacks](https://github.com/Bloxdy/texturePacks) | Community texture packs (external; not mirrored here) |
+
 ## Updating
 
 bloxd.io's main bundle is polled by the external Cloudflare Worker at https://github.com/imu31465/Bloxd-Build-Monitor/tree/main/cloudflare once per minute. It dispatches this workflow only when the bundle URL differs from `update-state.json`. A GitHub Actions schedule runs every 6 hours as a fallback because GitHub scheduled events are best-effort and may be delayed.
 A dispatched run compares the bundle URL (its file name embeds a content hash) with `update-state.json`; if it changed, the data is
 re-extracted and the diff is written to CHANGES.md (added/removed) and ID-CHANGES.md (ID changes). A run notes it in CHANGES.md even when the bundle changed but no entries did. README.md and the current ID-CHANGES.md are also refreshed for every successful bundle extraction, even when the extracted entries are unchanged; the previous detailed diff is kept in HISTORY.md.
+Every networked run also syncs the asset mirror described below, even when the bundle is unchanged: hash-named files (sounds, media) are only fetched when missing, while the hash-less files (models, game textures, translations) are re-downloaded and byte-compared so silent CDN-side updates are picked up.
 The extraction script `update.js` is included at the repository root (single file, zero dependencies, Node >= 18).
 Run it manually with `node update.js`, `--force` (re-extract even if unchanged), or `--skip-fetch` (no network).
 
@@ -22,11 +33,25 @@ Run it manually with `node update.js`, `--force` (re-extract even if unchanged),
 - entries.json : id↔name map for all entries (block+item) as [{id, name}] (sorted by id, contiguous 0..N)
 - entries/     : one JSON per entry (file name starts with the 5-digit zero-padded ID, so name order = ID order; `kind` distinguishes block/item)
 - textures/    : one PNG per entry where a texture is available (blocks = atlas tile upscaled 2x, items = the game's sprite; CHANGES.md and ID-CHANGES.md embed these next to entry names)
+- assets/      : CDN asset mirror (see below)
 - update-state.json : internal state for the automatic update (bundle URL/hash of the last extraction)
+- assets-state.json : asset mirror manifest + sync stats
 
 State variants (orientation, open/closed, growth, charge, etc.) live in the same folder.
 File names take the form `00165_Furnace.meta.rot2.json` (`|` in the original name replaced with `.`).
 The `meta` field (rootName / rootId / metaStr) refers back to the base entry.
+
+## Asset mirror
+
+`assets/` mirrors every URL space the game client downloads at runtime, except the JS/CSS bundles (those live in Bloxd-Build-Monitor). The manifest is rebuilt from the live bundle sources whenever the bundle changes, so assets added or removed by a game update are picked up automatically; a category whose discovery suddenly collapses keeps the previously committed set instead of shrinking the archive.
+
+| Folder | URL space | Served from | Files |
+|---|---|---|---|
+| assets/sounds/ | `/sounds/**` - the game's sound registry, every sound in both ogg and m4a | static1-8.bloxd.io | 914 |
+| assets/models/ | `/models/<name>.glb` - "S" entries of the model catalogue (block and lifeform models ship as hashed static/media files instead) | static1-8.bloxd.io | 1642 |
+| assets/media/ | `/static/media/**` - webpack asset modules (png, svg, glb, wasm, webp, woff2, gz, js) | bloxd.io | 3563 |
+| assets/textures/ | `/textures/**` - game thumbnails and map previews | bloxd.io | 277 |
+| assets/translations/ | `/translations/<lang>.json` - every language except English (English is embedded in the bundle) | static1-8.bloxd.io | 19 |
 
 ## ID Scheme
 
@@ -84,6 +109,6 @@ The `meta` field (rootName / rootId / metaStr) refers back to the base entry.
 
 ## Notes
 
-- displayName.text is resolved from the English table embedded in the bundle (other languages are fetched separately at game startup and are not included)
+- displayName.text is resolved from the English table embedded in the bundle (the other languages are mirrored under assets/translations/)
 - atlasIdx is auxiliary info that can change with the texture pack configuration at runtime
 - meta is output with null keys removed (base entries omit meta entirely)

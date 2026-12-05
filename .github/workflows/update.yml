@@ -1,7 +1,9 @@
-# Keeps the extracted Bloxd.io data in sync with the live game.
+# Keeps the extracted Bloxd.io data and the CDN asset mirror in sync with the live game.
 # Primary trigger: the external Cloudflare Worker polls once per minute and
 # dispatches this workflow only when the live bundle URL differs from update-state.json.
-# GitHub's own schedule is retained as a low-frequency six-hour fallback.
+# GitHub's own schedule is retained as a low-frequency six-hour fallback; it also
+# re-checks the hash-less asset files (models / textures / translations), which the
+# CDN can update without a bundle change.
 name: Update Bloxd data
 
 on:
@@ -21,7 +23,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # 30 min: the first asset-mirror run (and runs right after big game updates)
+    # downloads a few hundred MB from the CDN.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -62,10 +66,13 @@ jobs:
           HASH=$(node -p "JSON.parse(require('fs').readFileSync(process.env.BLOXD_SUMMARY, 'utf8')).bundle.hash8 || 'unknown'")
           CHANGED=$(node -p "const s = JSON.parse(require('fs').readFileSync(process.env.BLOXD_SUMMARY, 'utf8')); (s.firstRun || s.added || s.removed || s.idChanged || s.entryFilesChanged) ? '1' : '0'")
           BUNDLE_CHANGED=$(node -p "JSON.parse(require('fs').readFileSync(process.env.BLOXD_SUMMARY, 'utf8')).bundleChanged ? '1' : '0'")
+          ASSETS_CHANGED=$(node -p "const s = JSON.parse(require('fs').readFileSync(process.env.BLOXD_SUMMARY, 'utf8')); (s.assets && s.assets.changed) ? '1' : '0'")
 
           git add -A
           if [ "$CHANGED" = "1" ]; then
             git commit -m "Update Bloxd entries data (bundle $HASH)"
+          elif [ "$ASSETS_CHANGED" = "1" ]; then
+            git commit -m "Update Bloxd asset mirror (bundle $HASH)"
           elif [ "$BUNDLE_CHANGED" = "1" ]; then
             git commit -m "Refresh bundle references (bundle $HASH)"
           else
