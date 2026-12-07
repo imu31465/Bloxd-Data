@@ -2477,38 +2477,54 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   const staged = writeStagedData(STAGING, blockInstances, blocksWithAir, items, itemNs);
   logSub(`${staged.n} files total`);
 
-  // ---------- 4b. Textures (block atlas tiles + item sprites -> textures/) ----------
-  let texIdx = null;
-  try {
-    texIdx = await writeTextures(STAGING, chunkSrcs, blockInstances, items, path.join(OUT, 'textures'));
-  } catch (e) {
-    logSub(`Warning: texture generation skipped (${String(e.message).split('\n')[0]})`);
-  }
-  // Safety net: a game update that breaks texture extraction must not wipe the committed
-  // set (that is how the CHANGES.md images went 404). When this run rendered almost
-  // nothing while the repo already carries a full set, keep the committed files and index
-  // the change log against them instead of swapping in the broken set.
+  // ---------- 4b. Compare entry data before rebuilding textures ----------
+  // A bundle can change while the extracted game data stays byte-for-byte identical.
+  // Re-rendering thousands of PNGs in that case used to consume the whole Actions window,
+  // even though no entry could reference a different texture. Keep the committed texture
+  // tree untouched unless an entry/ID/property actually changed.
+  const prevMaps = mapsFromArrays(prevSnap);
+  const nextMaps = mapsFromArrays({ entries: staged.entriesArr, dir: STAGING });
+  const diff = diffNameToId(prevMaps, nextMaps);
+  const s = diff.summary;
+  const isZeroDiff = !diff.firstRun && !s.added && !s.removed && !s.idChanged;
+  const entryFilesChanged = countChangedEntryFiles(STAGING, OUT);
   const countPngs = (d) => {
     try { return fs.readdirSync(d).filter((f) => f.endsWith('.png')).length; } catch (_) { return 0; }
   };
   const prevTexDir = path.join(OUT, 'textures');
-  const stagedTexCount = countPngs(path.join(STAGING, 'textures'));
   const prevTexCount = countPngs(prevTexDir);
+  let texIdx = null;
   let keepTextures = false;
-  if (prevTexCount >= 200 && stagedTexCount < prevTexCount * 0.5) {
-    logSub(`Warning: only ${stagedTexCount} textures rendered (committed set: ${prevTexCount}); keeping the committed textures/ folder`);
-    fs.rmSync(path.join(STAGING, 'textures'), { recursive: true, force: true });
-    keepTextures = true;
-    // Re-index the kept files so CHANGES.md / ID-CHANGES.md only reference PNGs that exist.
-    const keptByName = new Map();
-    for (const f of fs.readdirSync(prevTexDir)) {
-      const sfx = f.replace(/^\d+_/, '');
-      if (f.endsWith('.png') && sfx && sfx !== f && !keptByName.has(sfx)) keptByName.set(sfx, f);
+
+  if (!diff.firstRun && isZeroDiff && entryFilesChanged === 0 && prevTexCount > 0) {
+    logSub(`Entry records unchanged; reusing all ${prevTexCount} committed textures without re-rendering`);
+  } else {
+    try {
+      texIdx = await writeTextures(STAGING, chunkSrcs, blockInstances, items, prevTexDir);
+    } catch (e) {
+      logSub(`Warning: texture generation skipped (${String(e.message).split('\n')[0]})`);
     }
-    texIdx = new Map();
-    for (const inst of [...blocksWithAir, ...items]) {
-      const f = keptByName.get(sanitizeFilename(inst.name) + '.png');
-      if (f) texIdx.set(inst.name, f);
+
+    // Safety net: a game update that breaks texture extraction must not wipe the committed
+    // set (that is how the CHANGES.md images went 404). When this run rendered almost
+    // nothing while the repo already carries a full set, keep the committed files and index
+    // the change log against them instead of swapping in the broken set.
+    const stagedTexCount = countPngs(path.join(STAGING, 'textures'));
+    if (prevTexCount >= 200 && stagedTexCount < prevTexCount * 0.5) {
+      logSub(`Warning: only ${stagedTexCount} textures rendered (committed set: ${prevTexCount}); keeping the committed textures/ folder`);
+      fs.rmSync(path.join(STAGING, 'textures'), { recursive: true, force: true });
+      keepTextures = true;
+      // Re-index the kept files so CHANGES.md / ID-CHANGES.md only reference PNGs that exist.
+      const keptByName = new Map();
+      for (const f of fs.readdirSync(prevTexDir)) {
+        const sfx = f.replace(/^\d+_/, '');
+        if (f.endsWith('.png') && sfx && sfx !== f && !keptByName.has(sfx)) keptByName.set(sfx, f);
+      }
+      texIdx = new Map();
+      for (const inst of [...blocksWithAir, ...items]) {
+        const f = keptByName.get(sanitizeFilename(inst.name) + '.png');
+        if (f) texIdx.set(inst.name, f);
+      }
     }
   }
 
@@ -2517,12 +2533,14 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   try {
     assetStats = await syncAssets(STAGING, extractor, chunkSrcs);
   } catch (e) {
-    logSub(`Warning: asset sync skipped (${String(e.message).split('\n')[0]})`);
-    // a failed sync must not swap in half-written asset dirs
+    // Do not advance update-state.json when an asset category failed. The next run must
+    // retry against the same bundle; otherwise a transient CDN/503 error would permanently
+    // mark a partially mirrored build as complete.
     for (const d of ['media', 'models', 'sounds', 'translations', 'site']) {
       fs.rmSync(path.join(STAGING, d), { recursive: true, force: true });
     }
     fs.rmSync(path.join(STAGING, 'assets.json'), { force: true });
+    throw new Error(`Asset sync failed; previous committed assets and update-state are preserved for retry: ${String(e.message).split('\n')[0]}`);
   }
 
   // ---------- 5. ID/name map + README + CHANGES ----------
@@ -2530,12 +2548,6 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   const readme = buildReadme({ sourceLabel, extractedAt, blocksArr: staged.blocksArr, itemsArr: staged.itemsArr });
   fs.writeFileSync(path.join(STAGING, 'README.md'), readme);
 
-  const prevMaps = mapsFromArrays(prevSnap);
-  const nextMaps = mapsFromArrays({ entries: staged.entriesArr, dir: STAGING });
-  const diff = diffNameToId(prevMaps, nextMaps);
-  const s = diff.summary;
-  const isZeroDiff = !diff.firstRun && !s.added && !s.removed && !s.idChanged;
-  const entryFilesChanged = countChangedEntryFiles(STAGING, OUT); // property-level changes the name/ID diff cannot see
   const info = bundleInfo(fetchInfo); // current bundle {url, file, sha256, hash8}
   const existingChanges = fs.existsSync(path.join(OUT, 'CHANGES.md'))
     ? fs.readFileSync(path.join(OUT, 'CHANGES.md'), 'utf8')
@@ -2579,7 +2591,8 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   logStep('Swapping in the data');
   // Keep bundle metadata current even when the extracted registry is identical.
   // --skip-fetch has no live bundle URL, so it must not overwrite the last known bundle references.
-  const swapTargets = ['entries', 'entries.json', 'CHANGES.md', 'textures'];
+  const swapTargets = ['entries', 'entries.json', 'CHANGES.md'];
+  if (fs.existsSync(path.join(STAGING, 'textures'))) swapTargets.push('textures');
   for (const d of ['media', 'models', 'sounds', 'translations', 'site']) {
     if (fs.existsSync(path.join(STAGING, d))) swapTargets.push(d);
   }
