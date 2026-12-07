@@ -25,7 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     # 45 min: the first archive run (and runs right after big game updates)
     # downloads a few hundred MB from the CDN.
-    timeout-minutes: 45
+    # Full bundle + texture/asset sync must not be cut off mid-run.
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
