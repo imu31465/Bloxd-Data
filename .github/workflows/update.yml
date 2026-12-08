@@ -46,7 +46,9 @@ jobs:
         run: node update.js --self-test-changelog-json
 
       - name: Run update.js
-        run: node update.js
+        # One retry after a pause: transient bloxd.io/CDN errors (503/429 from
+        # CI runner IPs) must not discard the whole extraction for the day.
+        run: node update.js || (sleep 60 && node update.js)
         env:
           BLOXD_UPDATE_OUT: ${{ runner.temp }}/bloxd-update-summary.json
 
@@ -80,7 +82,14 @@ jobs:
             git commit -m "Refresh extracted metadata (bundle $HASH)"
           fi
 
-          git push origin main
+          # A concurrent dispatch may have advanced main while this run was
+          # extracting; rebase onto it and retry instead of failing the run
+          # (which would discard the whole extraction).
+          for attempt in 1 2 3; do
+            if git push origin main; then break; fi
+            if [ "$attempt" = "3" ]; then echo "push failed after 3 attempts"; exit 1; fi
+            git pull --rebase origin main
+                  done
           echo "did_commit=true" >> "$GITHUB_OUTPUT"
           echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
