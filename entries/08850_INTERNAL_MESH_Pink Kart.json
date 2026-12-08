@@ -1,0 +1,11 @@
+{
+  "id": 8850,
+  "name": "INTERNAL_MESH_Pink Kart",
+  "kind": "item",
+  "textureInfo": "pink_kart",
+  "heldItemGlb": "Pink Kart",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

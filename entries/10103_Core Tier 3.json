@@ -1,0 +1,19 @@
+{
+  "id": 10103,
+  "name": "Core Tier 3",
+  "kind": "item",
+  "displayName": {
+    "key": "item:coreTier3",
+    "text": "Core Tier 3"
+  },
+  "description": {
+    "key": "item:coreTier3Description",
+    "text": "Reach Core tier 3 to make this."
+  },
+  "type": "Item",
+  "textureInfo": "core_tier_3",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

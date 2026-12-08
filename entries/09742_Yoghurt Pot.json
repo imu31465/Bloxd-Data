@@ -1,0 +1,29 @@
+{
+  "id": 9742,
+  "name": "Yoghurt Pot",
+  "kind": "item",
+  "displayName": {
+    "key": "item:yoghurtPot",
+    "text": "Yoghurt Pot"
+  },
+  "description": {
+    "key": "item:yoghurtPotDescription",
+    "text": "Eat to steal health from players on hit."
+  },
+  "type": "Chargeable",
+  "textureInfo": "yoghurt_pot",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 750,
+  "rootMetaDesc": "Yoghurt Pot|meta|charging1",
+  "meta": {
+    "rootName": "Yoghurt Pot",
+    "rootId": 9742,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

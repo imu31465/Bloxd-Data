@@ -1,0 +1,11 @@
+{
+  "id": 8855,
+  "name": "INTERNAL_MESH_Light Blue Kart",
+  "kind": "item",
+  "textureInfo": "light_blue_kart",
+  "heldItemGlb": "Light Blue Kart",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

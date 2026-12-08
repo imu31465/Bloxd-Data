@@ -1,0 +1,31 @@
+{
+  "id": 8958,
+  "name": "Bowl of Rice",
+  "kind": "item",
+  "displayName": {
+    "key": "item:bowlOfRice",
+    "text": "Bowl of Rice"
+  },
+  "description": {
+    "key": "item:foodDescription",
+    "text": "Eat to restore health"
+  },
+  "type": "Chargeable",
+  "textureInfo": "bowl_of_rice",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "eatable": true,
+  "afterEatenItem": "Bowl",
+  "chargeSound": "eat1",
+  "eatHealAmt": 26,
+  "chargeStages": 1,
+  "chargeTime": 375,
+  "rootMetaDesc": "Bowl of Rice|meta|charging1",
+  "meta": {
+    "rootName": "Bowl of Rice",
+    "rootId": 8958,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

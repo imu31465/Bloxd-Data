@@ -8,7 +8,7 @@
   },
   "description": {
     "key": "item:ironChestDescription",
-    "text": "Lock using a passkey"
+    "text": "Lock using a passkey. Others can only break it once it goes 30 days unopened"
   },
   "ttb": 7200,
   "textureInfo": [

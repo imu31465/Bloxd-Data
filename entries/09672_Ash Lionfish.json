@@ -1,0 +1,14 @@
+{
+  "id": 9672,
+  "name": "Ash Lionfish",
+  "kind": "item",
+  "displayName": {
+    "key": "item:ashLionfish",
+    "text": "Ash Lionfish"
+  },
+  "type": "Item",
+  "textureInfo": "ash_lionfish",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

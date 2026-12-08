@@ -1,0 +1,24 @@
+{
+  "id": 8636,
+  "name": "Light Gray Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightGrayGlass",
+    "text": "Light Gray Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_light_gray",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Gray Glass",
+    "rootId": 112,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 643
+}

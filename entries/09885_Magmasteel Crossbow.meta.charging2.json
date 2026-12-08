@@ -1,0 +1,29 @@
+{
+  "id": 9885,
+  "name": "Magmasteel Crossbow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "text": "Magmasteel Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "diamond_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "magmasteel_crossbow_charging_2",
+  "heldItemGlb": "magmasteel_crossbow_charging_2",
+  "meta": {
+    "rootName": "Magmasteel Crossbow",
+    "rootId": 9884,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

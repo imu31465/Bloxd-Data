@@ -1,0 +1,15 @@
+{
+  "id": 9070,
+  "name": "Arrow of Instant Healing",
+  "kind": "item",
+  "displayName": {
+    "key": "item:arrowOfInstantHealing",
+    "text": "Arrow of Instant Healing"
+  },
+  "type": "Item",
+  "textureInfo": "heal_arrow",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 1
+}

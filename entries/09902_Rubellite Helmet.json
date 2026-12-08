@@ -1,0 +1,15 @@
+{
+  "id": 9902,
+  "name": "Rubellite Helmet",
+  "kind": "item",
+  "displayName": {
+    "text": "Rubellite Helmet"
+  },
+  "type": "Armour",
+  "textureInfo": "rubellite_helmet",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.13,
+  "heldItemGlb": "rubellite_helmet"
+}

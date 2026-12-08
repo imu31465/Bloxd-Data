@@ -1,0 +1,22 @@
+{
+  "id": 9194,
+  "name": "Yellow Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:yellowPaintballGun",
+    "text": "Yellow Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "yellow_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 0.5,
+  "stackable": false,
+  "fireInterval": 167,
+  "secondaryDamage": 100,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

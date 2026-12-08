@@ -1,0 +1,16 @@
+{
+  "id": 10214,
+  "name": "Amphibious Buggy",
+  "kind": "item",
+  "displayName": {
+    "key": "item:amphibiousBuggy",
+    "text": "Amphibious Buggy"
+  },
+  "type": "Item",
+  "textureInfo": "amphibious_buggy",
+  "heldItemGlb": "Amphibious Buggy Item",
+  "showInCreativeInven": false,
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

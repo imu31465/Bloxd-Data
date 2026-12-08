@@ -1,0 +1,22 @@
+{
+  "id": 9196,
+  "name": "Red Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:redPaintballGun",
+    "text": "Red Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "red_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 0.5,
+  "stackable": false,
+  "fireInterval": 167,
+  "secondaryDamage": 100,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

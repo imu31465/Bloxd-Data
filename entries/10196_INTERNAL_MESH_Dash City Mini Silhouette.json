@@ -1,0 +1,11 @@
+{
+  "id": 10196,
+  "name": "INTERNAL_MESH_Dash City Mini Silhouette",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Car Dash City Mini Silhouette",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

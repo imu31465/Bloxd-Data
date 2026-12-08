@@ -1,0 +1,9 @@
+export const localConfigValues = {
+	localGameName: null,
+	allowDuplicateIds: true,
+	greenlightChecksEnabled: false,
+	useBillingSandbox: true,
+	useBillingTestProjects: true,
+	offlineMode: true,
+	localDomain: "localhost", // or your machine's LAN IP (e.g. "192.168.1.100") so other devices can reach your dev server
+}

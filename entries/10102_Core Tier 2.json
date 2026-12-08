@@ -1,0 +1,19 @@
+{
+  "id": 10102,
+  "name": "Core Tier 2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:coreTier2",
+    "text": "Core Tier 2"
+  },
+  "description": {
+    "key": "item:coreTier2Description",
+    "text": "Reach Core tier 2 to make this."
+  },
+  "type": "Item",
+  "textureInfo": "core_tier_2",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

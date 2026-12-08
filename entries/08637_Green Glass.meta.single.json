@@ -1,0 +1,24 @@
+{
+  "id": 8637,
+  "name": "Green Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:greenGlass",
+    "text": "Green Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_green",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Green Glass",
+    "rootId": 113,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 644
+}

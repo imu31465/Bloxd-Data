@@ -1,0 +1,15 @@
+{
+  "id": 9505,
+  "name": "Caught Mob Draugr_Huntress Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_draugr_huntress_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Draugr_Huntress Default",
+    "rootId": 9505,
+    "caughtMobType": "Draugr Huntress"
+  }
+}

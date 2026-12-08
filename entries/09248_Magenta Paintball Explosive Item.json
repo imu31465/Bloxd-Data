@@ -1,0 +1,18 @@
+{
+  "id": 9248,
+  "name": "Magenta Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:magentaPaintballExplosive",
+    "text": "Magenta Paintball Explosive"
+  },
+  "description": {
+    "key": "item:paintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_magenta",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

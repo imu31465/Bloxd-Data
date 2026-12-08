@@ -1,0 +1,15 @@
+{
+  "id": 8837,
+  "name": "Lime Kart",
+  "kind": "item",
+  "displayName": {
+    "key": "item:limeKart",
+    "text": "Lime Kart"
+  },
+  "textureInfo": "lime_kart",
+  "heldItemGlb": "Lime Kart Item",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

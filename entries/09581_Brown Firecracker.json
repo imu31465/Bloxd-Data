@@ -1,0 +1,19 @@
+{
+  "id": 9581,
+  "name": "Brown Firecracker",
+  "kind": "item",
+  "displayName": {
+    "key": "item:brownFirecracker",
+    "text": "Brown Firecracker"
+  },
+  "description": {
+    "key": "item:firecrackerDescription",
+    "text": "Click or tap your Hang Glider with me in your inventory, and I'll give you a boost!"
+  },
+  "textureInfo": "firecracker_brown",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 15
+}

@@ -1,0 +1,14 @@
+{
+  "id": 9640,
+  "name": "Driftwood Catfish",
+  "kind": "item",
+  "displayName": {
+    "key": "item:driftwoodCatfish",
+    "text": "Driftwood Catfish"
+  },
+  "type": "Item",
+  "textureInfo": "driftwood_catfish",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

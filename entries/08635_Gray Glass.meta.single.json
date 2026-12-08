@@ -1,0 +1,24 @@
+{
+  "id": 8635,
+  "name": "Gray Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:grayGlass",
+    "text": "Gray Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_gray",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Gray Glass",
+    "rootId": 111,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 642
+}

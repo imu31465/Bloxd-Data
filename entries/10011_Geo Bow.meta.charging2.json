@@ -1,0 +1,31 @@
+{
+  "id": 10011,
+  "name": "Geo Bow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:geoBow",
+    "text": "Geo Bow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "diamond_bow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "secondaryDamage": 68,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "geo_bow_charging_2",
+  "heldItemGlb": "geo_bow_charging_2",
+  "meta": {
+    "rootName": "Geo Bow",
+    "rootId": 10010,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

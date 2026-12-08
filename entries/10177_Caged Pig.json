@@ -1,0 +1,19 @@
+{
+  "id": 10177,
+  "name": "Caged Pig",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cagedPig",
+    "text": "Caged Pig"
+  },
+  "description": {
+    "key": "item:cagedMobDescription",
+    "text": "Put it in a Mob Farm to farm its drops."
+  },
+  "type": "Item",
+  "textureInfo": "mob_cage_filled",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "showInCreativeInven": false
+}

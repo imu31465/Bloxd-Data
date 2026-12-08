@@ -1,0 +1,30 @@
+{
+  "id": 8918,
+  "name": "Wood Crossbow",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodCrossbow",
+    "text": "Wood Crossbow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "wood_crossbow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "rootMetaDesc": "Wood Crossbow|meta|charging1",
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "wood_crossbow",
+  "meta": {
+    "rootName": "Wood Crossbow",
+    "rootId": 8918,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

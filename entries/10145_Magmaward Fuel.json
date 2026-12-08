@@ -1,0 +1,19 @@
+{
+  "id": 10145,
+  "name": "Magmaward Fuel",
+  "kind": "item",
+  "displayName": {
+    "key": "item:magmawardFuel",
+    "text": "Magmaward Fuel"
+  },
+  "description": {
+    "key": "item:magmawardFuelDescription",
+    "text": "Keeps Magmaward armour burning. A full set worn burns one to keep each lick of lava off you."
+  },
+  "type": "Item",
+  "textureInfo": "magmaward_fuel",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

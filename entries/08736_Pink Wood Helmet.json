@@ -1,0 +1,15 @@
+{
+  "id": 8736,
+  "name": "Pink Wood Helmet",
+  "kind": "item",
+  "displayName": {
+    "key": "item:pinkWoodHelmet",
+    "text": "Pink Wood Helmet"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_helmet",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.07
+}

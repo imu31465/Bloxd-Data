@@ -1,0 +1,30 @@
+{
+  "id": 9747,
+  "name": "Dates",
+  "kind": "item",
+  "displayName": {
+    "key": "item:dates",
+    "text": "Dates"
+  },
+  "description": {
+    "key": "item:datesDescription",
+    "text": "Combine two Dates at a Workbench to make Date Pudding for Healing Pulse."
+  },
+  "type": "Chargeable",
+  "textureInfo": "dates",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 500,
+  "eatHealAmt": 3,
+  "rootMetaDesc": "Dates|meta|charging1",
+  "meta": {
+    "rootName": "Dates",
+    "rootId": 9747,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

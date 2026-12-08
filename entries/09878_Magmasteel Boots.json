@@ -1,0 +1,15 @@
+{
+  "id": 9878,
+  "name": "Magmasteel Boots",
+  "kind": "item",
+  "displayName": {
+    "text": "Magmasteel Boots"
+  },
+  "type": "Armour",
+  "textureInfo": "magmasteel_boots",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.1,
+  "heldItemGlb": "magmasteel_boots"
+}

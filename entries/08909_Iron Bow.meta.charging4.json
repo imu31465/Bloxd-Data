@@ -1,0 +1,30 @@
+{
+  "id": 8909,
+  "name": "Iron Bow|meta|charging4",
+  "kind": "item",
+  "displayName": {
+    "key": "item:ironBow",
+    "text": "Iron Bow"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureName": "iron_bow",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 700,
+  "secondaryDamage": 57,
+  "holdAsAiming": true,
+  "requiresArrow": true,
+  "textureInfo": "iron_bow_charging_4",
+  "meta": {
+    "rootName": "Iron Bow",
+    "rootId": 8906,
+    "metaStr": "meta|charging4",
+    "charging": 4
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": 10137,
+  "name": "Magmasteel Handle",
+  "kind": "item",
+  "displayName": {
+    "key": "item:magmasteelHandle",
+    "text": "Magmasteel Handle"
+  },
+  "description": {
+    "key": "item:swordHandleDescription",
+    "text": "A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword."
+  },
+  "type": "Item",
+  "textureInfo": "magmasteel_handle",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

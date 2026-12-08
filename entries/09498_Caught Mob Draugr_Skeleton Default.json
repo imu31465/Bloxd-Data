@@ -1,0 +1,15 @@
+{
+  "id": 9498,
+  "name": "Caught Mob Draugr_Skeleton Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_draugr_skeleton_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Draugr_Skeleton Default",
+    "rootId": 9498,
+    "caughtMobType": "Draugr Skeleton"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 9942,
+  "name": "Serpentite Crossbow Charged",
+  "kind": "item",
+  "displayName": {
+    "text": "Serpentite Crossbow Charged"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureInfo": "serpentite_crossbow_charged",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "secondaryDamage": 68,
+  "holdAsAiming": true,
+  "heldItemGlb": "serpentite_crossbow_charged"
+}

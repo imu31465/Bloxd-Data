@@ -1,0 +1,19 @@
+{
+  "id": 9791,
+  "name": "Egg",
+  "kind": "item",
+  "displayName": {
+    "key": "item:egg",
+    "text": "Egg"
+  },
+  "description": {
+    "key": "item:eggDescription",
+    "text": "A fresh egg"
+  },
+  "type": "Item",
+  "textureInfo": "egg",
+  "heldItemGlb": "egg",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

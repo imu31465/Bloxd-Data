@@ -1,0 +1,19 @@
+{
+  "id": 10109,
+  "name": "Core Tier 9",
+  "kind": "item",
+  "displayName": {
+    "key": "item:coreTier9",
+    "text": "Starwright Stage 4"
+  },
+  "description": {
+    "key": "item:coreTier9Description",
+    "text": "Reach Starwright stage 4 to make this."
+  },
+  "type": "Item",
+  "textureInfo": "core_tier_5",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

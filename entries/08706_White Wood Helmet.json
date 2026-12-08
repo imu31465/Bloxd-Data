@@ -1,0 +1,15 @@
+{
+  "id": 8706,
+  "name": "White Wood Helmet",
+  "kind": "item",
+  "displayName": {
+    "key": "item:whiteWoodHelmet",
+    "text": "White Wood Helmet"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_helmet",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.07
+}

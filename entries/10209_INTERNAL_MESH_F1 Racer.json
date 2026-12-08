@@ -1,0 +1,11 @@
+{
+  "id": 10209,
+  "name": "INTERNAL_MESH_F1 Racer",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "f1_racer",
+  "heldItemGlb": "F1 Racer",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

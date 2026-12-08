@@ -1,0 +1,24 @@
+{
+  "id": 8639,
+  "name": "Lime Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:limeGlass",
+    "text": "Lime Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_lime",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Lime Glass",
+    "rootId": 115,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 646
+}

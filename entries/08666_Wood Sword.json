@@ -1,0 +1,22 @@
+{
+  "id": 8666,
+  "name": "Wood Sword",
+  "kind": "item",
+  "displayName": {
+    "key": "item:woodSword",
+    "text": "Wood Sword"
+  },
+  "description": {
+    "key": "item:swordDescription",
+    "text": "Does damage"
+  },
+  "type": "Tool",
+  "textureInfo": "wooden_sword",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 22,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 1
+}

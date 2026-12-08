@@ -1,0 +1,21 @@
+{
+  "id": 9393,
+  "name": "Draugr Zombie Spawn Orb",
+  "kind": "item",
+  "displayName": {
+    "key": "item:draugrZombieSpawnOrb",
+    "text": "Draugr Zombie Spawn Orb"
+  },
+  "description": {
+    "key": "item:draugrZombieSpawnOrbDescription",
+    "text": "Throw to spawn a Draugr Zombie at the landing location",
+    "params": {
+      "mob": "Draugr Zombie"
+    }
+  },
+  "type": "Item",
+  "textureInfo": "draugr_zombie_spawn_orb",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

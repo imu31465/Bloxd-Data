@@ -1,0 +1,31 @@
+{
+  "id": 8808,
+  "name": "Night Vision Soup",
+  "kind": "item",
+  "displayName": {
+    "key": "item:nightVisionSoup",
+    "text": "Night Vision Soup"
+  },
+  "description": {
+    "key": "item:nightVisionSoupDescription",
+    "text": "See in the dark, making night and caves appear bright"
+  },
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1,
+  "eatable": true,
+  "eatHealAmt": 10,
+  "chargeSound": "eat1",
+  "chargeStages": 1,
+  "chargeTime": 375,
+  "stackable": false,
+  "afterEatenItem": "Bowl",
+  "textureInfo": "night_vision_soup",
+  "rootMetaDesc": "Night Vision Soup|meta|charging1",
+  "meta": {
+    "rootName": "Night Vision Soup",
+    "rootId": 8808,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

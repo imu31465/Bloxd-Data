@@ -1,0 +1,19 @@
+{
+  "id": 9601,
+  "name": "Black Firecracker Pebble",
+  "kind": "item",
+  "displayName": {
+    "key": "item:blackFirecrackerPebble",
+    "text": "Black Firecracker Pebble"
+  },
+  "description": {
+    "key": "item:firecrackerPebbleDescription",
+    "text": "Throw at players to do damage (and annoy them with a colorful explosion)"
+  },
+  "textureInfo": "firecracker_pebble_black",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 15
+}

@@ -1,0 +1,11 @@
+{
+  "id": 8869,
+  "name": "INTERNAL_MESH_Gold Mining Drill",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "off_roader",
+  "heldItemGlb": "Gold Mining Drill",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": 9314,
+  "name": "Red Paint Bow",
+  "kind": "item",
+  "displayName": {
+    "key": "item:redPaintBow",
+    "text": "Red Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "red_paint_bow",
+  "rootMetaDesc": "Red Paint Bow|meta|charging1",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "red_paint_bow",
+  "meta": {
+    "rootName": "Red Paint Bow",
+    "rootId": 9314,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

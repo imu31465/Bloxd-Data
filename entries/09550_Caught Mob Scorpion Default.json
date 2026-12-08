@@ -1,0 +1,15 @@
+{
+  "id": 9550,
+  "name": "Caught Mob Scorpion Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_scorpion_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Scorpion Default",
+    "rootId": 9550,
+    "caughtMobType": "Scorpion"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 10040,
+  "name": "Astral Crossbow Charged",
+  "kind": "item",
+  "displayName": {
+    "key": "item:astralCrossbowCharged",
+    "text": "Astral Crossbow Charged"
+  },
+  "description": {
+    "key": "item:bowDescription",
+    "text": "Shoots arrows"
+  },
+  "type": "Chargeable",
+  "textureInfo": "astral_crossbow_charged",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "secondaryDamage": 68,
+  "holdAsAiming": true,
+  "heldItemGlb": "astral_crossbow_charged"
+}

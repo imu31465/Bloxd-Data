@@ -1,0 +1,24 @@
+{
+  "id": 8634,
+  "name": "Cyan Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:cyanGlass",
+    "text": "Cyan Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_cyan",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Cyan Glass",
+    "rootId": 110,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 641
+}

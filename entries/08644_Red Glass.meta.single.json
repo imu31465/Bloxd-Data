@@ -1,0 +1,24 @@
+{
+  "id": 8644,
+  "name": "Red Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:redGlass",
+    "text": "Red Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_red",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Red Glass",
+    "rootId": 120,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 651
+}

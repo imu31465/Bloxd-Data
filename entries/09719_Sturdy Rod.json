@@ -1,0 +1,24 @@
+{
+  "id": 9719,
+  "name": "Sturdy Rod",
+  "kind": "item",
+  "displayName": {
+    "key": "item:sturdyRod",
+    "text": "Sturdy Rod"
+  },
+  "description": {
+    "key": "item:sturdyRodDescription",
+    "text": "Attracts fish faster than a Rusty Rod."
+  },
+  "type": "Item",
+  "fishingRodInfo": {
+    "biteDelayMs": [
+      5000,
+      7000
+    ]
+  },
+  "textureInfo": "sturdy_rod",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false
+}

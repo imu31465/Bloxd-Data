@@ -1,0 +1,19 @@
+{
+  "id": 10134,
+  "name": "Moonstone Handle",
+  "kind": "item",
+  "displayName": {
+    "key": "item:moonstoneHandle",
+    "text": "Moonstone Handle"
+  },
+  "description": {
+    "key": "item:swordHandleDescription",
+    "text": "A sword part. Take a blade, guard and handle to the Forge Mother in Emberwatch to forge a sword."
+  },
+  "type": "Item",
+  "textureInfo": "moonstone_handle",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "showInCreativeInven": false
+}

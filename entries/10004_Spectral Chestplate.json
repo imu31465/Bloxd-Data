@@ -1,0 +1,16 @@
+{
+  "id": 10004,
+  "name": "Spectral Chestplate",
+  "kind": "item",
+  "displayName": {
+    "key": "item:spectralChestplate",
+    "text": "Spectral Chestplate"
+  },
+  "type": "Armour",
+  "textureInfo": "spectral_chestplate",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.24,
+  "heldItemGlb": "spectral_chestplate"
+}

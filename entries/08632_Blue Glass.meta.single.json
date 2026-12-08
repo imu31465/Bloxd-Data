@@ -1,0 +1,24 @@
+{
+  "id": 8632,
+  "name": "Blue Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blueGlass",
+    "text": "Blue Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_blue",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Blue Glass",
+    "rootId": 108,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 639
+}

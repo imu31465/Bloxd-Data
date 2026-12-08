@@ -1,0 +1,22 @@
+{
+  "id": 9233,
+  "name": "Lime Heavy Paintball Gun",
+  "kind": "item",
+  "displayName": {
+    "key": "item:limeHeavyPaintballGun",
+    "text": "Lime Heavy Paintball Gun"
+  },
+  "description": {
+    "key": "item:paintballGunDescription",
+    "unresolved": true
+  },
+  "textureInfo": "lime_heavy_paintball_gun",
+  "type": "FullAuto",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "fireInterval": 1015,
+  "secondaryDamage": 250,
+  "holdAsAiming": true,
+  "hideAimingUI": true
+}

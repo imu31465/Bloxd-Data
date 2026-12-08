@@ -1,0 +1,15 @@
+{
+  "id": 9479,
+  "name": "Caught Mob Spirit_Gorilla Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_spirit_gorilla_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Spirit_Gorilla Default",
+    "rootId": 9479,
+    "caughtMobType": "Spirit Gorilla"
+  }
+}

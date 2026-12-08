@@ -1,0 +1,30 @@
+{
+  "id": 9606,
+  "name": "Wheatfish",
+  "kind": "item",
+  "displayName": {
+    "key": "item:wheatfish",
+    "text": "Wheatfish"
+  },
+  "description": {
+    "key": "item:wheatfishDescription",
+    "text": "Eat to restore 15 HP."
+  },
+  "type": "Chargeable",
+  "textureInfo": "wheatfish",
+  "weight": 1,
+  "heldItemScale": 0.5,
+  "stackable": true,
+  "chargeStages": 1,
+  "eatable": true,
+  "chargeSound": "eat1",
+  "chargeTime": 750,
+  "eatHealAmt": 15,
+  "rootMetaDesc": "Wheatfish|meta|charging1",
+  "meta": {
+    "rootName": "Wheatfish",
+    "rootId": 9606,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

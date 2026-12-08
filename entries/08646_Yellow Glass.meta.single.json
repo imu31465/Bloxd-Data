@@ -1,0 +1,24 @@
+{
+  "id": 8646,
+  "name": "Yellow Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:yellowGlass",
+    "text": "Yellow Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_yellow",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Yellow Glass",
+    "rootId": 122,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 653
+}

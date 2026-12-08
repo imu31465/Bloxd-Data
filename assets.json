@@ -1,19 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T06:35:26.338Z",
+  "updatedAt": "2026-12-08T06:59:35.508Z",
   "categories": {
     "media": {
-      "files": 3563,
+      "files": 3587,
       "unchanged": false,
-      "downloadedLastRun": 76
+      "downloadedLastRun": 73,
+      "prunedLastRun": 49
     },
     "models": {
       "files": 1642,
       "unchanged": true
     },
     "sounds": {
-      "files": 963,
-      "unchanged": true
+      "files": 975,
+      "unchanged": false,
+      "downloadedLastRun": 12
     },
     "translations": {
       "files": 19,
@@ -22,8 +24,7 @@
     },
     "site": {
       "files": 1608,
-      "unchanged": false,
-      "downloadedLastRun": 70
+      "unchanged": true
     }
   },
   "notes": "media = webpack static/media (content-hashed names); models = CDN /models/<Name>.glb; sounds = CDN generatedSounds (ogg+m4a) + music; translations = CDN language JSONs; site = bloxd.io /textures/** + /videos/**. Name-keyed files are downloaded once; re-run with --refresh-assets to force a re-download."

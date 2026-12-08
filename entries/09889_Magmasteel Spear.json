@@ -1,0 +1,25 @@
+{
+  "id": 9889,
+  "name": "Magmasteel Spear",
+  "kind": "item",
+  "displayName": {
+    "text": "Magmasteel Spear"
+  },
+  "description": {
+    "key": "item:spearDescription",
+    "text": "Does damage and lunges forwards"
+  },
+  "type": "Tool",
+  "textureInfo": "magmasteel_spear",
+  "weight": 1,
+  "heldItemScale": 1.1,
+  "damage": 32,
+  "attackRange": 5,
+  "stackable": false,
+  "harvests": null,
+  "multiplier": 2,
+  "level": 5,
+  "abilityCooldownMs": 1600,
+  "dashImpulse": 28,
+  "heldItemGlb": "magmasteel_spear"
+}

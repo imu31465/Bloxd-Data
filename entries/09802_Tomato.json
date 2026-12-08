@@ -1,0 +1,19 @@
+{
+  "id": 9802,
+  "name": "Tomato",
+  "kind": "item",
+  "displayName": {
+    "key": "item:tomato",
+    "text": "Tomato"
+  },
+  "description": {
+    "key": "item:tomatoDescription",
+    "text": "A ripe tomato"
+  },
+  "type": "Item",
+  "textureInfo": "tomato",
+  "heldItemGlb": "tomato",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

@@ -1,0 +1,26 @@
+{
+  "id": 9019,
+  "name": "Splash Poison Potion II",
+  "kind": "item",
+  "displayName": {
+    "key": "item:splashPoisonPotionII",
+    "text": "Splash Poison Potion II"
+  },
+  "description": {
+    "key": "item:splashPoisonPotionDescription",
+    "text": "Poison anyone who stands in your way!"
+  },
+  "type": "Item",
+  "textureInfo": "splash_poison",
+  "weight": 1,
+  "heldItemScale": 1,
+  "heldItemGlb": "Splash Poison Potion",
+  "stackable": false,
+  "rootMetaDesc": "Splash Poison Potion II|meta|charging1",
+  "meta": {
+    "rootName": "Splash Poison Potion II",
+    "rootId": 9019,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

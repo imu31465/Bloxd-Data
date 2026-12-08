@@ -9,6 +9,7 @@
   "ttb": 450,
   "textureInfo": "glass_lime",
   "transTex": true,
+  "connectedTexture": true,
   "harvestType": "wood",
   "soundType": {
     "break": "glass",

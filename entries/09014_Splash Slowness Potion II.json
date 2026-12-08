@@ -1,0 +1,26 @@
+{
+  "id": 9014,
+  "name": "Splash Slowness Potion II",
+  "kind": "item",
+  "displayName": {
+    "key": "item:splashSlownessPotionII",
+    "text": "Splash Slowness Potion II"
+  },
+  "description": {
+    "key": "item:splashSlownessPotionDescription",
+    "text": "Slow other players down"
+  },
+  "type": "Item",
+  "textureInfo": "splash_slowness_potion",
+  "weight": 1,
+  "heldItemScale": 1,
+  "heldItemGlb": "Splash Slowness Potion",
+  "stackable": false,
+  "rootMetaDesc": "Splash Slowness Potion II|meta|charging1",
+  "meta": {
+    "rootName": "Splash Slowness Potion II",
+    "rootId": 9014,
+    "metaStr": "meta|charging1",
+    "charging": 1
+  }
+}

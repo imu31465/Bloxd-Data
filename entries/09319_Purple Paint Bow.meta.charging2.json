@@ -1,0 +1,29 @@
+{
+  "id": 9319,
+  "name": "Purple Paint Bow|meta|charging2",
+  "kind": "item",
+  "displayName": {
+    "key": "item:purplePaintBow",
+    "text": "Purple Paint Bow"
+  },
+  "description": {
+    "key": "item:paintBowDescription",
+    "unresolved": true
+  },
+  "textureName": "purple_paint_bow",
+  "type": "Chargeable",
+  "weight": 1,
+  "heldItemScale": 1.25,
+  "stackable": false,
+  "chargeStages": 4,
+  "chargeTime": 1500,
+  "holdAsAiming": true,
+  "minChargeStateToUse": 0,
+  "textureInfo": "purple_paint_bow_charging_2",
+  "meta": {
+    "rootName": "Purple Paint Bow",
+    "rootId": 9318,
+    "metaStr": "meta|charging2",
+    "charging": 2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": 8835,
+  "name": "Orange Kart",
+  "kind": "item",
+  "displayName": {
+    "key": "item:orangeKart",
+    "text": "Orange Kart"
+  },
+  "textureInfo": "orange_kart",
+  "heldItemGlb": "Orange Kart Item",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

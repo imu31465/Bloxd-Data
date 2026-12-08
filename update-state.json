@@ -1,18 +1,25 @@
 {
   "assetsVersion": 1,
   "lastBundle": {
-    "file": "/static/js/03psyh.main.04fd175c.js",
-    "url": "https://bloxd.io/static/js/03psyh.main.04fd175c.js",
-    "sha256": null
+    "file": "/static/js/0b7cto.main.2022fe5f.js",
+    "url": "https://bloxd.io/static/js/0b7cto.main.2022fe5f.js",
+    "sha256": "f6d51c62c2de6310db8a48cfded44d4a8d642e1b2b66652e60bbfe42ad51d6e0"
   },
   "lastDiff": {
     "firstRun": false,
     "prevCount": 10201,
-    "nextCount": 10201,
-    "added": 0,
+    "nextCount": 10218,
+    "added": 17,
     "removed": 0,
-    "idChanged": 0,
-    "entryFilesChanged": 0
+    "idChanged": 1571,
+    "entryFilesChanged": 1609
   },
-  "lastRunAt": "2026-12-05T06:35:17.577Z"
+  "lastRunAt": "2026-12-08T06:59:21.984Z",
+  "assetsPending": true,
+  "assetFailures": [
+    {
+      "category": "site",
+      "error": "asset category site: 84/715 downloads failed (textures/charSkins/pfp_components/pfp_body_59_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_55_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_56_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_61_preview.png: HTTP 429; textures/charSkins/previews/body_63_preview.png: HTTP 429)"
+    }
+  ]
 }

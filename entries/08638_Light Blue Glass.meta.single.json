@@ -1,0 +1,24 @@
+{
+  "id": 8638,
+  "name": "Light Blue Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightBlueGlass",
+    "text": "Light Blue Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_light_blue",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Blue Glass",
+    "rootId": 114,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 645
+}

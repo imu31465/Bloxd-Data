@@ -1,0 +1,11 @@
+{
+  "id": 10217,
+  "name": "INTERNAL_MESH_Motorcycle",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "motorcycle",
+  "heldItemGlb": "Motorcycle",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

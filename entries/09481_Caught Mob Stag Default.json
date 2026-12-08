@@ -1,0 +1,15 @@
+{
+  "id": 9481,
+  "name": "Caught Mob Stag Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_stag_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Stag Default",
+    "rootId": 9481,
+    "caughtMobType": "Stag"
+  }
+}

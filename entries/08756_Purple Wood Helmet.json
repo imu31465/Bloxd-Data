@@ -1,0 +1,15 @@
+{
+  "id": 8756,
+  "name": "Purple Wood Helmet",
+  "kind": "item",
+  "displayName": {
+    "key": "item:purpleWoodHelmet",
+    "text": "Purple Wood Helmet"
+  },
+  "type": "GrayscaleArmour",
+  "textureInfo": "wood_helmet",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "armourReduction": 0.07
+}

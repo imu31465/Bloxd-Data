@@ -1,0 +1,18 @@
+{
+  "id": 9286,
+  "name": "Cyan Seeking Paintball Explosive Item",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cyanSeekingPaintballExplosive",
+    "text": "Cyan Seeking Paintball Explosive"
+  },
+  "description": {
+    "key": "item:seekingPaintballExplosiveDescription",
+    "unresolved": true
+  },
+  "textureInfo": "explosive_paint_seeking_cyan",
+  "type": "Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true
+}

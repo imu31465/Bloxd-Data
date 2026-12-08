@@ -1,0 +1,24 @@
+{
+  "id": 8631,
+  "name": "Black Glass|meta|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blackGlass",
+    "text": "Black Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_black",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Black Glass",
+    "rootId": 107,
+    "metaStr": "meta|single"
+  },
+  "atlasIdx": 638
+}

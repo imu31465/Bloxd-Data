@@ -1,0 +1,19 @@
+{
+  "id": 8876,
+  "name": "Snowball",
+  "kind": "item",
+  "displayName": {
+    "key": "item:snowball",
+    "text": "Snowball"
+  },
+  "description": {
+    "key": "item:throwableItemDescription",
+    "text": "Throw at players to do damage"
+  },
+  "type": "Item",
+  "textureInfo": "snowball",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": true,
+  "secondaryDamage": 4
+}

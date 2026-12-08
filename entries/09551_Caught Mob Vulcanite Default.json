@@ -1,0 +1,15 @@
+{
+  "id": 9551,
+  "name": "Caught Mob Vulcanite Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_vulcanite_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Vulcanite Default",
+    "rootId": 9551,
+    "caughtMobType": "Vulcanite"
+  }
+}
