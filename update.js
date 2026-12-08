@@ -91,9 +91,21 @@ const HEADERS = {
 const rawFetch = globalThis.fetch && globalThis.fetch.bind(globalThis);
 
 async function httpGet(url) {
-  const res = await fetch(url, { headers: HEADERS, redirect: 'follow' });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return { buf: Buffer.from(await res.arrayBuffer()), finalUrl: res.url || url };
+  // bloxd.io intermittently answers 503/429 to CI runners; a single attempt
+  // used to fail the whole run before anything could be committed.
+  let lastErr = null;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    try {
+      const res = await fetch(url, { headers: HEADERS, redirect: 'follow' });
+      if (res.ok) return { buf: Buffer.from(await res.arrayBuffer()), finalUrl: res.url || url };
+      lastErr = new Error(`HTTP ${res.status} for ${url}`);
+      if (res.status !== 429 && res.status < 500) break;
+    } catch (e) {
+      lastErr = e;
+    }
+    if (attempt < 4) await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt));
+  }
+  throw lastErr;
 }
 
 // Example HTML: <script defer src="/static/js/6qxffk.main.5912a15f.js">
@@ -154,7 +166,7 @@ async function fetchLatestBundle() {
   // current data was extracted from (this is what makes CI a cheap no-op loop).
   if (!FORCE) {
     const repo = readRepoState();
-    if (repo && repo.lastBundle && repo.lastBundle.url === url && repo.assetsVersion === ASSETS_VERSION) {
+    if (repo && repo.lastBundle && repo.lastBundle.url === url && repo.assetsVersion === ASSETS_VERSION && !repo.assetsPending) {
       logSub('Same bundle and asset schema as the committed state -> nothing to do');
       return { changed: false, url, file: rel, sha256: repo.lastBundle.sha256 || null };
     }
@@ -2179,7 +2191,19 @@ async function syncAssets(staging, extractor, chunkSrcs) {
   const stats = {};
   let totalFiles = 0, totalBytes = 0;
   for (const c of cats) {
-    const st = await syncAssetCategory(staging, c.dir, c.files, { minDesired: c.minDesired, alwaysRefetch: c.alwaysRefetch });
+    let st;
+    try {
+      st = await syncAssetCategory(staging, c.dir, c.files, { minDesired: c.minDesired, alwaysRefetch: c.alwaysRefetch });
+    } catch (e) {
+      // A failed asset category must not block the entries extraction from being
+      // committed. Keep the previously committed category untouched (drop the
+      // staged copy so the swap leaves it in place) and record the failure so
+      // update-state.json can flag assetsPending for a retry on the next run.
+      fs.rmSync(path.join(staging, c.dir), { recursive: true, force: true });
+      const kept = listTreeFiles(path.join(OUT, c.dir)).size;
+      logSub(`Warning: ${c.dir}: asset sync failed (${String(e.message).split('\n')[0]}); keeping ${kept} committed files, will retry next run`);
+      st = { unchanged: true, files: kept, failed: true, error: String(e.message).split('\n')[0] };
+    }
     stats[c.dir] = st;
     if (!st.unchanged) { totalFiles += st.files; totalBytes += st.bytes || 0; }
     else totalFiles += st.files || 0;
@@ -2533,15 +2557,21 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   try {
     assetStats = await syncAssets(STAGING, extractor, chunkSrcs);
   } catch (e) {
-    // Do not advance update-state.json when an asset category failed. The next run must
-    // retry against the same bundle; otherwise a transient CDN/503 error would permanently
-    // mark a partially mirrored build as complete.
+    // Asset sync as a whole failed (per-category failures are isolated inside
+    // syncAssets). Still commit the extracted entries: blocking them on a CDN
+    // asset error left the data stuck on an old bundle for days. The committed
+    // asset categories stay untouched and assetsPending (below) makes the next
+    // run retry the asset sync against the same bundle.
     for (const d of ['media', 'models', 'sounds', 'translations', 'site']) {
       fs.rmSync(path.join(STAGING, d), { recursive: true, force: true });
     }
     fs.rmSync(path.join(STAGING, 'assets.json'), { force: true });
-    throw new Error(`Asset sync failed; previous committed assets and update-state are preserved for retry: ${String(e.message).split('\n')[0]}`);
+    logSub(`Warning: asset sync failed (${String(e.message).split('\n')[0]}); committing entries anyway, assets will retry next run`);
+    assetStats = { _allFailed: { failed: true, error: String(e.message).split('\n')[0] } };
   }
+  const assetFailures = assetStats
+    ? Object.entries(assetStats).filter(([, v]) => v && v.failed).map(([k, v]) => ({ category: k, error: v.error || 'failed' }))
+    : [];
 
   // ---------- 5. ID/name map + README + CHANGES ----------
   logStep('Building the id/name map, README, and diff');
@@ -2646,6 +2676,7 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
       entryFilesChanged: entryFilesChanged || 0,
     },
     lastRunAt: extractedAt,
+    ...(assetFailures.length ? { assetsPending: true, assetFailures } : {}),
   });
 
   // Optional JSON summary for CI (not written unless the caller sets the env var)
@@ -2666,6 +2697,7 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
           downloaded: v.downloaded || 0,
           pruned: v.pruned || 0,
         }])) : null,
+        assetFailures,
         bundleChanged: !!(fetchInfo && fetchInfo.changed),
         bundle: {
           url: info ? info.url : null,
@@ -2684,7 +2716,12 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   console.log('==========================================');
 }
 
-main().catch((e) => {
+main().then(() => {
+  // Harness stubs / keep-alive sockets can hold the event loop open long
+  // after the update is done (observed: Done printed, process still alive
+  // 15 minutes later). Exit explicitly so CI commits promptly.
+  process.exit(0);
+}).catch((e) => {
   try { fs.rmSync(STAGING, { recursive: true, force: true }); } catch (_) {}
   console.error(`\n[update] failed: ${e.message}`);
   process.exit(1);
