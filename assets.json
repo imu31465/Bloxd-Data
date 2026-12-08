@@ -1,12 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T15:41:49.635Z",
+  "updatedAt": "2026-12-08T18:11:06.757Z",
   "categories": {
     "media": {
       "files": 3586,
-      "unchanged": false,
-      "downloadedLastRun": 27,
-      "prunedLastRun": 28
+      "unchanged": true
     },
     "models": {
       "files": 1642,
@@ -23,8 +21,7 @@
     },
     "site": {
       "files": 1621,
-      "unchanged": false,
-      "downloadedLastRun": 13
+      "unchanged": false
     }
   },
   "notes": "media = webpack static/media (content-hashed names); models = CDN /models/<Name>.glb; sounds = CDN generatedSounds (ogg+m4a) + music; translations = CDN language JSONs; site = bloxd.io /textures/** + /videos/**. Name-keyed files are downloaded once; re-run with --refresh-assets to force a re-download."
