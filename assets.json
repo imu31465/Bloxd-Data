@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T16:40:46.892Z",
+  "updatedAt": "2026-12-10T18:18:35.060Z",
   "categories": {
     "media": {
       "files": 3585,
       "unchanged": false,
-      "downloadedLastRun": 12,
-      "prunedLastRun": 13
+      "downloadedLastRun": 11,
+      "prunedLastRun": 11
     },
     "models": {
       "files": 1642,

@@ -1,9 +1,9 @@
 {
   "assetsVersion": 1,
   "lastBundle": {
-    "file": "/static/js/u5xdw.main.1043d2f9.js",
-    "url": "https://bloxd.io/static/js/u5xdw.main.1043d2f9.js",
-    "sha256": "caa4dc80c5e4ed24a9daba9f2ab4baf27458d50ae54ed445c2161d60bcb583dd"
+    "file": "/static/js/b4ruis.main.e87503e6.js",
+    "url": "https://bloxd.io/static/js/b4ruis.main.e87503e6.js",
+    "sha256": "375968f1ea41f820fcd990b4eed675df8f9f63c2d2b1ba24e805aec82d5fa2c5"
   },
   "lastDiff": {
     "firstRun": false,
@@ -14,5 +14,5 @@
     "idChanged": 0,
     "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-12-10T16:40:26.349Z"
+  "lastRunAt": "2026-12-10T18:18:24.581Z"
 }
