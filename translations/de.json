@@ -4587,7 +4587,7 @@
     "diedPoisoned": "Vergiftet worden",
     "respawning": "Wiederbeleben",
     "pressAnywhereToContinue": "Drücke irgendwo um fortzufahren",
-    "actionInSeconds": "{{action}} in{{seconds}}",
+    "actionInSeconds": "{{action}} in {{seconds}}",
     "playAgain": "Spiele erneut",
     "exitGame": "Verlasse das Spiel",
     "orTry": "Oder versuche"
