@@ -1,0 +1,26 @@
+{
+  "id": 8698,
+  "name": "Cedar Door|meta|rot2|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Cedar Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Cedar Door",
+    "rootId": 538,
+    "metaStr": "meta|rot2|open|right",
+    "rot": 2,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0.875,
+    1,
+    1,
+    1
+  ]
+}

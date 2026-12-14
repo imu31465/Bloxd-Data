@@ -1,0 +1,15 @@
+{
+  "id": 9643,
+  "name": "Caught Mob Wolf Default",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_wolf_default",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Wolf Default",
+    "rootId": 9643,
+    "caughtMobType": "Wolf"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 8780,
+  "name": "Cherry Door|meta|rot3|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Cherry Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Cherry Door",
+    "rootId": 1233,
+    "metaStr": "meta|rot3|open|right",
+    "rot": 3,
+    "open": true
+  },
+  "ib": [
+    0.875,
+    0,
+    0,
+    1,
+    1,
+    1
+  ]
+}

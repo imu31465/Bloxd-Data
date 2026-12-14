@@ -1,0 +1,26 @@
+{
+  "id": 8727,
+  "name": "Jungle Door|meta|rot1|closed|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Jungle Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Jungle Door",
+    "rootId": 570,
+    "metaStr": "meta|rot1|closed|right",
+    "rot": 1,
+    "open": false
+  },
+  "ib": [
+    0,
+    0,
+    0.875,
+    1,
+    1,
+    1
+  ]
+}

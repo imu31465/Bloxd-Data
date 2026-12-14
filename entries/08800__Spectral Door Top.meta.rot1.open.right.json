@@ -1,0 +1,27 @@
+{
+  "id": 8800,
+  "name": "_Spectral Door Top|meta|rot1|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "drops": "Spectral Door",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "_Spectral Door Top Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "_Spectral Door Top",
+    "rootId": 1645,
+    "metaStr": "meta|rot1|open|right",
+    "rot": 1,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0,
+    0.125,
+    1,
+    1
+  ]
+}

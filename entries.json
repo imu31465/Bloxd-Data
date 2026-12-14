@@ -34589,6286 +34589,7006 @@
   },
   {
     "id": 8647,
-    "name": "Wood Pickaxe"
+    "name": "Maple Door|meta|rot1|closed|right"
   },
   {
     "id": 8648,
-    "name": "Stone Pickaxe"
+    "name": "Maple Door|meta|rot1|open|right"
   },
   {
     "id": 8649,
-    "name": "Iron Pickaxe"
+    "name": "Maple Door|meta|rot2|closed|right"
   },
   {
     "id": 8650,
-    "name": "Gold Pickaxe"
+    "name": "Maple Door|meta|rot2|open|right"
   },
   {
     "id": 8651,
-    "name": "Diamond Pickaxe"
+    "name": "Maple Door|meta|rot3|closed|right"
   },
   {
     "id": 8652,
-    "name": "Moonstone Pickaxe"
+    "name": "Maple Door|meta|rot3|open|right"
   },
   {
     "id": 8653,
-    "name": "Golem Pickaxe"
+    "name": "Maple Door|meta|rot4|closed|right"
   },
   {
     "id": 8654,
-    "name": "Wood Axe"
+    "name": "Maple Door|meta|rot4|open|right"
   },
   {
     "id": 8655,
-    "name": "Stone Axe"
+    "name": "_Maple Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8656,
-    "name": "Iron Axe"
+    "name": "_Maple Door Top|meta|rot1|open|right"
   },
   {
     "id": 8657,
-    "name": "Gold Axe"
+    "name": "_Maple Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8658,
-    "name": "Diamond Axe"
+    "name": "_Maple Door Top|meta|rot2|open|right"
   },
   {
     "id": 8659,
-    "name": "Moonstone Axe"
+    "name": "_Maple Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8660,
-    "name": "Artisan Axe"
+    "name": "_Maple Door Top|meta|rot3|open|right"
   },
   {
     "id": 8661,
-    "name": "Wood Spade"
+    "name": "_Maple Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8662,
-    "name": "Stone Spade"
+    "name": "_Maple Door Top|meta|rot4|open|right"
   },
   {
     "id": 8663,
-    "name": "Iron Spade"
+    "name": "Pine Door|meta|rot1|closed|right"
   },
   {
     "id": 8664,
-    "name": "Gold Spade"
+    "name": "Pine Door|meta|rot1|open|right"
   },
   {
     "id": 8665,
-    "name": "Diamond Spade"
+    "name": "Pine Door|meta|rot2|closed|right"
   },
   {
     "id": 8666,
-    "name": "Wood Sword"
+    "name": "Pine Door|meta|rot2|open|right"
   },
   {
     "id": 8667,
-    "name": "Stone Sword"
+    "name": "Pine Door|meta|rot3|closed|right"
   },
   {
     "id": 8668,
-    "name": "Iron Sword"
+    "name": "Pine Door|meta|rot3|open|right"
   },
   {
     "id": 8669,
-    "name": "Gold Sword"
+    "name": "Pine Door|meta|rot4|closed|right"
   },
   {
     "id": 8670,
-    "name": "Diamond Sword"
+    "name": "Pine Door|meta|rot4|open|right"
   },
   {
     "id": 8671,
-    "name": "Knight Sword"
+    "name": "_Pine Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8672,
-    "name": "Wood Hoe"
+    "name": "_Pine Door Top|meta|rot1|open|right"
   },
   {
     "id": 8673,
-    "name": "Stone Hoe"
+    "name": "_Pine Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8674,
-    "name": "Iron Hoe"
+    "name": "_Pine Door Top|meta|rot2|open|right"
   },
   {
     "id": 8675,
-    "name": "Gold Hoe"
+    "name": "_Pine Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8676,
-    "name": "Diamond Hoe"
+    "name": "_Pine Door Top|meta|rot3|open|right"
   },
   {
     "id": 8677,
-    "name": "Flashlight"
+    "name": "_Pine Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8678,
-    "name": "Mining Helmet"
+    "name": "_Pine Door Top|meta|rot4|open|right"
   },
   {
     "id": 8679,
-    "name": "Wood Helmet"
+    "name": "Plum Door|meta|rot1|closed|right"
   },
   {
     "id": 8680,
-    "name": "Iron Helmet"
+    "name": "Plum Door|meta|rot1|open|right"
   },
   {
     "id": 8681,
-    "name": "Gold Helmet"
+    "name": "Plum Door|meta|rot2|closed|right"
   },
   {
     "id": 8682,
-    "name": "Diamond Helmet"
+    "name": "Plum Door|meta|rot2|open|right"
   },
   {
     "id": 8683,
-    "name": "Wood Chestplate"
+    "name": "Plum Door|meta|rot3|closed|right"
   },
   {
     "id": 8684,
-    "name": "Iron Chestplate"
+    "name": "Plum Door|meta|rot3|open|right"
   },
   {
     "id": 8685,
-    "name": "Gold Chestplate"
+    "name": "Plum Door|meta|rot4|closed|right"
   },
   {
     "id": 8686,
-    "name": "Diamond Chestplate"
+    "name": "Plum Door|meta|rot4|open|right"
   },
   {
     "id": 8687,
-    "name": "Fur Chestplate"
+    "name": "_Plum Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8688,
-    "name": "Wood Leggings"
+    "name": "_Plum Door Top|meta|rot1|open|right"
   },
   {
     "id": 8689,
-    "name": "Iron Leggings"
+    "name": "_Plum Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8690,
-    "name": "Gold Leggings"
+    "name": "_Plum Door Top|meta|rot2|open|right"
   },
   {
     "id": 8691,
-    "name": "Diamond Leggings"
+    "name": "_Plum Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8692,
-    "name": "Wood Boots"
+    "name": "_Plum Door Top|meta|rot3|open|right"
   },
   {
     "id": 8693,
-    "name": "Iron Boots"
+    "name": "_Plum Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8694,
-    "name": "Gold Boots"
+    "name": "_Plum Door Top|meta|rot4|open|right"
   },
   {
     "id": 8695,
-    "name": "Diamond Boots"
+    "name": "Cedar Door|meta|rot1|closed|right"
   },
   {
     "id": 8696,
-    "name": "Spiked Boots"
+    "name": "Cedar Door|meta|rot1|open|right"
   },
   {
     "id": 8697,
-    "name": "Wood Gauntlets"
+    "name": "Cedar Door|meta|rot2|closed|right"
   },
   {
     "id": 8698,
-    "name": "Iron Gauntlets"
+    "name": "Cedar Door|meta|rot2|open|right"
   },
   {
     "id": 8699,
-    "name": "Gold Gauntlets"
+    "name": "Cedar Door|meta|rot3|closed|right"
   },
   {
     "id": 8700,
-    "name": "Diamond Gauntlets"
+    "name": "Cedar Door|meta|rot3|open|right"
   },
   {
     "id": 8701,
-    "name": "Military Helmet"
+    "name": "Cedar Door|meta|rot4|closed|right"
   },
   {
     "id": 8702,
-    "name": "Military Chestplate"
+    "name": "Cedar Door|meta|rot4|open|right"
   },
   {
     "id": 8703,
-    "name": "Military Gauntlets"
+    "name": "_Cedar Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8704,
-    "name": "Military Leggings"
+    "name": "_Cedar Door Top|meta|rot1|open|right"
   },
   {
     "id": 8705,
-    "name": "Military Boots"
+    "name": "_Cedar Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8706,
-    "name": "White Wood Helmet"
+    "name": "_Cedar Door Top|meta|rot2|open|right"
   },
   {
     "id": 8707,
-    "name": "White Wood Chestplate"
+    "name": "_Cedar Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8708,
-    "name": "White Wood Leggings"
+    "name": "_Cedar Door Top|meta|rot3|open|right"
   },
   {
     "id": 8709,
-    "name": "White Wood Boots"
+    "name": "_Cedar Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8710,
-    "name": "White Wood Gauntlets"
+    "name": "_Cedar Door Top|meta|rot4|open|right"
   },
   {
     "id": 8711,
-    "name": "Orange Wood Helmet"
+    "name": "Aspen Door|meta|rot1|closed|right"
   },
   {
     "id": 8712,
-    "name": "Orange Wood Chestplate"
+    "name": "Aspen Door|meta|rot1|open|right"
   },
   {
     "id": 8713,
-    "name": "Orange Wood Leggings"
+    "name": "Aspen Door|meta|rot2|closed|right"
   },
   {
     "id": 8714,
-    "name": "Orange Wood Boots"
+    "name": "Aspen Door|meta|rot2|open|right"
   },
   {
     "id": 8715,
-    "name": "Orange Wood Gauntlets"
+    "name": "Aspen Door|meta|rot3|closed|right"
   },
   {
     "id": 8716,
-    "name": "Magenta Wood Helmet"
+    "name": "Aspen Door|meta|rot3|open|right"
   },
   {
     "id": 8717,
-    "name": "Magenta Wood Chestplate"
+    "name": "Aspen Door|meta|rot4|closed|right"
   },
   {
     "id": 8718,
-    "name": "Magenta Wood Leggings"
+    "name": "Aspen Door|meta|rot4|open|right"
   },
   {
     "id": 8719,
-    "name": "Magenta Wood Boots"
+    "name": "_Aspen Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8720,
-    "name": "Magenta Wood Gauntlets"
+    "name": "_Aspen Door Top|meta|rot1|open|right"
   },
   {
     "id": 8721,
-    "name": "Light Blue Wood Helmet"
+    "name": "_Aspen Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8722,
-    "name": "Light Blue Wood Chestplate"
+    "name": "_Aspen Door Top|meta|rot2|open|right"
   },
   {
     "id": 8723,
-    "name": "Light Blue Wood Leggings"
+    "name": "_Aspen Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8724,
-    "name": "Light Blue Wood Boots"
+    "name": "_Aspen Door Top|meta|rot3|open|right"
   },
   {
     "id": 8725,
-    "name": "Light Blue Wood Gauntlets"
+    "name": "_Aspen Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8726,
-    "name": "Yellow Wood Helmet"
+    "name": "_Aspen Door Top|meta|rot4|open|right"
   },
   {
     "id": 8727,
-    "name": "Yellow Wood Chestplate"
+    "name": "Jungle Door|meta|rot1|closed|right"
   },
   {
     "id": 8728,
-    "name": "Yellow Wood Leggings"
+    "name": "Jungle Door|meta|rot1|open|right"
   },
   {
     "id": 8729,
-    "name": "Yellow Wood Boots"
+    "name": "Jungle Door|meta|rot2|closed|right"
   },
   {
     "id": 8730,
-    "name": "Yellow Wood Gauntlets"
+    "name": "Jungle Door|meta|rot2|open|right"
   },
   {
     "id": 8731,
-    "name": "Lime Wood Helmet"
+    "name": "Jungle Door|meta|rot3|closed|right"
   },
   {
     "id": 8732,
-    "name": "Lime Wood Chestplate"
+    "name": "Jungle Door|meta|rot3|open|right"
   },
   {
     "id": 8733,
-    "name": "Lime Wood Leggings"
+    "name": "Jungle Door|meta|rot4|closed|right"
   },
   {
     "id": 8734,
-    "name": "Lime Wood Boots"
+    "name": "Jungle Door|meta|rot4|open|right"
   },
   {
     "id": 8735,
-    "name": "Lime Wood Gauntlets"
+    "name": "_Jungle Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8736,
-    "name": "Pink Wood Helmet"
+    "name": "_Jungle Door Top|meta|rot1|open|right"
   },
   {
     "id": 8737,
-    "name": "Pink Wood Chestplate"
+    "name": "_Jungle Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8738,
-    "name": "Pink Wood Leggings"
+    "name": "_Jungle Door Top|meta|rot2|open|right"
   },
   {
     "id": 8739,
-    "name": "Pink Wood Boots"
+    "name": "_Jungle Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8740,
-    "name": "Pink Wood Gauntlets"
+    "name": "_Jungle Door Top|meta|rot3|open|right"
   },
   {
     "id": 8741,
-    "name": "Gray Wood Helmet"
+    "name": "_Jungle Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8742,
-    "name": "Gray Wood Chestplate"
+    "name": "_Jungle Door Top|meta|rot4|open|right"
   },
   {
     "id": 8743,
-    "name": "Gray Wood Leggings"
+    "name": "Palm Door|meta|rot1|closed|right"
   },
   {
     "id": 8744,
-    "name": "Gray Wood Boots"
+    "name": "Palm Door|meta|rot1|open|right"
   },
   {
     "id": 8745,
-    "name": "Gray Wood Gauntlets"
+    "name": "Palm Door|meta|rot2|closed|right"
   },
   {
     "id": 8746,
-    "name": "Light Gray Wood Helmet"
+    "name": "Palm Door|meta|rot2|open|right"
   },
   {
     "id": 8747,
-    "name": "Light Gray Wood Chestplate"
+    "name": "Palm Door|meta|rot3|closed|right"
   },
   {
     "id": 8748,
-    "name": "Light Gray Wood Leggings"
+    "name": "Palm Door|meta|rot3|open|right"
   },
   {
     "id": 8749,
-    "name": "Light Gray Wood Boots"
+    "name": "Palm Door|meta|rot4|closed|right"
   },
   {
     "id": 8750,
-    "name": "Light Gray Wood Gauntlets"
+    "name": "Palm Door|meta|rot4|open|right"
   },
   {
     "id": 8751,
-    "name": "Cyan Wood Helmet"
+    "name": "_Palm Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8752,
-    "name": "Cyan Wood Chestplate"
+    "name": "_Palm Door Top|meta|rot1|open|right"
   },
   {
     "id": 8753,
-    "name": "Cyan Wood Leggings"
+    "name": "_Palm Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8754,
-    "name": "Cyan Wood Boots"
+    "name": "_Palm Door Top|meta|rot2|open|right"
   },
   {
     "id": 8755,
-    "name": "Cyan Wood Gauntlets"
+    "name": "_Palm Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8756,
-    "name": "Purple Wood Helmet"
+    "name": "_Palm Door Top|meta|rot3|open|right"
   },
   {
     "id": 8757,
-    "name": "Purple Wood Chestplate"
+    "name": "_Palm Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8758,
-    "name": "Purple Wood Leggings"
+    "name": "_Palm Door Top|meta|rot4|open|right"
   },
   {
     "id": 8759,
-    "name": "Purple Wood Boots"
+    "name": "Pear Door|meta|rot1|closed|right"
   },
   {
     "id": 8760,
-    "name": "Purple Wood Gauntlets"
+    "name": "Pear Door|meta|rot1|open|right"
   },
   {
     "id": 8761,
-    "name": "Blue Wood Helmet"
+    "name": "Pear Door|meta|rot2|closed|right"
   },
   {
     "id": 8762,
-    "name": "Blue Wood Chestplate"
+    "name": "Pear Door|meta|rot2|open|right"
   },
   {
     "id": 8763,
-    "name": "Blue Wood Leggings"
+    "name": "Pear Door|meta|rot3|closed|right"
   },
   {
     "id": 8764,
-    "name": "Blue Wood Boots"
+    "name": "Pear Door|meta|rot3|open|right"
   },
   {
     "id": 8765,
-    "name": "Blue Wood Gauntlets"
+    "name": "Pear Door|meta|rot4|closed|right"
   },
   {
     "id": 8766,
-    "name": "Brown Wood Helmet"
+    "name": "Pear Door|meta|rot4|open|right"
   },
   {
     "id": 8767,
-    "name": "Brown Wood Chestplate"
+    "name": "_Pear Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8768,
-    "name": "Brown Wood Leggings"
+    "name": "_Pear Door Top|meta|rot1|open|right"
   },
   {
     "id": 8769,
-    "name": "Brown Wood Boots"
+    "name": "_Pear Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8770,
-    "name": "Brown Wood Gauntlets"
+    "name": "_Pear Door Top|meta|rot2|open|right"
   },
   {
     "id": 8771,
-    "name": "Green Wood Helmet"
+    "name": "_Pear Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8772,
-    "name": "Green Wood Chestplate"
+    "name": "_Pear Door Top|meta|rot3|open|right"
   },
   {
     "id": 8773,
-    "name": "Green Wood Leggings"
+    "name": "_Pear Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8774,
-    "name": "Green Wood Boots"
+    "name": "_Pear Door Top|meta|rot4|open|right"
   },
   {
     "id": 8775,
-    "name": "Green Wood Gauntlets"
+    "name": "Cherry Door|meta|rot1|closed|right"
   },
   {
     "id": 8776,
-    "name": "Red Wood Helmet"
+    "name": "Cherry Door|meta|rot1|open|right"
   },
   {
     "id": 8777,
-    "name": "Red Wood Chestplate"
+    "name": "Cherry Door|meta|rot2|closed|right"
   },
   {
     "id": 8778,
-    "name": "Red Wood Leggings"
+    "name": "Cherry Door|meta|rot2|open|right"
   },
   {
     "id": 8779,
-    "name": "Red Wood Boots"
+    "name": "Cherry Door|meta|rot3|closed|right"
   },
   {
     "id": 8780,
-    "name": "Red Wood Gauntlets"
+    "name": "Cherry Door|meta|rot3|open|right"
   },
   {
     "id": 8781,
-    "name": "Black Wood Helmet"
+    "name": "Cherry Door|meta|rot4|closed|right"
   },
   {
     "id": 8782,
-    "name": "Black Wood Chestplate"
+    "name": "Cherry Door|meta|rot4|open|right"
   },
   {
     "id": 8783,
-    "name": "Black Wood Leggings"
+    "name": "_Cherry Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8784,
-    "name": "Black Wood Boots"
+    "name": "_Cherry Door Top|meta|rot1|open|right"
   },
   {
     "id": 8785,
-    "name": "Black Wood Gauntlets"
+    "name": "_Cherry Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8786,
-    "name": "Shears"
+    "name": "_Cherry Door Top|meta|rot2|open|right"
   },
   {
     "id": 8787,
-    "name": "Artisan Shears"
+    "name": "_Cherry Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8788,
-    "name": "Stick"
+    "name": "_Cherry Door Top|meta|rot3|open|right"
   },
   {
     "id": 8789,
-    "name": "Coal"
+    "name": "_Cherry Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8790,
-    "name": "Raw Iron"
+    "name": "_Cherry Door Top|meta|rot4|open|right"
   },
   {
     "id": 8791,
-    "name": "Iron Bar"
+    "name": "Spectral Door|meta|rot1|closed|right"
   },
   {
     "id": 8792,
-    "name": "Iron Fragment"
+    "name": "Spectral Door|meta|rot1|open|right"
   },
   {
     "id": 8793,
-    "name": "Raw Gold"
+    "name": "Spectral Door|meta|rot2|closed|right"
   },
   {
     "id": 8794,
-    "name": "Gold Bar"
+    "name": "Spectral Door|meta|rot2|open|right"
   },
   {
     "id": 8795,
-    "name": "Gold Fragment"
+    "name": "Spectral Door|meta|rot3|closed|right"
   },
   {
     "id": 8796,
-    "name": "Diamond"
+    "name": "Spectral Door|meta|rot3|open|right"
   },
   {
     "id": 8797,
-    "name": "Diamond Fragment"
+    "name": "Spectral Door|meta|rot4|closed|right"
   },
   {
     "id": 8798,
-    "name": "Moonstone"
+    "name": "Spectral Door|meta|rot4|open|right"
   },
   {
     "id": 8799,
-    "name": "Lunite"
+    "name": "_Spectral Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8800,
-    "name": "Moonstone Fragment"
+    "name": "_Spectral Door Top|meta|rot1|open|right"
   },
   {
     "id": 8801,
-    "name": "Bowl"
+    "name": "_Spectral Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8802,
-    "name": "Partially Full Bowl of Cranberries"
+    "name": "_Spectral Door Top|meta|rot2|open|right"
   },
   {
     "id": 8803,
-    "name": "Half Full Bowl of Cranberries"
+    "name": "_Spectral Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8804,
-    "name": "Nearly Full Bowl of Cranberries"
+    "name": "_Spectral Door Top|meta|rot3|open|right"
   },
   {
     "id": 8805,
-    "name": "Bowl of Cranberries"
+    "name": "_Spectral Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8806,
-    "name": "Mushroom Soup"
+    "name": "_Spectral Door Top|meta|rot4|open|right"
   },
   {
     "id": 8807,
-    "name": "Glowing Soup"
+    "name": "Mango Door|meta|rot1|closed|right"
   },
   {
     "id": 8808,
-    "name": "Night Vision Soup"
+    "name": "Mango Door|meta|rot1|open|right"
   },
   {
     "id": 8809,
-    "name": "Cotton"
+    "name": "Mango Door|meta|rot2|closed|right"
   },
   {
     "id": 8810,
-    "name": "Gold Crop"
+    "name": "Mango Door|meta|rot2|open|right"
   },
   {
     "id": 8811,
-    "name": "Bucket"
+    "name": "Mango Door|meta|rot3|closed|right"
   },
   {
     "id": 8812,
-    "name": "Water Bucket"
+    "name": "Mango Door|meta|rot3|open|right"
   },
   {
     "id": 8813,
-    "name": "Lava Bucket"
+    "name": "Mango Door|meta|rot4|closed|right"
   },
   {
     "id": 8814,
-    "name": "Boat"
+    "name": "Mango Door|meta|rot4|open|right"
   },
   {
     "id": 8815,
-    "name": "INTERNAL_MESH_Boat"
+    "name": "_Mango Door Top|meta|rot1|closed|right"
   },
   {
     "id": 8816,
-    "name": "Obsidian Boat"
+    "name": "_Mango Door Top|meta|rot1|open|right"
   },
   {
     "id": 8817,
-    "name": "INTERNAL_MESH_Obsidian Boat"
+    "name": "_Mango Door Top|meta|rot2|closed|right"
   },
   {
     "id": 8818,
-    "name": "Speedboat"
+    "name": "_Mango Door Top|meta|rot2|open|right"
   },
   {
     "id": 8819,
-    "name": "INTERNAL_MESH_Speedboat"
+    "name": "_Mango Door Top|meta|rot3|closed|right"
   },
   {
     "id": 8820,
-    "name": "Wood Hang Glider"
+    "name": "_Mango Door Top|meta|rot3|open|right"
   },
   {
     "id": 8821,
-    "name": "INTERNAL_MESH_Wood Hang Glider"
+    "name": "_Mango Door Top|meta|rot4|closed|right"
   },
   {
     "id": 8822,
-    "name": "Iron Hang Glider"
+    "name": "_Mango Door Top|meta|rot4|open|right"
   },
   {
     "id": 8823,
-    "name": "INTERNAL_MESH_Iron Hang Glider"
+    "name": "One Way Glass"
   },
   {
     "id": 8824,
-    "name": "Gold Hang Glider"
+    "name": "One Way Glass|meta|rot2"
   },
   {
     "id": 8825,
-    "name": "INTERNAL_MESH_Gold Hang Glider"
+    "name": "One Way Glass|meta|rot3"
   },
   {
     "id": 8826,
-    "name": "Diamond Hang Glider"
+    "name": "One Way Glass|meta|rot4"
   },
   {
     "id": 8827,
-    "name": "INTERNAL_MESH_Diamond Hang Glider"
+    "name": "Wood Pickaxe"
   },
   {
     "id": 8828,
-    "name": "Hovercraft"
+    "name": "Stone Pickaxe"
   },
   {
     "id": 8829,
-    "name": "INTERNAL_MESH_Hovercraft"
+    "name": "Iron Pickaxe"
   },
   {
     "id": 8830,
-    "name": "Yellow Kart"
+    "name": "Gold Pickaxe"
   },
   {
     "id": 8831,
-    "name": "White Kart"
+    "name": "Diamond Pickaxe"
   },
   {
     "id": 8832,
-    "name": "Red Kart"
+    "name": "Moonstone Pickaxe"
   },
   {
     "id": 8833,
-    "name": "Purple Kart"
+    "name": "Golem Pickaxe"
   },
   {
     "id": 8834,
-    "name": "Pink Kart"
+    "name": "Wood Axe"
   },
   {
     "id": 8835,
-    "name": "Orange Kart"
+    "name": "Stone Axe"
   },
   {
     "id": 8836,
-    "name": "Magenta Kart"
+    "name": "Iron Axe"
   },
   {
     "id": 8837,
-    "name": "Lime Kart"
+    "name": "Gold Axe"
   },
   {
     "id": 8838,
-    "name": "Light Gray Kart"
+    "name": "Diamond Axe"
   },
   {
     "id": 8839,
-    "name": "Light Blue Kart"
+    "name": "Moonstone Axe"
   },
   {
     "id": 8840,
-    "name": "Green Kart"
+    "name": "Artisan Axe"
   },
   {
     "id": 8841,
-    "name": "Gray Kart"
+    "name": "Wood Spade"
   },
   {
     "id": 8842,
-    "name": "Cyan Kart"
+    "name": "Stone Spade"
   },
   {
     "id": 8843,
-    "name": "Brown Kart"
+    "name": "Iron Spade"
   },
   {
     "id": 8844,
-    "name": "Blue Kart"
+    "name": "Gold Spade"
   },
   {
     "id": 8845,
-    "name": "Black Kart"
+    "name": "Diamond Spade"
   },
   {
     "id": 8846,
-    "name": "INTERNAL_MESH_Yellow Kart"
+    "name": "Wood Sword"
   },
   {
     "id": 8847,
-    "name": "INTERNAL_MESH_White Kart"
+    "name": "Stone Sword"
   },
   {
     "id": 8848,
-    "name": "INTERNAL_MESH_Red Kart"
+    "name": "Iron Sword"
   },
   {
     "id": 8849,
-    "name": "INTERNAL_MESH_Purple Kart"
+    "name": "Gold Sword"
   },
   {
     "id": 8850,
-    "name": "INTERNAL_MESH_Pink Kart"
+    "name": "Diamond Sword"
   },
   {
     "id": 8851,
-    "name": "INTERNAL_MESH_Orange Kart"
+    "name": "Knight Sword"
   },
   {
     "id": 8852,
-    "name": "INTERNAL_MESH_Magenta Kart"
+    "name": "Wood Hoe"
   },
   {
     "id": 8853,
-    "name": "INTERNAL_MESH_Lime Kart"
+    "name": "Stone Hoe"
   },
   {
     "id": 8854,
-    "name": "INTERNAL_MESH_Light Gray Kart"
+    "name": "Iron Hoe"
   },
   {
     "id": 8855,
-    "name": "INTERNAL_MESH_Light Blue Kart"
+    "name": "Gold Hoe"
   },
   {
     "id": 8856,
-    "name": "INTERNAL_MESH_Green Kart"
+    "name": "Diamond Hoe"
   },
   {
     "id": 8857,
-    "name": "INTERNAL_MESH_Gray Kart"
+    "name": "Flashlight"
   },
   {
     "id": 8858,
-    "name": "INTERNAL_MESH_Cyan Kart"
+    "name": "Mining Helmet"
   },
   {
     "id": 8859,
-    "name": "INTERNAL_MESH_Brown Kart"
+    "name": "Wood Helmet"
   },
   {
     "id": 8860,
-    "name": "INTERNAL_MESH_Blue Kart"
+    "name": "Iron Helmet"
   },
   {
     "id": 8861,
-    "name": "INTERNAL_MESH_Black Kart"
+    "name": "Gold Helmet"
   },
   {
     "id": 8862,
-    "name": "Off Roader"
+    "name": "Diamond Helmet"
   },
   {
     "id": 8863,
-    "name": "INTERNAL_MESH_Off Roader"
+    "name": "Wood Chestplate"
   },
   {
     "id": 8864,
-    "name": "Gold Mining Drill"
+    "name": "Iron Chestplate"
   },
   {
     "id": 8865,
-    "name": "Iron Mining Drill"
+    "name": "Gold Chestplate"
   },
   {
     "id": 8866,
-    "name": "Diamond Mining Drill"
+    "name": "Diamond Chestplate"
   },
   {
     "id": 8867,
-    "name": "Moonstone Mining Drill"
+    "name": "Fur Chestplate"
   },
   {
     "id": 8868,
-    "name": "Armored Car"
+    "name": "Wood Leggings"
   },
   {
     "id": 8869,
-    "name": "INTERNAL_MESH_Gold Mining Drill"
+    "name": "Iron Leggings"
   },
   {
     "id": 8870,
-    "name": "INTERNAL_MESH_Iron Mining Drill"
+    "name": "Gold Leggings"
   },
   {
     "id": 8871,
-    "name": "INTERNAL_MESH_Diamond Mining Drill"
+    "name": "Diamond Leggings"
   },
   {
     "id": 8872,
-    "name": "INTERNAL_MESH_Moonstone Mining Drill"
+    "name": "Wood Boots"
   },
   {
     "id": 8873,
-    "name": "INTERNAL_MESH_Armored Car"
+    "name": "Iron Boots"
   },
   {
     "id": 8874,
-    "name": "Light Blue Car"
+    "name": "Gold Boots"
   },
   {
     "id": 8875,
-    "name": "INTERNAL_MESH_Car"
+    "name": "Diamond Boots"
   },
   {
     "id": 8876,
-    "name": "Snowball"
+    "name": "Spiked Boots"
   },
   {
     "id": 8877,
-    "name": "Snowball Launcher"
+    "name": "Wood Gauntlets"
   },
   {
     "id": 8878,
-    "name": "Pebble"
+    "name": "Iron Gauntlets"
   },
   {
     "id": 8879,
-    "name": "Reinforced Pebble"
+    "name": "Gold Gauntlets"
   },
   {
     "id": 8880,
-    "name": "Bullet"
+    "name": "Diamond Gauntlets"
   },
   {
     "id": 8881,
-    "name": "Ball"
+    "name": "Military Helmet"
   },
   {
     "id": 8882,
-    "name": "Reinforced Ball"
+    "name": "Military Chestplate"
   },
   {
     "id": 8883,
-    "name": "Frag Grenade"
+    "name": "Military Gauntlets"
   },
   {
     "id": 8884,
-    "name": "Mining Grenade"
+    "name": "Military Leggings"
   },
   {
     "id": 8885,
-    "name": "Smoke Grenade"
+    "name": "Military Boots"
   },
   {
     "id": 8886,
-    "name": "Moonstone Orb"
+    "name": "White Wood Helmet"
   },
   {
     "id": 8887,
-    "name": "Fireball"
+    "name": "White Wood Chestplate"
   },
   {
     "id": 8888,
-    "name": "Bouncy Bomb"
+    "name": "White Wood Leggings"
   },
   {
     "id": 8889,
-    "name": "RPG"
+    "name": "White Wood Boots"
   },
   {
     "id": 8890,
-    "name": "Obby RPG"
+    "name": "White Wood Gauntlets"
   },
   {
     "id": 8891,
-    "name": "Super RPG"
+    "name": "Orange Wood Helmet"
   },
   {
     "id": 8892,
-    "name": "Grenade Launcher"
+    "name": "Orange Wood Chestplate"
   },
   {
     "id": 8893,
-    "name": "Iceball"
+    "name": "Orange Wood Leggings"
   },
   {
     "id": 8894,
-    "name": "67 Base Projectile"
+    "name": "Orange Wood Boots"
   },
   {
     "id": 8895,
-    "name": "67 Boosted Projectile"
+    "name": "Orange Wood Gauntlets"
   },
   {
     "id": 8896,
-    "name": "Capitano Grenade"
+    "name": "Magenta Wood Helmet"
   },
   {
     "id": 8897,
-    "name": "Scatter Pellet"
+    "name": "Magenta Wood Chestplate"
   },
   {
     "id": 8898,
-    "name": "Wood Bow"
+    "name": "Magenta Wood Leggings"
   },
   {
     "id": 8899,
-    "name": "Wood Bow|meta|charging2"
+    "name": "Magenta Wood Boots"
   },
   {
     "id": 8900,
-    "name": "Wood Bow|meta|charging3"
+    "name": "Magenta Wood Gauntlets"
   },
   {
     "id": 8901,
-    "name": "Wood Bow|meta|charging4"
+    "name": "Light Blue Wood Helmet"
   },
   {
     "id": 8902,
-    "name": "Stone Bow"
+    "name": "Light Blue Wood Chestplate"
   },
   {
     "id": 8903,
-    "name": "Stone Bow|meta|charging2"
+    "name": "Light Blue Wood Leggings"
   },
   {
     "id": 8904,
-    "name": "Stone Bow|meta|charging3"
+    "name": "Light Blue Wood Boots"
   },
   {
     "id": 8905,
-    "name": "Stone Bow|meta|charging4"
+    "name": "Light Blue Wood Gauntlets"
   },
   {
     "id": 8906,
-    "name": "Iron Bow"
+    "name": "Yellow Wood Helmet"
   },
   {
     "id": 8907,
-    "name": "Iron Bow|meta|charging2"
+    "name": "Yellow Wood Chestplate"
   },
   {
     "id": 8908,
-    "name": "Iron Bow|meta|charging3"
+    "name": "Yellow Wood Leggings"
   },
   {
     "id": 8909,
-    "name": "Iron Bow|meta|charging4"
+    "name": "Yellow Wood Boots"
   },
   {
     "id": 8910,
-    "name": "Gold Bow"
+    "name": "Yellow Wood Gauntlets"
   },
   {
     "id": 8911,
-    "name": "Gold Bow|meta|charging2"
+    "name": "Lime Wood Helmet"
   },
   {
     "id": 8912,
-    "name": "Gold Bow|meta|charging3"
+    "name": "Lime Wood Chestplate"
   },
   {
     "id": 8913,
-    "name": "Gold Bow|meta|charging4"
+    "name": "Lime Wood Leggings"
   },
   {
     "id": 8914,
-    "name": "Diamond Bow"
+    "name": "Lime Wood Boots"
   },
   {
     "id": 8915,
-    "name": "Diamond Bow|meta|charging2"
+    "name": "Lime Wood Gauntlets"
   },
   {
     "id": 8916,
-    "name": "Diamond Bow|meta|charging3"
+    "name": "Pink Wood Helmet"
   },
   {
     "id": 8917,
-    "name": "Diamond Bow|meta|charging4"
+    "name": "Pink Wood Chestplate"
   },
   {
     "id": 8918,
-    "name": "Wood Crossbow"
+    "name": "Pink Wood Leggings"
   },
   {
     "id": 8919,
-    "name": "Wood Crossbow|meta|charging2"
+    "name": "Pink Wood Boots"
   },
   {
     "id": 8920,
-    "name": "Wood Crossbow|meta|charging3"
+    "name": "Pink Wood Gauntlets"
   },
   {
     "id": 8921,
-    "name": "Wood Crossbow|meta|charging4"
+    "name": "Gray Wood Helmet"
   },
   {
     "id": 8922,
-    "name": "Stone Crossbow"
+    "name": "Gray Wood Chestplate"
   },
   {
     "id": 8923,
-    "name": "Stone Crossbow|meta|charging2"
+    "name": "Gray Wood Leggings"
   },
   {
     "id": 8924,
-    "name": "Stone Crossbow|meta|charging3"
+    "name": "Gray Wood Boots"
   },
   {
     "id": 8925,
-    "name": "Stone Crossbow|meta|charging4"
+    "name": "Gray Wood Gauntlets"
   },
   {
     "id": 8926,
-    "name": "Iron Crossbow"
+    "name": "Light Gray Wood Helmet"
   },
   {
     "id": 8927,
-    "name": "Iron Crossbow|meta|charging2"
+    "name": "Light Gray Wood Chestplate"
   },
   {
     "id": 8928,
-    "name": "Iron Crossbow|meta|charging3"
+    "name": "Light Gray Wood Leggings"
   },
   {
     "id": 8929,
-    "name": "Iron Crossbow|meta|charging4"
+    "name": "Light Gray Wood Boots"
   },
   {
     "id": 8930,
-    "name": "Gold Crossbow"
+    "name": "Light Gray Wood Gauntlets"
   },
   {
     "id": 8931,
-    "name": "Gold Crossbow|meta|charging2"
+    "name": "Cyan Wood Helmet"
   },
   {
     "id": 8932,
-    "name": "Gold Crossbow|meta|charging3"
+    "name": "Cyan Wood Chestplate"
   },
   {
     "id": 8933,
-    "name": "Gold Crossbow|meta|charging4"
+    "name": "Cyan Wood Leggings"
   },
   {
     "id": 8934,
-    "name": "Diamond Crossbow"
+    "name": "Cyan Wood Boots"
   },
   {
     "id": 8935,
-    "name": "Diamond Crossbow|meta|charging2"
+    "name": "Cyan Wood Gauntlets"
   },
   {
     "id": 8936,
-    "name": "Diamond Crossbow|meta|charging3"
+    "name": "Purple Wood Helmet"
   },
   {
     "id": 8937,
-    "name": "Diamond Crossbow|meta|charging4"
+    "name": "Purple Wood Chestplate"
   },
   {
     "id": 8938,
-    "name": "Wood Crossbow Charged"
+    "name": "Purple Wood Leggings"
   },
   {
     "id": 8939,
-    "name": "Stone Crossbow Charged"
+    "name": "Purple Wood Boots"
   },
   {
     "id": 8940,
-    "name": "Iron Crossbow Charged"
+    "name": "Purple Wood Gauntlets"
   },
   {
     "id": 8941,
-    "name": "Gold Crossbow Charged"
+    "name": "Blue Wood Helmet"
   },
   {
     "id": 8942,
-    "name": "Diamond Crossbow Charged"
+    "name": "Blue Wood Chestplate"
   },
   {
     "id": 8943,
-    "name": "Arrow"
+    "name": "Blue Wood Leggings"
   },
   {
     "id": 8944,
-    "name": "Compass"
+    "name": "Blue Wood Boots"
   },
   {
     "id": 8945,
-    "name": "Compass|meta|dir2"
+    "name": "Blue Wood Gauntlets"
   },
   {
     "id": 8946,
-    "name": "Compass|meta|dir3"
+    "name": "Brown Wood Helmet"
   },
   {
     "id": 8947,
-    "name": "Compass|meta|dir4"
+    "name": "Brown Wood Chestplate"
   },
   {
     "id": 8948,
-    "name": "Compass|meta|dir5"
+    "name": "Brown Wood Leggings"
   },
   {
     "id": 8949,
-    "name": "Compass|meta|dir6"
+    "name": "Brown Wood Boots"
   },
   {
     "id": 8950,
-    "name": "Compass|meta|dir7"
+    "name": "Brown Wood Gauntlets"
   },
   {
     "id": 8951,
-    "name": "Compass|meta|dir8"
+    "name": "Green Wood Helmet"
   },
   {
     "id": 8952,
-    "name": "Compass|meta|dir9"
+    "name": "Green Wood Chestplate"
   },
   {
     "id": 8953,
-    "name": "Compass|meta|dir10"
+    "name": "Green Wood Leggings"
   },
   {
     "id": 8954,
-    "name": "Compass|meta|dir11"
+    "name": "Green Wood Boots"
   },
   {
     "id": 8955,
-    "name": "Compass|meta|dir12"
+    "name": "Green Wood Gauntlets"
   },
   {
     "id": 8956,
-    "name": "Chunk Map"
+    "name": "Red Wood Helmet"
   },
   {
     "id": 8957,
-    "name": "Bread"
+    "name": "Red Wood Chestplate"
   },
   {
     "id": 8958,
-    "name": "Bowl of Rice"
+    "name": "Red Wood Leggings"
   },
   {
     "id": 8959,
-    "name": "Apple"
+    "name": "Red Wood Boots"
   },
   {
     "id": 8960,
-    "name": "Plum"
+    "name": "Red Wood Gauntlets"
   },
   {
     "id": 8961,
-    "name": "Coconut"
+    "name": "Black Wood Helmet"
   },
   {
     "id": 8962,
-    "name": "Cracked Coconut"
+    "name": "Black Wood Chestplate"
   },
   {
     "id": 8963,
-    "name": "Pear"
+    "name": "Black Wood Leggings"
   },
   {
     "id": 8964,
-    "name": "Cherry"
+    "name": "Black Wood Boots"
   },
   {
     "id": 8965,
-    "name": "Banana"
+    "name": "Black Wood Gauntlets"
   },
   {
     "id": 8966,
-    "name": "Watermelon Slice"
+    "name": "Shears"
   },
   {
     "id": 8967,
-    "name": "Gold Watermelon Slice"
+    "name": "Artisan Shears"
   },
   {
     "id": 8968,
-    "name": "Melon Slice"
+    "name": "Stick"
   },
   {
     "id": 8969,
-    "name": "Gold Melon Slice"
+    "name": "Coal"
   },
   {
     "id": 8970,
-    "name": "Pumpkin Pie"
+    "name": "Raw Iron"
   },
   {
     "id": 8971,
-    "name": "Corn"
+    "name": "Iron Bar"
   },
   {
     "id": 8972,
-    "name": "Cornbread"
+    "name": "Iron Fragment"
   },
   {
     "id": 8973,
-    "name": "Chili Pepper"
+    "name": "Raw Gold"
   },
   {
     "id": 8974,
-    "name": "Mango"
+    "name": "Gold Bar"
   },
   {
     "id": 8975,
-    "name": "Carrot"
+    "name": "Gold Fragment"
   },
   {
     "id": 8976,
-    "name": "Gold Carrot"
+    "name": "Diamond"
   },
   {
     "id": 8977,
-    "name": "Raw Potato"
+    "name": "Diamond Fragment"
   },
   {
     "id": 8978,
-    "name": "Baked Potato"
+    "name": "Moonstone"
   },
   {
     "id": 8979,
-    "name": "Beetroot"
+    "name": "Lunite"
   },
   {
     "id": 8980,
-    "name": "Raw Porkchop"
+    "name": "Moonstone Fragment"
   },
   {
     "id": 8981,
-    "name": "Cooked Porkchop"
+    "name": "Bowl"
   },
   {
     "id": 8982,
-    "name": "Raw Beef"
+    "name": "Partially Full Bowl of Cranberries"
   },
   {
     "id": 8983,
-    "name": "Steak"
+    "name": "Half Full Bowl of Cranberries"
   },
   {
     "id": 8984,
-    "name": "Raw Mutton"
+    "name": "Nearly Full Bowl of Cranberries"
   },
   {
     "id": 8985,
-    "name": "Cooked Mutton"
+    "name": "Bowl of Cranberries"
   },
   {
     "id": 8986,
-    "name": "Raw Venison"
+    "name": "Mushroom Soup"
   },
   {
     "id": 8987,
-    "name": "Cooked Venison"
+    "name": "Glowing Soup"
   },
   {
     "id": 8988,
-    "name": "Rotten Flesh"
+    "name": "Night Vision Soup"
   },
   {
     "id": 8989,
-    "name": "Rotten Brain"
+    "name": "Cotton"
   },
   {
     "id": 8990,
-    "name": "Bone"
+    "name": "Gold Crop"
   },
   {
     "id": 8991,
-    "name": "Bone Meal"
+    "name": "Bucket"
   },
   {
     "id": 8992,
-    "name": "Leather"
+    "name": "Water Bucket"
   },
   {
     "id": 8993,
-    "name": "Saddle"
+    "name": "Lava Bucket"
   },
   {
     "id": 8994,
-    "name": "Spirit Saddle"
+    "name": "Boat"
   },
   {
     "id": 8995,
-    "name": "Fur"
+    "name": "INTERNAL_MESH_Boat"
   },
   {
     "id": 8996,
-    "name": "Golem Eye"
+    "name": "Obsidian Boat"
   },
   {
     "id": 8997,
-    "name": "Knight Heart"
+    "name": "INTERNAL_MESH_Obsidian Boat"
   },
   {
     "id": 8998,
-    "name": "Teleport Heart"
+    "name": "Speedboat"
   },
   {
     "id": 8999,
-    "name": "Frost Shard"
+    "name": "INTERNAL_MESH_Speedboat"
   },
   {
     "id": 9000,
-    "name": "Molten Cog"
+    "name": "Wood Hang Glider"
   },
   {
     "id": 9001,
-    "name": "Choir Bell"
+    "name": "INTERNAL_MESH_Wood Hang Glider"
   },
   {
     "id": 9002,
-    "name": "Siege Core"
+    "name": "Iron Hang Glider"
   },
   {
     "id": 9003,
-    "name": "Flywheel"
+    "name": "INTERNAL_MESH_Iron Hang Glider"
   },
   {
     "id": 9004,
-    "name": "Radiant Spark"
+    "name": "Gold Hang Glider"
   },
   {
     "id": 9005,
-    "name": "Brood Sac"
+    "name": "INTERNAL_MESH_Gold Hang Glider"
   },
   {
     "id": 9006,
-    "name": "Bandolier"
+    "name": "Diamond Hang Glider"
   },
   {
     "id": 9007,
-    "name": "Name Tag"
+    "name": "INTERNAL_MESH_Diamond Hang Glider"
   },
   {
     "id": 9008,
-    "name": "Book"
+    "name": "Hovercraft"
   },
   {
     "id": 9009,
-    "name": "Empty Bottle"
+    "name": "INTERNAL_MESH_Hovercraft"
   },
   {
     "id": 9010,
-    "name": "Water Bottle"
+    "name": "Yellow Kart"
   },
   {
     "id": 9011,
-    "name": "Slowness Potion"
+    "name": "White Kart"
   },
   {
     "id": 9012,
-    "name": "Slowness Potion II"
+    "name": "Red Kart"
   },
   {
     "id": 9013,
-    "name": "Splash Slowness Potion"
+    "name": "Purple Kart"
   },
   {
     "id": 9014,
-    "name": "Splash Slowness Potion II"
+    "name": "Pink Kart"
   },
   {
     "id": 9015,
-    "name": "Arrow of Slowness"
+    "name": "Orange Kart"
   },
   {
     "id": 9016,
-    "name": "Poison Potion"
+    "name": "Magenta Kart"
   },
   {
     "id": 9017,
-    "name": "Poison Potion II"
+    "name": "Lime Kart"
   },
   {
     "id": 9018,
-    "name": "Splash Poison Potion"
+    "name": "Light Gray Kart"
   },
   {
     "id": 9019,
-    "name": "Splash Poison Potion II"
+    "name": "Light Blue Kart"
   },
   {
     "id": 9020,
-    "name": "Arrow of Poison"
+    "name": "Green Kart"
   },
   {
     "id": 9021,
-    "name": "Weakness Potion"
+    "name": "Gray Kart"
   },
   {
     "id": 9022,
-    "name": "Weakness Potion II"
+    "name": "Cyan Kart"
   },
   {
     "id": 9023,
-    "name": "Splash Weakness Potion"
+    "name": "Brown Kart"
   },
   {
     "id": 9024,
-    "name": "Splash Weakness Potion II"
+    "name": "Blue Kart"
   },
   {
     "id": 9025,
-    "name": "Arrow of Weakness"
+    "name": "Black Kart"
   },
   {
     "id": 9026,
-    "name": "Instant Damage Potion"
+    "name": "INTERNAL_MESH_Yellow Kart"
   },
   {
     "id": 9027,
-    "name": "Instant Damage Potion II"
+    "name": "INTERNAL_MESH_White Kart"
   },
   {
     "id": 9028,
-    "name": "Splash Instant Damage Potion"
+    "name": "INTERNAL_MESH_Red Kart"
   },
   {
     "id": 9029,
-    "name": "Splash Instant Damage Potion II"
+    "name": "INTERNAL_MESH_Purple Kart"
   },
   {
     "id": 9030,
-    "name": "Arrow of Instant Damage"
+    "name": "INTERNAL_MESH_Pink Kart"
   },
   {
     "id": 9031,
-    "name": "Milk Potion"
+    "name": "INTERNAL_MESH_Orange Kart"
   },
   {
     "id": 9032,
-    "name": "Splash Milk Potion"
+    "name": "INTERNAL_MESH_Magenta Kart"
   },
   {
     "id": 9033,
-    "name": "Arrow of Milk"
+    "name": "INTERNAL_MESH_Lime Kart"
   },
   {
     "id": 9034,
-    "name": "Speed Potion"
+    "name": "INTERNAL_MESH_Light Gray Kart"
   },
   {
     "id": 9035,
-    "name": "Speed Potion II"
+    "name": "INTERNAL_MESH_Light Blue Kart"
   },
   {
     "id": 9036,
-    "name": "Splash Speed Potion"
+    "name": "INTERNAL_MESH_Green Kart"
   },
   {
     "id": 9037,
-    "name": "Splash Speed Potion II"
+    "name": "INTERNAL_MESH_Gray Kart"
   },
   {
     "id": 9038,
-    "name": "Arrow of Speed"
+    "name": "INTERNAL_MESH_Cyan Kart"
   },
   {
     "id": 9039,
-    "name": "Defense Potion"
+    "name": "INTERNAL_MESH_Brown Kart"
   },
   {
     "id": 9040,
-    "name": "Defense Potion II"
+    "name": "INTERNAL_MESH_Blue Kart"
   },
   {
     "id": 9041,
-    "name": "Splash Defense Potion"
+    "name": "INTERNAL_MESH_Black Kart"
   },
   {
     "id": 9042,
-    "name": "Splash Defense Potion II"
+    "name": "Off Roader"
   },
   {
     "id": 9043,
-    "name": "Arrow of Defense"
+    "name": "INTERNAL_MESH_Off Roader"
   },
   {
     "id": 9044,
-    "name": "Strength Potion"
+    "name": "Gold Mining Drill"
   },
   {
     "id": 9045,
-    "name": "Strength Potion II"
+    "name": "Iron Mining Drill"
   },
   {
     "id": 9046,
-    "name": "Splash Strength Potion"
+    "name": "Diamond Mining Drill"
   },
   {
     "id": 9047,
-    "name": "Splash Strength Potion II"
+    "name": "Moonstone Mining Drill"
   },
   {
     "id": 9048,
-    "name": "Arrow of Strength"
+    "name": "Armored Car"
   },
   {
     "id": 9049,
-    "name": "Invisibility Potion"
+    "name": "INTERNAL_MESH_Gold Mining Drill"
   },
   {
     "id": 9050,
-    "name": "Splash Invisibility Potion"
+    "name": "INTERNAL_MESH_Iron Mining Drill"
   },
   {
     "id": 9051,
-    "name": "Arrow of Invisibility"
+    "name": "INTERNAL_MESH_Diamond Mining Drill"
   },
   {
     "id": 9052,
-    "name": "Jump Potion"
+    "name": "INTERNAL_MESH_Moonstone Mining Drill"
   },
   {
     "id": 9053,
-    "name": "Jump Potion II"
+    "name": "INTERNAL_MESH_Armored Car"
   },
   {
     "id": 9054,
-    "name": "Splash Jump Potion"
+    "name": "Light Blue Car"
   },
   {
     "id": 9055,
-    "name": "Splash Jump Potion II"
+    "name": "INTERNAL_MESH_Car"
   },
   {
     "id": 9056,
-    "name": "Arrow of Jumping"
+    "name": "Snowball"
   },
   {
     "id": 9057,
-    "name": "Knockback Potion"
+    "name": "Snowball Launcher"
   },
   {
     "id": 9058,
-    "name": "Splash Knockback Potion"
+    "name": "Pebble"
   },
   {
     "id": 9059,
-    "name": "Splash Knockback Potion II"
+    "name": "Reinforced Pebble"
   },
   {
     "id": 9060,
-    "name": "Arrow of Knockback"
+    "name": "Bullet"
   },
   {
     "id": 9061,
-    "name": "Regeneration Potion"
+    "name": "Ball"
   },
   {
     "id": 9062,
-    "name": "Regeneration Potion II"
+    "name": "Reinforced Ball"
   },
   {
     "id": 9063,
-    "name": "Splash Regeneration Potion"
+    "name": "Frag Grenade"
   },
   {
     "id": 9064,
-    "name": "Splash Regeneration Potion II"
+    "name": "Mining Grenade"
   },
   {
     "id": 9065,
-    "name": "Arrow of Regeneration"
+    "name": "Smoke Grenade"
   },
   {
     "id": 9066,
-    "name": "Instant Healing Potion"
+    "name": "Moonstone Orb"
   },
   {
     "id": 9067,
-    "name": "Instant Healing Potion II"
+    "name": "Fireball"
   },
   {
     "id": 9068,
-    "name": "Splash Instant Healing Potion"
+    "name": "Bouncy Bomb"
   },
   {
     "id": 9069,
-    "name": "Splash Instant Healing Potion II"
+    "name": "RPG"
   },
   {
     "id": 9070,
-    "name": "Arrow of Instant Healing"
+    "name": "Obby RPG"
   },
   {
     "id": 9071,
-    "name": "Haste Potion"
+    "name": "Super RPG"
   },
   {
     "id": 9072,
-    "name": "Haste Potion II"
+    "name": "Grenade Launcher"
   },
   {
     "id": 9073,
-    "name": "Splash Haste Potion"
+    "name": "Iceball"
   },
   {
     "id": 9074,
-    "name": "Splash Haste Potion II"
+    "name": "67 Base Projectile"
   },
   {
     "id": 9075,
-    "name": "Arrow of Haste"
+    "name": "67 Boosted Projectile"
   },
   {
     "id": 9076,
-    "name": "Shield Potion"
+    "name": "Capitano Grenade"
   },
   {
     "id": 9077,
-    "name": "Shield Potion II"
+    "name": "Scatter Pellet"
   },
   {
     "id": 9078,
-    "name": "Splash Shield Potion"
+    "name": "Wood Bow"
   },
   {
     "id": 9079,
-    "name": "Splash Shield Potion II"
+    "name": "Wood Bow|meta|charging2"
   },
   {
     "id": 9080,
-    "name": "Arrow of Shield"
+    "name": "Wood Bow|meta|charging3"
   },
   {
     "id": 9081,
-    "name": "Double Jump Potion"
+    "name": "Wood Bow|meta|charging4"
   },
   {
     "id": 9082,
-    "name": "Splash Double Jump Potion"
+    "name": "Stone Bow"
   },
   {
     "id": 9083,
-    "name": "Arrow of Double Jump"
+    "name": "Stone Bow|meta|charging2"
   },
   {
     "id": 9084,
-    "name": "Heat Resistance Potion"
+    "name": "Stone Bow|meta|charging3"
   },
   {
     "id": 9085,
-    "name": "Splash Heat Resistance Potion"
+    "name": "Stone Bow|meta|charging4"
   },
   {
     "id": 9086,
-    "name": "Arrow of Heat Resistance"
+    "name": "Iron Bow"
   },
   {
     "id": 9087,
-    "name": "X-Ray Vision Potion"
+    "name": "Iron Bow|meta|charging2"
   },
   {
     "id": 9088,
-    "name": "Splash X-Ray Vision Potion"
+    "name": "Iron Bow|meta|charging3"
   },
   {
     "id": 9089,
-    "name": "Arrow of X-Ray Vision"
+    "name": "Iron Bow|meta|charging4"
   },
   {
     "id": 9090,
-    "name": "Mining Yield Potion"
+    "name": "Gold Bow"
   },
   {
     "id": 9091,
-    "name": "Mining Yield Potion II"
+    "name": "Gold Bow|meta|charging2"
   },
   {
     "id": 9092,
-    "name": "Splash Mining Yield Potion"
+    "name": "Gold Bow|meta|charging3"
   },
   {
     "id": 9093,
-    "name": "Splash Mining Yield Potion II"
+    "name": "Gold Bow|meta|charging4"
   },
   {
     "id": 9094,
-    "name": "Arrow of Mining Yield"
+    "name": "Diamond Bow"
   },
   {
     "id": 9095,
-    "name": "Brain Rot Potion"
+    "name": "Diamond Bow|meta|charging2"
   },
   {
     "id": 9096,
-    "name": "Splash Brain Rot Potion"
+    "name": "Diamond Bow|meta|charging3"
   },
   {
     "id": 9097,
-    "name": "Arrow of Brain Rot"
+    "name": "Diamond Bow|meta|charging4"
   },
   {
     "id": 9098,
-    "name": "Chaos Potion"
+    "name": "Wood Crossbow"
   },
   {
     "id": 9099,
-    "name": "Teleportation Potion"
+    "name": "Wood Crossbow|meta|charging2"
   },
   {
     "id": 9100,
-    "name": "Ammo"
+    "name": "Wood Crossbow|meta|charging3"
   },
   {
     "id": 9101,
-    "name": "AK-47"
+    "name": "Wood Crossbow|meta|charging4"
   },
   {
     "id": 9102,
-    "name": "AK-47|RequiresAmmo"
+    "name": "Stone Crossbow"
   },
   {
     "id": 9103,
-    "name": "M16"
+    "name": "Stone Crossbow|meta|charging2"
   },
   {
     "id": 9104,
-    "name": "M16|RequiresAmmo"
+    "name": "Stone Crossbow|meta|charging3"
   },
   {
     "id": 9105,
-    "name": "MP40"
+    "name": "Stone Crossbow|meta|charging4"
   },
   {
     "id": 9106,
-    "name": "MP40|RequiresAmmo"
+    "name": "Iron Crossbow"
   },
   {
     "id": 9107,
-    "name": "TAR-21"
+    "name": "Iron Crossbow|meta|charging2"
   },
   {
     "id": 9108,
-    "name": "TAR-21|RequiresAmmo"
+    "name": "Iron Crossbow|meta|charging3"
   },
   {
     "id": 9109,
-    "name": "M1911"
+    "name": "Iron Crossbow|meta|charging4"
   },
   {
     "id": 9110,
-    "name": "M1911|RequiresAmmo"
+    "name": "Gold Crossbow"
   },
   {
     "id": 9111,
-    "name": "One Shot Pistol"
+    "name": "Gold Crossbow|meta|charging2"
   },
   {
     "id": 9112,
-    "name": "One Shot Pistol|RequiresAmmo"
+    "name": "Gold Crossbow|meta|charging3"
   },
   {
     "id": 9113,
-    "name": "Double Barrel"
+    "name": "Gold Crossbow|meta|charging4"
   },
   {
     "id": 9114,
-    "name": "Double Barrel|RequiresAmmo"
+    "name": "Diamond Crossbow"
   },
   {
     "id": 9115,
-    "name": "AWP"
+    "name": "Diamond Crossbow|meta|charging2"
   },
   {
     "id": 9116,
-    "name": "AWP|RequiresAmmo"
+    "name": "Diamond Crossbow|meta|charging3"
   },
   {
     "id": 9117,
-    "name": "Deagle"
+    "name": "Diamond Crossbow|meta|charging4"
   },
   {
     "id": 9118,
-    "name": "Deagle|RequiresAmmo"
+    "name": "Wood Crossbow Charged"
   },
   {
     "id": 9119,
-    "name": "Striker-12"
+    "name": "Stone Crossbow Charged"
   },
   {
     "id": 9120,
-    "name": "Striker-12|RequiresAmmo"
+    "name": "Iron Crossbow Charged"
   },
   {
     "id": 9121,
-    "name": "VSR"
+    "name": "Gold Crossbow Charged"
   },
   {
     "id": 9122,
-    "name": "VSR|RequiresAmmo"
+    "name": "Diamond Crossbow Charged"
   },
   {
     "id": 9123,
-    "name": "DMR"
+    "name": "Arrow"
   },
   {
     "id": 9124,
-    "name": "DMR|RequiresAmmo"
+    "name": "Compass"
   },
   {
     "id": 9125,
-    "name": "Minigun"
+    "name": "Compass|meta|dir2"
   },
   {
     "id": 9126,
-    "name": "Minigun|RequiresAmmo"
+    "name": "Compass|meta|dir3"
   },
   {
     "id": 9127,
-    "name": "FMR"
+    "name": "Compass|meta|dir4"
   },
   {
     "id": 9128,
-    "name": "FMR|RequiresAmmo"
+    "name": "Compass|meta|dir5"
   },
   {
     "id": 9129,
-    "name": "SKAR"
+    "name": "Compass|meta|dir6"
   },
   {
     "id": 9130,
-    "name": "SKAR|RequiresAmmo"
+    "name": "Compass|meta|dir7"
   },
   {
     "id": 9131,
-    "name": "Block-19"
+    "name": "Compass|meta|dir8"
   },
   {
     "id": 9132,
-    "name": "Block-19|RequiresAmmo"
+    "name": "Compass|meta|dir9"
   },
   {
     "id": 9133,
-    "name": "Mini Izu"
+    "name": "Compass|meta|dir10"
   },
   {
     "id": 9134,
-    "name": "Mini Izu|RequiresAmmo"
+    "name": "Compass|meta|dir11"
   },
   {
     "id": 9135,
-    "name": "GPMG"
+    "name": "Compass|meta|dir12"
   },
   {
     "id": 9136,
-    "name": "GPMG|RequiresAmmo"
+    "name": "Chunk Map"
   },
   {
     "id": 9137,
-    "name": "Gold Coin"
+    "name": "Bread"
   },
   {
     "id": 9138,
-    "name": "Updraft"
+    "name": "Bowl of Rice"
   },
   {
     "id": 9139,
-    "name": "Snowdash"
+    "name": "Apple"
   },
   {
     "id": 9140,
-    "name": "Floor Creator"
+    "name": "Plum"
   },
   {
     "id": 9141,
-    "name": "Moonstone Remote Explosive"
+    "name": "Coconut"
   },
   {
     "id": 9142,
-    "name": "Moonstone Remote"
+    "name": "Cracked Coconut"
   },
   {
     "id": 9143,
-    "name": "Ice Bridge"
+    "name": "Pear"
   },
   {
     "id": 9144,
-    "name": "Maple Planks Bridge"
+    "name": "Cherry"
   },
   {
     "id": 9145,
-    "name": "Messy Stone Bridge"
+    "name": "Banana"
   },
   {
     "id": 9146,
-    "name": "Yellow Balloon"
+    "name": "Watermelon Slice"
   },
   {
     "id": 9147,
-    "name": "White Balloon"
+    "name": "Gold Watermelon Slice"
   },
   {
     "id": 9148,
-    "name": "Red Balloon"
+    "name": "Melon Slice"
   },
   {
     "id": 9149,
-    "name": "Purple Balloon"
+    "name": "Gold Melon Slice"
   },
   {
     "id": 9150,
-    "name": "Pink Balloon"
+    "name": "Pumpkin Pie"
   },
   {
     "id": 9151,
-    "name": "Orange Balloon"
+    "name": "Corn"
   },
   {
     "id": 9152,
-    "name": "Magenta Balloon"
+    "name": "Cornbread"
   },
   {
     "id": 9153,
-    "name": "Lime Balloon"
+    "name": "Chili Pepper"
   },
   {
     "id": 9154,
-    "name": "Light Gray Balloon"
+    "name": "Mango"
   },
   {
     "id": 9155,
-    "name": "Light Blue Balloon"
+    "name": "Carrot"
   },
   {
     "id": 9156,
-    "name": "Green Balloon"
+    "name": "Gold Carrot"
   },
   {
     "id": 9157,
-    "name": "Gray Balloon"
+    "name": "Raw Potato"
   },
   {
     "id": 9158,
-    "name": "Cyan Balloon"
+    "name": "Baked Potato"
   },
   {
     "id": 9159,
-    "name": "Brown Balloon"
+    "name": "Beetroot"
   },
   {
     "id": 9160,
-    "name": "Blue Balloon"
+    "name": "Raw Porkchop"
   },
   {
     "id": 9161,
-    "name": "Black Balloon"
+    "name": "Cooked Porkchop"
   },
   {
     "id": 9162,
-    "name": "INTERNAL_MESH_Yellow Balloon"
+    "name": "Raw Beef"
   },
   {
     "id": 9163,
-    "name": "INTERNAL_MESH_White Balloon"
+    "name": "Steak"
   },
   {
     "id": 9164,
-    "name": "INTERNAL_MESH_Red Balloon"
+    "name": "Raw Mutton"
   },
   {
     "id": 9165,
-    "name": "INTERNAL_MESH_Purple Balloon"
+    "name": "Cooked Mutton"
   },
   {
     "id": 9166,
-    "name": "INTERNAL_MESH_Pink Balloon"
+    "name": "Raw Venison"
   },
   {
     "id": 9167,
-    "name": "INTERNAL_MESH_Orange Balloon"
+    "name": "Cooked Venison"
   },
   {
     "id": 9168,
-    "name": "INTERNAL_MESH_Magenta Balloon"
+    "name": "Rotten Flesh"
   },
   {
     "id": 9169,
-    "name": "INTERNAL_MESH_Lime Balloon"
+    "name": "Rotten Brain"
   },
   {
     "id": 9170,
-    "name": "INTERNAL_MESH_Light Gray Balloon"
+    "name": "Bone"
   },
   {
     "id": 9171,
-    "name": "INTERNAL_MESH_Light Blue Balloon"
+    "name": "Bone Meal"
   },
   {
     "id": 9172,
-    "name": "INTERNAL_MESH_Green Balloon"
+    "name": "Leather"
   },
   {
     "id": 9173,
-    "name": "INTERNAL_MESH_Gray Balloon"
+    "name": "Saddle"
   },
   {
     "id": 9174,
-    "name": "INTERNAL_MESH_Cyan Balloon"
+    "name": "Spirit Saddle"
   },
   {
     "id": 9175,
-    "name": "INTERNAL_MESH_Brown Balloon"
+    "name": "Fur"
   },
   {
     "id": 9176,
-    "name": "INTERNAL_MESH_Blue Balloon"
+    "name": "Golem Eye"
   },
   {
     "id": 9177,
-    "name": "INTERNAL_MESH_Black Balloon"
+    "name": "Knight Heart"
   },
   {
     "id": 9178,
-    "name": "Yellow Popup Tower"
+    "name": "Teleport Heart"
   },
   {
     "id": 9179,
-    "name": "White Popup Tower"
+    "name": "Frost Shard"
   },
   {
     "id": 9180,
-    "name": "Red Popup Tower"
+    "name": "Molten Cog"
   },
   {
     "id": 9181,
-    "name": "Purple Popup Tower"
+    "name": "Choir Bell"
   },
   {
     "id": 9182,
-    "name": "Pink Popup Tower"
+    "name": "Siege Core"
   },
   {
     "id": 9183,
-    "name": "Orange Popup Tower"
+    "name": "Flywheel"
   },
   {
     "id": 9184,
-    "name": "Magenta Popup Tower"
+    "name": "Radiant Spark"
   },
   {
     "id": 9185,
-    "name": "Lime Popup Tower"
+    "name": "Brood Sac"
   },
   {
     "id": 9186,
-    "name": "Light Gray Popup Tower"
+    "name": "Bandolier"
   },
   {
     "id": 9187,
-    "name": "Light Blue Popup Tower"
+    "name": "Name Tag"
   },
   {
     "id": 9188,
-    "name": "Green Popup Tower"
+    "name": "Book"
   },
   {
     "id": 9189,
-    "name": "Gray Popup Tower"
+    "name": "Empty Bottle"
   },
   {
     "id": 9190,
-    "name": "Cyan Popup Tower"
+    "name": "Water Bottle"
   },
   {
     "id": 9191,
-    "name": "Brown Popup Tower"
+    "name": "Slowness Potion"
   },
   {
     "id": 9192,
-    "name": "Blue Popup Tower"
+    "name": "Slowness Potion II"
   },
   {
     "id": 9193,
-    "name": "Black Popup Tower"
+    "name": "Splash Slowness Potion"
   },
   {
     "id": 9194,
-    "name": "Yellow Paintball Gun"
+    "name": "Splash Slowness Potion II"
   },
   {
     "id": 9195,
-    "name": "White Paintball Gun"
+    "name": "Arrow of Slowness"
   },
   {
     "id": 9196,
-    "name": "Red Paintball Gun"
+    "name": "Poison Potion"
   },
   {
     "id": 9197,
-    "name": "Purple Paintball Gun"
+    "name": "Poison Potion II"
   },
   {
     "id": 9198,
-    "name": "Pink Paintball Gun"
+    "name": "Splash Poison Potion"
   },
   {
     "id": 9199,
-    "name": "Orange Paintball Gun"
+    "name": "Splash Poison Potion II"
   },
   {
     "id": 9200,
-    "name": "Magenta Paintball Gun"
+    "name": "Arrow of Poison"
   },
   {
     "id": 9201,
-    "name": "Lime Paintball Gun"
+    "name": "Weakness Potion"
   },
   {
     "id": 9202,
-    "name": "Light Gray Paintball Gun"
+    "name": "Weakness Potion II"
   },
   {
     "id": 9203,
-    "name": "Light Blue Paintball Gun"
+    "name": "Splash Weakness Potion"
   },
   {
     "id": 9204,
-    "name": "Green Paintball Gun"
+    "name": "Splash Weakness Potion II"
   },
   {
     "id": 9205,
-    "name": "Gray Paintball Gun"
+    "name": "Arrow of Weakness"
   },
   {
     "id": 9206,
-    "name": "Cyan Paintball Gun"
+    "name": "Instant Damage Potion"
   },
   {
     "id": 9207,
-    "name": "Brown Paintball Gun"
+    "name": "Instant Damage Potion II"
   },
   {
     "id": 9208,
-    "name": "Blue Paintball Gun"
+    "name": "Splash Instant Damage Potion"
   },
   {
     "id": 9209,
-    "name": "Black Paintball Gun"
+    "name": "Splash Instant Damage Potion II"
   },
   {
     "id": 9210,
-    "name": "Yellow Paintball"
+    "name": "Arrow of Instant Damage"
   },
   {
     "id": 9211,
-    "name": "White Paintball"
+    "name": "Milk Potion"
   },
   {
     "id": 9212,
-    "name": "Red Paintball"
+    "name": "Splash Milk Potion"
   },
   {
     "id": 9213,
-    "name": "Purple Paintball"
+    "name": "Arrow of Milk"
   },
   {
     "id": 9214,
-    "name": "Pink Paintball"
+    "name": "Speed Potion"
   },
   {
     "id": 9215,
-    "name": "Orange Paintball"
+    "name": "Speed Potion II"
   },
   {
     "id": 9216,
-    "name": "Magenta Paintball"
+    "name": "Splash Speed Potion"
   },
   {
     "id": 9217,
-    "name": "Lime Paintball"
+    "name": "Splash Speed Potion II"
   },
   {
     "id": 9218,
-    "name": "Light Gray Paintball"
+    "name": "Arrow of Speed"
   },
   {
     "id": 9219,
-    "name": "Light Blue Paintball"
+    "name": "Defense Potion"
   },
   {
     "id": 9220,
-    "name": "Green Paintball"
+    "name": "Defense Potion II"
   },
   {
     "id": 9221,
-    "name": "Gray Paintball"
+    "name": "Splash Defense Potion"
   },
   {
     "id": 9222,
-    "name": "Cyan Paintball"
+    "name": "Splash Defense Potion II"
   },
   {
     "id": 9223,
-    "name": "Brown Paintball"
+    "name": "Arrow of Defense"
   },
   {
     "id": 9224,
-    "name": "Blue Paintball"
+    "name": "Strength Potion"
   },
   {
     "id": 9225,
-    "name": "Black Paintball"
+    "name": "Strength Potion II"
   },
   {
     "id": 9226,
-    "name": "Yellow Heavy Paintball Gun"
+    "name": "Splash Strength Potion"
   },
   {
     "id": 9227,
-    "name": "White Heavy Paintball Gun"
+    "name": "Splash Strength Potion II"
   },
   {
     "id": 9228,
-    "name": "Red Heavy Paintball Gun"
+    "name": "Arrow of Strength"
   },
   {
     "id": 9229,
-    "name": "Purple Heavy Paintball Gun"
+    "name": "Invisibility Potion"
   },
   {
     "id": 9230,
-    "name": "Pink Heavy Paintball Gun"
+    "name": "Splash Invisibility Potion"
   },
   {
     "id": 9231,
-    "name": "Orange Heavy Paintball Gun"
+    "name": "Arrow of Invisibility"
   },
   {
     "id": 9232,
-    "name": "Magenta Heavy Paintball Gun"
+    "name": "Jump Potion"
   },
   {
     "id": 9233,
-    "name": "Lime Heavy Paintball Gun"
+    "name": "Jump Potion II"
   },
   {
     "id": 9234,
-    "name": "Light Gray Heavy Paintball Gun"
+    "name": "Splash Jump Potion"
   },
   {
     "id": 9235,
-    "name": "Light Blue Heavy Paintball Gun"
+    "name": "Splash Jump Potion II"
   },
   {
     "id": 9236,
-    "name": "Green Heavy Paintball Gun"
+    "name": "Arrow of Jumping"
   },
   {
     "id": 9237,
-    "name": "Gray Heavy Paintball Gun"
+    "name": "Knockback Potion"
   },
   {
     "id": 9238,
-    "name": "Cyan Heavy Paintball Gun"
+    "name": "Splash Knockback Potion"
   },
   {
     "id": 9239,
-    "name": "Brown Heavy Paintball Gun"
+    "name": "Splash Knockback Potion II"
   },
   {
     "id": 9240,
-    "name": "Blue Heavy Paintball Gun"
+    "name": "Arrow of Knockback"
   },
   {
     "id": 9241,
-    "name": "Black Heavy Paintball Gun"
+    "name": "Regeneration Potion"
   },
   {
     "id": 9242,
-    "name": "Yellow Paintball Explosive Item"
+    "name": "Regeneration Potion II"
   },
   {
     "id": 9243,
-    "name": "White Paintball Explosive Item"
+    "name": "Splash Regeneration Potion"
   },
   {
     "id": 9244,
-    "name": "Red Paintball Explosive Item"
+    "name": "Splash Regeneration Potion II"
   },
   {
     "id": 9245,
-    "name": "Purple Paintball Explosive Item"
+    "name": "Arrow of Regeneration"
   },
   {
     "id": 9246,
-    "name": "Pink Paintball Explosive Item"
+    "name": "Instant Healing Potion"
   },
   {
     "id": 9247,
-    "name": "Orange Paintball Explosive Item"
+    "name": "Instant Healing Potion II"
   },
   {
     "id": 9248,
-    "name": "Magenta Paintball Explosive Item"
+    "name": "Splash Instant Healing Potion"
   },
   {
     "id": 9249,
-    "name": "Lime Paintball Explosive Item"
+    "name": "Splash Instant Healing Potion II"
   },
   {
     "id": 9250,
-    "name": "Light Gray Paintball Explosive Item"
+    "name": "Arrow of Instant Healing"
   },
   {
     "id": 9251,
-    "name": "Light Blue Paintball Explosive Item"
+    "name": "Haste Potion"
   },
   {
     "id": 9252,
-    "name": "Green Paintball Explosive Item"
+    "name": "Haste Potion II"
   },
   {
     "id": 9253,
-    "name": "Gray Paintball Explosive Item"
+    "name": "Splash Haste Potion"
   },
   {
     "id": 9254,
-    "name": "Cyan Paintball Explosive Item"
+    "name": "Splash Haste Potion II"
   },
   {
     "id": 9255,
-    "name": "Brown Paintball Explosive Item"
+    "name": "Arrow of Haste"
   },
   {
     "id": 9256,
-    "name": "Blue Paintball Explosive Item"
+    "name": "Shield Potion"
   },
   {
     "id": 9257,
-    "name": "Black Paintball Explosive Item"
+    "name": "Shield Potion II"
   },
   {
     "id": 9258,
-    "name": "Yellow Sticky Paintball Explosive Item"
+    "name": "Splash Shield Potion"
   },
   {
     "id": 9259,
-    "name": "White Sticky Paintball Explosive Item"
+    "name": "Splash Shield Potion II"
   },
   {
     "id": 9260,
-    "name": "Red Sticky Paintball Explosive Item"
+    "name": "Arrow of Shield"
   },
   {
     "id": 9261,
-    "name": "Purple Sticky Paintball Explosive Item"
+    "name": "Double Jump Potion"
   },
   {
     "id": 9262,
-    "name": "Pink Sticky Paintball Explosive Item"
+    "name": "Splash Double Jump Potion"
   },
   {
     "id": 9263,
-    "name": "Orange Sticky Paintball Explosive Item"
+    "name": "Arrow of Double Jump"
   },
   {
     "id": 9264,
-    "name": "Magenta Sticky Paintball Explosive Item"
+    "name": "Heat Resistance Potion"
   },
   {
     "id": 9265,
-    "name": "Lime Sticky Paintball Explosive Item"
+    "name": "Splash Heat Resistance Potion"
   },
   {
     "id": 9266,
-    "name": "Light Gray Sticky Paintball Explosive Item"
+    "name": "Arrow of Heat Resistance"
   },
   {
     "id": 9267,
-    "name": "Light Blue Sticky Paintball Explosive Item"
+    "name": "X-Ray Vision Potion"
   },
   {
     "id": 9268,
-    "name": "Green Sticky Paintball Explosive Item"
+    "name": "Splash X-Ray Vision Potion"
   },
   {
     "id": 9269,
-    "name": "Gray Sticky Paintball Explosive Item"
+    "name": "Arrow of X-Ray Vision"
   },
   {
     "id": 9270,
-    "name": "Cyan Sticky Paintball Explosive Item"
+    "name": "Mining Yield Potion"
   },
   {
     "id": 9271,
-    "name": "Brown Sticky Paintball Explosive Item"
+    "name": "Mining Yield Potion II"
   },
   {
     "id": 9272,
-    "name": "Blue Sticky Paintball Explosive Item"
+    "name": "Splash Mining Yield Potion"
   },
   {
     "id": 9273,
-    "name": "Black Sticky Paintball Explosive Item"
+    "name": "Splash Mining Yield Potion II"
   },
   {
     "id": 9274,
-    "name": "Yellow Seeking Paintball Explosive Item"
+    "name": "Arrow of Mining Yield"
   },
   {
     "id": 9275,
-    "name": "White Seeking Paintball Explosive Item"
+    "name": "Brain Rot Potion"
   },
   {
     "id": 9276,
-    "name": "Red Seeking Paintball Explosive Item"
+    "name": "Splash Brain Rot Potion"
   },
   {
     "id": 9277,
-    "name": "Purple Seeking Paintball Explosive Item"
+    "name": "Arrow of Brain Rot"
   },
   {
     "id": 9278,
-    "name": "Pink Seeking Paintball Explosive Item"
+    "name": "Chaos Potion"
   },
   {
     "id": 9279,
-    "name": "Orange Seeking Paintball Explosive Item"
+    "name": "Teleportation Potion"
   },
   {
     "id": 9280,
-    "name": "Magenta Seeking Paintball Explosive Item"
+    "name": "Ammo"
   },
   {
     "id": 9281,
-    "name": "Lime Seeking Paintball Explosive Item"
+    "name": "AK-47"
   },
   {
     "id": 9282,
-    "name": "Light Gray Seeking Paintball Explosive Item"
+    "name": "AK-47|RequiresAmmo"
   },
   {
     "id": 9283,
-    "name": "Light Blue Seeking Paintball Explosive Item"
+    "name": "M16"
   },
   {
     "id": 9284,
-    "name": "Green Seeking Paintball Explosive Item"
+    "name": "M16|RequiresAmmo"
   },
   {
     "id": 9285,
-    "name": "Gray Seeking Paintball Explosive Item"
+    "name": "MP40"
   },
   {
     "id": 9286,
-    "name": "Cyan Seeking Paintball Explosive Item"
+    "name": "MP40|RequiresAmmo"
   },
   {
     "id": 9287,
-    "name": "Brown Seeking Paintball Explosive Item"
+    "name": "TAR-21"
   },
   {
     "id": 9288,
-    "name": "Blue Seeking Paintball Explosive Item"
+    "name": "TAR-21|RequiresAmmo"
   },
   {
     "id": 9289,
-    "name": "Black Seeking Paintball Explosive Item"
+    "name": "M1911"
   },
   {
     "id": 9290,
-    "name": "Yellow Quick Paintball Explosive Item"
+    "name": "M1911|RequiresAmmo"
   },
   {
     "id": 9291,
-    "name": "White Quick Paintball Explosive Item"
+    "name": "One Shot Pistol"
   },
   {
     "id": 9292,
-    "name": "Red Quick Paintball Explosive Item"
+    "name": "One Shot Pistol|RequiresAmmo"
   },
   {
     "id": 9293,
-    "name": "Purple Quick Paintball Explosive Item"
+    "name": "Double Barrel"
   },
   {
     "id": 9294,
-    "name": "Pink Quick Paintball Explosive Item"
+    "name": "Double Barrel|RequiresAmmo"
   },
   {
     "id": 9295,
-    "name": "Orange Quick Paintball Explosive Item"
+    "name": "AWP"
   },
   {
     "id": 9296,
-    "name": "Magenta Quick Paintball Explosive Item"
+    "name": "AWP|RequiresAmmo"
   },
   {
     "id": 9297,
-    "name": "Lime Quick Paintball Explosive Item"
+    "name": "Deagle"
   },
   {
     "id": 9298,
-    "name": "Light Gray Quick Paintball Explosive Item"
+    "name": "Deagle|RequiresAmmo"
   },
   {
     "id": 9299,
-    "name": "Light Blue Quick Paintball Explosive Item"
+    "name": "Striker-12"
   },
   {
     "id": 9300,
-    "name": "Green Quick Paintball Explosive Item"
+    "name": "Striker-12|RequiresAmmo"
   },
   {
     "id": 9301,
-    "name": "Gray Quick Paintball Explosive Item"
+    "name": "VSR"
   },
   {
     "id": 9302,
-    "name": "Cyan Quick Paintball Explosive Item"
+    "name": "VSR|RequiresAmmo"
   },
   {
     "id": 9303,
-    "name": "Brown Quick Paintball Explosive Item"
+    "name": "DMR"
   },
   {
     "id": 9304,
-    "name": "Blue Quick Paintball Explosive Item"
+    "name": "DMR|RequiresAmmo"
   },
   {
     "id": 9305,
-    "name": "Black Quick Paintball Explosive Item"
+    "name": "Minigun"
   },
   {
     "id": 9306,
-    "name": "Yellow Paint Bow"
+    "name": "Minigun|RequiresAmmo"
   },
   {
     "id": 9307,
-    "name": "Yellow Paint Bow|meta|charging2"
+    "name": "FMR"
   },
   {
     "id": 9308,
-    "name": "Yellow Paint Bow|meta|charging3"
+    "name": "FMR|RequiresAmmo"
   },
   {
     "id": 9309,
-    "name": "Yellow Paint Bow|meta|charging4"
+    "name": "SKAR"
   },
   {
     "id": 9310,
-    "name": "White Paint Bow"
+    "name": "SKAR|RequiresAmmo"
   },
   {
     "id": 9311,
-    "name": "White Paint Bow|meta|charging2"
+    "name": "Block-19"
   },
   {
     "id": 9312,
-    "name": "White Paint Bow|meta|charging3"
+    "name": "Block-19|RequiresAmmo"
   },
   {
     "id": 9313,
-    "name": "White Paint Bow|meta|charging4"
+    "name": "Mini Izu"
   },
   {
     "id": 9314,
-    "name": "Red Paint Bow"
+    "name": "Mini Izu|RequiresAmmo"
   },
   {
     "id": 9315,
-    "name": "Red Paint Bow|meta|charging2"
+    "name": "GPMG"
   },
   {
     "id": 9316,
-    "name": "Red Paint Bow|meta|charging3"
+    "name": "GPMG|RequiresAmmo"
   },
   {
     "id": 9317,
-    "name": "Red Paint Bow|meta|charging4"
+    "name": "Gold Coin"
   },
   {
     "id": 9318,
-    "name": "Purple Paint Bow"
+    "name": "Updraft"
   },
   {
     "id": 9319,
-    "name": "Purple Paint Bow|meta|charging2"
+    "name": "Snowdash"
   },
   {
     "id": 9320,
-    "name": "Purple Paint Bow|meta|charging3"
+    "name": "Floor Creator"
   },
   {
     "id": 9321,
-    "name": "Purple Paint Bow|meta|charging4"
+    "name": "Moonstone Remote Explosive"
   },
   {
     "id": 9322,
-    "name": "Pink Paint Bow"
+    "name": "Moonstone Remote"
   },
   {
     "id": 9323,
-    "name": "Pink Paint Bow|meta|charging2"
+    "name": "Ice Bridge"
   },
   {
     "id": 9324,
-    "name": "Pink Paint Bow|meta|charging3"
+    "name": "Maple Planks Bridge"
   },
   {
     "id": 9325,
-    "name": "Pink Paint Bow|meta|charging4"
+    "name": "Messy Stone Bridge"
   },
   {
     "id": 9326,
-    "name": "Orange Paint Bow"
+    "name": "Yellow Balloon"
   },
   {
     "id": 9327,
-    "name": "Orange Paint Bow|meta|charging2"
+    "name": "White Balloon"
   },
   {
     "id": 9328,
-    "name": "Orange Paint Bow|meta|charging3"
+    "name": "Red Balloon"
   },
   {
     "id": 9329,
-    "name": "Orange Paint Bow|meta|charging4"
+    "name": "Purple Balloon"
   },
   {
     "id": 9330,
-    "name": "Magenta Paint Bow"
+    "name": "Pink Balloon"
   },
   {
     "id": 9331,
-    "name": "Magenta Paint Bow|meta|charging2"
+    "name": "Orange Balloon"
   },
   {
     "id": 9332,
-    "name": "Magenta Paint Bow|meta|charging3"
+    "name": "Magenta Balloon"
   },
   {
     "id": 9333,
-    "name": "Magenta Paint Bow|meta|charging4"
+    "name": "Lime Balloon"
   },
   {
     "id": 9334,
-    "name": "Lime Paint Bow"
+    "name": "Light Gray Balloon"
   },
   {
     "id": 9335,
-    "name": "Lime Paint Bow|meta|charging2"
+    "name": "Light Blue Balloon"
   },
   {
     "id": 9336,
-    "name": "Lime Paint Bow|meta|charging3"
+    "name": "Green Balloon"
   },
   {
     "id": 9337,
-    "name": "Lime Paint Bow|meta|charging4"
+    "name": "Gray Balloon"
   },
   {
     "id": 9338,
-    "name": "Light Gray Paint Bow"
+    "name": "Cyan Balloon"
   },
   {
     "id": 9339,
-    "name": "Light Gray Paint Bow|meta|charging2"
+    "name": "Brown Balloon"
   },
   {
     "id": 9340,
-    "name": "Light Gray Paint Bow|meta|charging3"
+    "name": "Blue Balloon"
   },
   {
     "id": 9341,
-    "name": "Light Gray Paint Bow|meta|charging4"
+    "name": "Black Balloon"
   },
   {
     "id": 9342,
-    "name": "Light Blue Paint Bow"
+    "name": "INTERNAL_MESH_Yellow Balloon"
   },
   {
     "id": 9343,
-    "name": "Light Blue Paint Bow|meta|charging2"
+    "name": "INTERNAL_MESH_White Balloon"
   },
   {
     "id": 9344,
-    "name": "Light Blue Paint Bow|meta|charging3"
+    "name": "INTERNAL_MESH_Red Balloon"
   },
   {
     "id": 9345,
-    "name": "Light Blue Paint Bow|meta|charging4"
+    "name": "INTERNAL_MESH_Purple Balloon"
   },
   {
     "id": 9346,
-    "name": "Green Paint Bow"
+    "name": "INTERNAL_MESH_Pink Balloon"
   },
   {
     "id": 9347,
-    "name": "Green Paint Bow|meta|charging2"
+    "name": "INTERNAL_MESH_Orange Balloon"
   },
   {
     "id": 9348,
-    "name": "Green Paint Bow|meta|charging3"
+    "name": "INTERNAL_MESH_Magenta Balloon"
   },
   {
     "id": 9349,
-    "name": "Green Paint Bow|meta|charging4"
+    "name": "INTERNAL_MESH_Lime Balloon"
   },
   {
     "id": 9350,
-    "name": "Gray Paint Bow"
+    "name": "INTERNAL_MESH_Light Gray Balloon"
   },
   {
     "id": 9351,
-    "name": "Gray Paint Bow|meta|charging2"
+    "name": "INTERNAL_MESH_Light Blue Balloon"
   },
   {
     "id": 9352,
-    "name": "Gray Paint Bow|meta|charging3"
+    "name": "INTERNAL_MESH_Green Balloon"
   },
   {
     "id": 9353,
-    "name": "Gray Paint Bow|meta|charging4"
+    "name": "INTERNAL_MESH_Gray Balloon"
   },
   {
     "id": 9354,
-    "name": "Cyan Paint Bow"
+    "name": "INTERNAL_MESH_Cyan Balloon"
   },
   {
     "id": 9355,
-    "name": "Cyan Paint Bow|meta|charging2"
+    "name": "INTERNAL_MESH_Brown Balloon"
   },
   {
     "id": 9356,
-    "name": "Cyan Paint Bow|meta|charging3"
+    "name": "INTERNAL_MESH_Blue Balloon"
   },
   {
     "id": 9357,
-    "name": "Cyan Paint Bow|meta|charging4"
+    "name": "INTERNAL_MESH_Black Balloon"
   },
   {
     "id": 9358,
-    "name": "Brown Paint Bow"
+    "name": "Yellow Popup Tower"
   },
   {
     "id": 9359,
-    "name": "Brown Paint Bow|meta|charging2"
+    "name": "White Popup Tower"
   },
   {
     "id": 9360,
-    "name": "Brown Paint Bow|meta|charging3"
+    "name": "Red Popup Tower"
   },
   {
     "id": 9361,
-    "name": "Brown Paint Bow|meta|charging4"
+    "name": "Purple Popup Tower"
   },
   {
     "id": 9362,
-    "name": "Blue Paint Bow"
+    "name": "Pink Popup Tower"
   },
   {
     "id": 9363,
-    "name": "Blue Paint Bow|meta|charging2"
+    "name": "Orange Popup Tower"
   },
   {
     "id": 9364,
-    "name": "Blue Paint Bow|meta|charging3"
+    "name": "Magenta Popup Tower"
   },
   {
     "id": 9365,
-    "name": "Blue Paint Bow|meta|charging4"
+    "name": "Lime Popup Tower"
   },
   {
     "id": 9366,
-    "name": "Black Paint Bow"
+    "name": "Light Gray Popup Tower"
   },
   {
     "id": 9367,
-    "name": "Black Paint Bow|meta|charging2"
+    "name": "Light Blue Popup Tower"
   },
   {
     "id": 9368,
-    "name": "Black Paint Bow|meta|charging3"
+    "name": "Green Popup Tower"
   },
   {
     "id": 9369,
-    "name": "Black Paint Bow|meta|charging4"
+    "name": "Gray Popup Tower"
   },
   {
     "id": 9370,
-    "name": "Pig Spawn Orb"
+    "name": "Cyan Popup Tower"
   },
   {
     "id": 9371,
-    "name": "Cow Spawn Orb"
+    "name": "Brown Popup Tower"
   },
   {
     "id": 9372,
-    "name": "Sheep Spawn Orb"
+    "name": "Blue Popup Tower"
   },
   {
     "id": 9373,
-    "name": "Horse Spawn Orb"
+    "name": "Black Popup Tower"
   },
   {
     "id": 9374,
-    "name": "Camel Spawn Orb"
+    "name": "Yellow Paintball Gun"
   },
   {
     "id": 9375,
-    "name": "Iron Goofy Golem Spawn Orb"
+    "name": "White Paintball Gun"
   },
   {
     "id": 9376,
-    "name": "Gold Goofy Golem Spawn Orb"
+    "name": "Red Paintball Gun"
   },
   {
     "id": 9377,
-    "name": "Diamond Goofy Golem Spawn Orb"
+    "name": "Purple Paintball Gun"
   },
   {
     "id": 9378,
-    "name": "Moonstone Goofy Golem Spawn Orb"
+    "name": "Pink Paintball Gun"
   },
   {
     "id": 9379,
-    "name": "Deer Spawn Orb"
+    "name": "Orange Paintball Gun"
   },
   {
     "id": 9380,
-    "name": "Slime Spawn Orb"
+    "name": "Magenta Paintball Gun"
   },
   {
     "id": 9381,
-    "name": "Wolf Spawn Orb"
+    "name": "Lime Paintball Gun"
   },
   {
     "id": 9382,
-    "name": "Wildcat Spawn Orb"
+    "name": "Light Gray Paintball Gun"
   },
   {
     "id": 9383,
-    "name": "Spirit Golem Spawn Orb"
+    "name": "Light Blue Paintball Gun"
   },
   {
     "id": 9384,
-    "name": "Spirit Wolf Spawn Orb"
+    "name": "Green Paintball Gun"
   },
   {
     "id": 9385,
-    "name": "Spirit Bear Spawn Orb"
+    "name": "Gray Paintball Gun"
   },
   {
     "id": 9386,
-    "name": "Spirit Stag Spawn Orb"
+    "name": "Cyan Paintball Gun"
   },
   {
     "id": 9387,
-    "name": "Spirit Gorilla Spawn Orb"
+    "name": "Brown Paintball Gun"
   },
   {
     "id": 9388,
-    "name": "Bear Spawn Orb"
+    "name": "Blue Paintball Gun"
   },
   {
     "id": 9389,
-    "name": "Stag Spawn Orb"
+    "name": "Black Paintball Gun"
   },
   {
     "id": 9390,
-    "name": "Gold Watermelon Stag Spawn Orb"
+    "name": "Yellow Paintball"
   },
   {
     "id": 9391,
-    "name": "Gorilla Spawn Orb"
+    "name": "White Paintball"
   },
   {
     "id": 9392,
-    "name": "Cave Golem Spawn Orb"
+    "name": "Red Paintball"
   },
   {
     "id": 9393,
-    "name": "Draugr Zombie Spawn Orb"
+    "name": "Purple Paintball"
   },
   {
     "id": 9394,
-    "name": "Draugr Skeleton Spawn Orb"
+    "name": "Pink Paintball"
   },
   {
     "id": 9395,
-    "name": "Frost Golem Spawn Orb"
+    "name": "Orange Paintball"
   },
   {
     "id": 9396,
-    "name": "Frost Zombie Spawn Orb"
+    "name": "Magenta Paintball"
   },
   {
     "id": 9397,
-    "name": "Frost Skeleton Spawn Orb"
+    "name": "Lime Paintball"
   },
   {
     "id": 9398,
-    "name": "Draugr Knight Spawn Orb"
+    "name": "Light Gray Paintball"
   },
   {
     "id": 9399,
-    "name": "Draugr Huntress Spawn Orb"
+    "name": "Light Blue Paintball"
   },
   {
     "id": 9400,
-    "name": "Magma Golem Spawn Orb"
+    "name": "Green Paintball"
   },
   {
     "id": 9401,
-    "name": "Draugr Warper Spawn Orb"
+    "name": "Gray Paintball"
   },
   {
     "id": 9402,
-    "name": "Frost Wraith Spawn Orb"
+    "name": "Cyan Paintball"
   },
   {
     "id": 9403,
-    "name": "Draugr Reaver Spawn Orb"
+    "name": "Brown Paintball"
   },
   {
     "id": 9404,
-    "name": "Stalker Spawn Orb"
+    "name": "Blue Paintball"
   },
   {
     "id": 9405,
-    "name": "Crone Spawn Orb"
+    "name": "Black Paintball"
   },
   {
     "id": 9406,
-    "name": "Iron Guardian Spawn Orb"
+    "name": "Yellow Heavy Paintball Gun"
   },
   {
     "id": 9407,
-    "name": "Gold Guardian Spawn Orb"
+    "name": "White Heavy Paintball Gun"
   },
   {
     "id": 9408,
-    "name": "Diamond Guardian Spawn Orb"
+    "name": "Red Heavy Paintball Gun"
   },
   {
     "id": 9409,
-    "name": "Moonstone Guardian Spawn Orb"
+    "name": "Purple Heavy Paintball Gun"
   },
   {
     "id": 9410,
-    "name": "Tiki Terror Spawn Orb"
+    "name": "Pink Heavy Paintball Gun"
   },
   {
     "id": 9411,
-    "name": "Mob Catcher"
+    "name": "Orange Heavy Paintball Gun"
   },
   {
     "id": 9412,
-    "name": "Caught Mob Pig Default"
+    "name": "Magenta Heavy Paintball Gun"
   },
   {
     "id": 9413,
-    "name": "Caught Mob Cow Default"
+    "name": "Lime Heavy Paintball Gun"
   },
   {
     "id": 9414,
-    "name": "Caught Mob Cow Cream"
+    "name": "Light Gray Heavy Paintball Gun"
   },
   {
     "id": 9415,
-    "name": "Caught Mob Sheep Default"
+    "name": "Light Blue Heavy Paintball Gun"
   },
   {
     "id": 9416,
-    "name": "Caught Mob Sheep Black"
+    "name": "Green Heavy Paintball Gun"
   },
   {
     "id": 9417,
-    "name": "Caught Mob Sheep Red"
+    "name": "Gray Heavy Paintball Gun"
   },
   {
     "id": 9418,
-    "name": "Caught Mob Sheep Orange"
+    "name": "Cyan Heavy Paintball Gun"
   },
   {
     "id": 9419,
-    "name": "Caught Mob Sheep Pink"
+    "name": "Brown Heavy Paintball Gun"
   },
   {
     "id": 9420,
-    "name": "Caught Mob Sheep Purple"
+    "name": "Blue Heavy Paintball Gun"
   },
   {
     "id": 9421,
-    "name": "Caught Mob Sheep Yellow"
+    "name": "Black Heavy Paintball Gun"
   },
   {
     "id": 9422,
-    "name": "Caught Mob Sheep Blue"
+    "name": "Yellow Paintball Explosive Item"
   },
   {
     "id": 9423,
-    "name": "Caught Mob Sheep Brown"
+    "name": "White Paintball Explosive Item"
   },
   {
     "id": 9424,
-    "name": "Caught Mob Sheep Cyan"
+    "name": "Red Paintball Explosive Item"
   },
   {
     "id": 9425,
-    "name": "Caught Mob Sheep Gray"
+    "name": "Purple Paintball Explosive Item"
   },
   {
     "id": 9426,
-    "name": "Caught Mob Sheep Green"
+    "name": "Pink Paintball Explosive Item"
   },
   {
     "id": 9427,
-    "name": "Caught Mob Sheep Lightblue"
+    "name": "Orange Paintball Explosive Item"
   },
   {
     "id": 9428,
-    "name": "Caught Mob Sheep Lightgray"
+    "name": "Magenta Paintball Explosive Item"
   },
   {
     "id": 9429,
-    "name": "Caught Mob Sheep Lime"
+    "name": "Lime Paintball Explosive Item"
   },
   {
     "id": 9430,
-    "name": "Caught Mob Sheep Magenta"
+    "name": "Light Gray Paintball Explosive Item"
   },
   {
     "id": 9431,
-    "name": "Caught Mob Horse Default"
+    "name": "Light Blue Paintball Explosive Item"
   },
   {
     "id": 9432,
-    "name": "Caught Mob Horse Black"
+    "name": "Green Paintball Explosive Item"
   },
   {
     "id": 9433,
-    "name": "Caught Mob Horse Brown"
+    "name": "Gray Paintball Explosive Item"
   },
   {
     "id": 9434,
-    "name": "Caught Mob Horse Cream"
+    "name": "Cyan Paintball Explosive Item"
   },
   {
     "id": 9435,
-    "name": "Caught Mob Camel Default"
+    "name": "Brown Paintball Explosive Item"
   },
   {
     "id": 9436,
-    "name": "Caught Mob Camel Brown"
+    "name": "Blue Paintball Explosive Item"
   },
   {
     "id": 9437,
-    "name": "Caught Mob Iron_Goofy_Golem Default"
+    "name": "Black Paintball Explosive Item"
   },
   {
     "id": 9438,
-    "name": "Caught Mob Iron_Goofy_Golem Flaking"
+    "name": "Yellow Sticky Paintball Explosive Item"
   },
   {
     "id": 9439,
-    "name": "Caught Mob Iron_Goofy_Golem Patchy"
+    "name": "White Sticky Paintball Explosive Item"
   },
   {
     "id": 9440,
-    "name": "Caught Mob Iron_Goofy_Golem Shedding"
+    "name": "Red Sticky Paintball Explosive Item"
   },
   {
     "id": 9441,
-    "name": "Caught Mob Iron_Goofy_Golem Bare"
+    "name": "Purple Sticky Paintball Explosive Item"
   },
   {
     "id": 9442,
-    "name": "Caught Mob Iron_Goofy_Golem Stone"
+    "name": "Pink Sticky Paintball Explosive Item"
   },
   {
     "id": 9443,
-    "name": "Caught Mob Gold_Goofy_Golem Default"
+    "name": "Orange Sticky Paintball Explosive Item"
   },
   {
     "id": 9444,
-    "name": "Caught Mob Gold_Goofy_Golem Flaking"
+    "name": "Magenta Sticky Paintball Explosive Item"
   },
   {
     "id": 9445,
-    "name": "Caught Mob Gold_Goofy_Golem Patchy"
+    "name": "Lime Sticky Paintball Explosive Item"
   },
   {
     "id": 9446,
-    "name": "Caught Mob Gold_Goofy_Golem Shedding"
+    "name": "Light Gray Sticky Paintball Explosive Item"
   },
   {
     "id": 9447,
-    "name": "Caught Mob Gold_Goofy_Golem Bare"
+    "name": "Light Blue Sticky Paintball Explosive Item"
   },
   {
     "id": 9448,
-    "name": "Caught Mob Gold_Goofy_Golem Stone"
+    "name": "Green Sticky Paintball Explosive Item"
   },
   {
     "id": 9449,
-    "name": "Caught Mob Diamond_Goofy_Golem Default"
+    "name": "Gray Sticky Paintball Explosive Item"
   },
   {
     "id": 9450,
-    "name": "Caught Mob Diamond_Goofy_Golem Flaking"
+    "name": "Cyan Sticky Paintball Explosive Item"
   },
   {
     "id": 9451,
-    "name": "Caught Mob Diamond_Goofy_Golem Patchy"
+    "name": "Brown Sticky Paintball Explosive Item"
   },
   {
     "id": 9452,
-    "name": "Caught Mob Diamond_Goofy_Golem Shedding"
+    "name": "Blue Sticky Paintball Explosive Item"
   },
   {
     "id": 9453,
-    "name": "Caught Mob Diamond_Goofy_Golem Bare"
+    "name": "Black Sticky Paintball Explosive Item"
   },
   {
     "id": 9454,
-    "name": "Caught Mob Diamond_Goofy_Golem Stone"
+    "name": "Yellow Seeking Paintball Explosive Item"
   },
   {
     "id": 9455,
-    "name": "Caught Mob Moonstone_Goofy_Golem Default"
+    "name": "White Seeking Paintball Explosive Item"
   },
   {
     "id": 9456,
-    "name": "Caught Mob Moonstone_Goofy_Golem Flaking"
+    "name": "Red Seeking Paintball Explosive Item"
   },
   {
     "id": 9457,
-    "name": "Caught Mob Moonstone_Goofy_Golem Patchy"
+    "name": "Purple Seeking Paintball Explosive Item"
   },
   {
     "id": 9458,
-    "name": "Caught Mob Moonstone_Goofy_Golem Shedding"
+    "name": "Pink Seeking Paintball Explosive Item"
   },
   {
     "id": 9459,
-    "name": "Caught Mob Moonstone_Goofy_Golem Bare"
+    "name": "Orange Seeking Paintball Explosive Item"
   },
   {
     "id": 9460,
-    "name": "Caught Mob Moonstone_Goofy_Golem Stone"
+    "name": "Magenta Seeking Paintball Explosive Item"
   },
   {
     "id": 9461,
-    "name": "Caught Mob Deer Default"
+    "name": "Lime Seeking Paintball Explosive Item"
   },
   {
     "id": 9462,
-    "name": "Caught Mob Slime Default"
+    "name": "Light Gray Seeking Paintball Explosive Item"
   },
   {
     "id": 9463,
-    "name": "Caught Mob Wolf Default"
+    "name": "Light Blue Seeking Paintball Explosive Item"
   },
   {
     "id": 9464,
-    "name": "Caught Mob Wolf White"
+    "name": "Green Seeking Paintball Explosive Item"
   },
   {
     "id": 9465,
-    "name": "Caught Mob Wolf Brown"
+    "name": "Gray Seeking Paintball Explosive Item"
   },
   {
     "id": 9466,
-    "name": "Caught Mob Wolf Grey"
+    "name": "Cyan Seeking Paintball Explosive Item"
   },
   {
     "id": 9467,
-    "name": "Caught Mob Wolf Spectral"
+    "name": "Brown Seeking Paintball Explosive Item"
   },
   {
     "id": 9468,
-    "name": "Caught Mob Wildcat Default"
+    "name": "Blue Seeking Paintball Explosive Item"
   },
   {
     "id": 9469,
-    "name": "Caught Mob Wildcat Tabby"
+    "name": "Black Seeking Paintball Explosive Item"
   },
   {
     "id": 9470,
-    "name": "Caught Mob Wildcat Grey"
+    "name": "Yellow Quick Paintball Explosive Item"
   },
   {
     "id": 9471,
-    "name": "Caught Mob Wildcat Black"
+    "name": "White Quick Paintball Explosive Item"
   },
   {
     "id": 9472,
-    "name": "Caught Mob Wildcat Calico"
+    "name": "Red Quick Paintball Explosive Item"
   },
   {
     "id": 9473,
-    "name": "Caught Mob Wildcat Siamese"
+    "name": "Purple Quick Paintball Explosive Item"
   },
   {
     "id": 9474,
-    "name": "Caught Mob Wildcat Leopard"
+    "name": "Pink Quick Paintball Explosive Item"
   },
   {
     "id": 9475,
-    "name": "Caught Mob Spirit_Golem Default"
+    "name": "Orange Quick Paintball Explosive Item"
   },
   {
     "id": 9476,
-    "name": "Caught Mob Spirit_Wolf Default"
+    "name": "Magenta Quick Paintball Explosive Item"
   },
   {
     "id": 9477,
-    "name": "Caught Mob Spirit_Bear Default"
+    "name": "Lime Quick Paintball Explosive Item"
   },
   {
     "id": 9478,
-    "name": "Caught Mob Spirit_Stag Default"
+    "name": "Light Gray Quick Paintball Explosive Item"
   },
   {
     "id": 9479,
-    "name": "Caught Mob Spirit_Gorilla Default"
+    "name": "Light Blue Quick Paintball Explosive Item"
   },
   {
     "id": 9480,
-    "name": "Caught Mob Bear Default"
+    "name": "Green Quick Paintball Explosive Item"
   },
   {
     "id": 9481,
-    "name": "Caught Mob Stag Default"
+    "name": "Gray Quick Paintball Explosive Item"
   },
   {
     "id": 9482,
-    "name": "Caught Mob Gold_Watermelon_Stag Default"
+    "name": "Cyan Quick Paintball Explosive Item"
   },
   {
     "id": 9483,
-    "name": "Caught Mob Gorilla Default"
+    "name": "Brown Quick Paintball Explosive Item"
   },
   {
     "id": 9484,
-    "name": "Caught Mob Cave_Golem Default"
+    "name": "Blue Quick Paintball Explosive Item"
   },
   {
     "id": 9485,
-    "name": "Caught Mob Cave_Golem Iron"
+    "name": "Black Quick Paintball Explosive Item"
   },
   {
     "id": 9486,
-    "name": "Caught Mob Cave_Golem Corrupted"
+    "name": "Yellow Paint Bow"
   },
   {
     "id": 9487,
-    "name": "Caught Mob Draugr_Zombie Default"
+    "name": "Yellow Paint Bow|meta|charging2"
   },
   {
     "id": 9488,
-    "name": "Caught Mob Draugr_Zombie Longhairchestplate"
+    "name": "Yellow Paint Bow|meta|charging3"
   },
   {
     "id": 9489,
-    "name": "Caught Mob Draugr_Zombie Longhairclothed"
+    "name": "Yellow Paint Bow|meta|charging4"
   },
   {
     "id": 9490,
-    "name": "Caught Mob Draugr_Zombie Shorthairclothed"
+    "name": "White Paint Bow"
   },
   {
     "id": 9491,
-    "name": "Caught Mob Draugr_Zombie Flower"
+    "name": "White Paint Bow|meta|charging2"
   },
   {
     "id": 9492,
-    "name": "Caught Mob Draugr_Zombie Flower2"
+    "name": "White Paint Bow|meta|charging3"
   },
   {
     "id": 9493,
-    "name": "Caught Mob Draugr_Zombie Mushroom"
+    "name": "White Paint Bow|meta|charging4"
   },
   {
     "id": 9494,
-    "name": "Caught Mob Draugr_Zombie Vine"
+    "name": "Red Paint Bow"
   },
   {
     "id": 9495,
-    "name": "Caught Mob Draugr_Zombie Vine2"
+    "name": "Red Paint Bow|meta|charging2"
   },
   {
     "id": 9496,
-    "name": "Caught Mob Draugr_Zombie Corrupted"
+    "name": "Red Paint Bow|meta|charging3"
   },
   {
     "id": 9497,
-    "name": "Caught Mob Draugr_Zombie Corrupted2"
+    "name": "Red Paint Bow|meta|charging4"
   },
   {
     "id": 9498,
-    "name": "Caught Mob Draugr_Skeleton Default"
+    "name": "Purple Paint Bow"
   },
   {
     "id": 9499,
-    "name": "Caught Mob Frost_Golem Default"
+    "name": "Purple Paint Bow|meta|charging2"
   },
   {
     "id": 9500,
-    "name": "Caught Mob Frost_Zombie Default"
+    "name": "Purple Paint Bow|meta|charging3"
   },
   {
     "id": 9501,
-    "name": "Caught Mob Frost_Zombie Longhairchestplate"
+    "name": "Purple Paint Bow|meta|charging4"
   },
   {
     "id": 9502,
-    "name": "Caught Mob Frost_Zombie Shorthairclothed"
+    "name": "Pink Paint Bow"
   },
   {
     "id": 9503,
-    "name": "Caught Mob Frost_Skeleton Default"
+    "name": "Pink Paint Bow|meta|charging2"
   },
   {
     "id": 9504,
-    "name": "Caught Mob Draugr_Knight Default"
+    "name": "Pink Paint Bow|meta|charging3"
   },
   {
     "id": 9505,
-    "name": "Caught Mob Draugr_Huntress Default"
+    "name": "Pink Paint Bow|meta|charging4"
   },
   {
     "id": 9506,
-    "name": "Caught Mob Draugr_Huntress Chainmail"
+    "name": "Orange Paint Bow"
   },
   {
     "id": 9507,
-    "name": "Caught Mob Magma_Golem Default"
+    "name": "Orange Paint Bow|meta|charging2"
   },
   {
     "id": 9508,
-    "name": "Caught Mob Draugr_Warper Default"
+    "name": "Orange Paint Bow|meta|charging3"
   },
   {
     "id": 9509,
-    "name": "Caught Mob Frost_Wraith Default"
+    "name": "Orange Paint Bow|meta|charging4"
   },
   {
     "id": 9510,
-    "name": "Caught Mob Frost_Wraith Tattered"
+    "name": "Magenta Paint Bow"
   },
   {
     "id": 9511,
-    "name": "Caught Mob Frost_Wraith Frostking"
+    "name": "Magenta Paint Bow|meta|charging2"
   },
   {
     "id": 9512,
-    "name": "Caught Mob Frost_Wraith Accursed"
+    "name": "Magenta Paint Bow|meta|charging3"
   },
   {
     "id": 9513,
-    "name": "Caught Mob Draugr_Reaver Default"
+    "name": "Magenta Paint Bow|meta|charging4"
   },
   {
     "id": 9514,
-    "name": "Caught Mob Stalker Default"
+    "name": "Lime Paint Bow"
   },
   {
     "id": 9515,
-    "name": "Caught Mob Stalker Crimson"
+    "name": "Lime Paint Bow|meta|charging2"
   },
   {
     "id": 9516,
-    "name": "Caught Mob Stalker Frost"
+    "name": "Lime Paint Bow|meta|charging3"
   },
   {
     "id": 9517,
-    "name": "Caught Mob Stalker Void"
+    "name": "Lime Paint Bow|meta|charging4"
   },
   {
     "id": 9518,
-    "name": "Caught Mob Crone Default"
+    "name": "Light Gray Paint Bow"
   },
   {
     "id": 9519,
-    "name": "Caught Mob Iron_Guardian Default"
+    "name": "Light Gray Paint Bow|meta|charging2"
   },
   {
     "id": 9520,
-    "name": "Caught Mob Gold_Guardian Default"
+    "name": "Light Gray Paint Bow|meta|charging3"
   },
   {
     "id": 9521,
-    "name": "Caught Mob Diamond_Guardian Default"
+    "name": "Light Gray Paint Bow|meta|charging4"
   },
   {
     "id": 9522,
-    "name": "Caught Mob Moonstone_Guardian Default"
+    "name": "Light Blue Paint Bow"
   },
   {
     "id": 9523,
-    "name": "Caught Mob Tiki_Terror Default"
+    "name": "Light Blue Paint Bow|meta|charging2"
   },
   {
     "id": 9524,
-    "name": "Caught Mob Tiki_Terror Titan"
+    "name": "Light Blue Paint Bow|meta|charging3"
   },
   {
     "id": 9525,
-    "name": "Caught Mob Tiki_Terror Tormentor"
+    "name": "Light Blue Paint Bow|meta|charging4"
   },
   {
     "id": 9526,
-    "name": "Caught Mob Tiki_Terror Tyrant"
+    "name": "Green Paint Bow"
   },
   {
     "id": 9527,
-    "name": "Caught Mob NPC Default"
+    "name": "Green Paint Bow|meta|charging2"
   },
   {
     "id": 9528,
-    "name": "Caught Mob NPC Emma"
+    "name": "Green Paint Bow|meta|charging3"
   },
   {
     "id": 9529,
-    "name": "Caught Mob NPC Leo"
+    "name": "Green Paint Bow|meta|charging4"
   },
   {
     "id": 9530,
-    "name": "Caught Mob NPC Isabel"
+    "name": "Gray Paint Bow"
   },
   {
     "id": 9531,
-    "name": "Caught Mob NPC Sanjay"
+    "name": "Gray Paint Bow|meta|charging2"
   },
   {
     "id": 9532,
-    "name": "Caught Mob NPC Imara"
+    "name": "Gray Paint Bow|meta|charging3"
   },
   {
     "id": 9533,
-    "name": "Caught Mob NPC Enoch"
+    "name": "Gray Paint Bow|meta|charging4"
   },
   {
     "id": 9534,
-    "name": "Caught Mob NPC Sara"
+    "name": "Cyan Paint Bow"
   },
   {
     "id": 9535,
-    "name": "Caught Mob NPC Carmen"
+    "name": "Cyan Paint Bow|meta|charging2"
   },
   {
     "id": 9536,
-    "name": "Caught Mob NPC Chef"
+    "name": "Cyan Paint Bow|meta|charging3"
   },
   {
     "id": 9537,
-    "name": "Caught Mob 67 Default"
+    "name": "Cyan Paint Bow|meta|charging4"
   },
   {
     "id": 9538,
-    "name": "Caught Mob Bobino_Musculino Default"
+    "name": "Brown Paint Bow"
   },
   {
     "id": 9539,
-    "name": "Caught Mob Capitano_Explovissimo Default"
+    "name": "Brown Paint Bow|meta|charging2"
   },
   {
     "id": 9540,
-    "name": "Caught Mob Desert_Fennec Default"
+    "name": "Brown Paint Bow|meta|charging3"
   },
   {
     "id": 9541,
-    "name": "Caught Mob Armour_Collector Default"
+    "name": "Brown Paint Bow|meta|charging4"
   },
   {
     "id": 9542,
-    "name": "Caught Mob Furnace_Knight Default"
+    "name": "Blue Paint Bow"
   },
   {
     "id": 9543,
-    "name": "Caught Mob Lil_Knight Default"
+    "name": "Blue Paint Bow|meta|charging2"
   },
   {
     "id": 9544,
-    "name": "Caught Mob Glass_Gremlin Default"
+    "name": "Blue Paint Bow|meta|charging3"
   },
   {
     "id": 9545,
-    "name": "Caught Mob Glass_Bro Default"
+    "name": "Blue Paint Bow|meta|charging4"
   },
   {
     "id": 9546,
-    "name": "Caught Mob Lord_Vulcan Default"
+    "name": "Black Paint Bow"
   },
   {
     "id": 9547,
-    "name": "Caught Mob Zombie Default"
+    "name": "Black Paint Bow|meta|charging2"
   },
   {
     "id": 9548,
-    "name": "Caught Mob Skeleton Default"
+    "name": "Black Paint Bow|meta|charging3"
   },
   {
     "id": 9549,
-    "name": "Caught Mob Mummy Default"
+    "name": "Black Paint Bow|meta|charging4"
   },
   {
     "id": 9550,
-    "name": "Caught Mob Scorpion Default"
+    "name": "Pig Spawn Orb"
   },
   {
     "id": 9551,
-    "name": "Caught Mob Vulcanite Default"
+    "name": "Cow Spawn Orb"
   },
   {
     "id": 9552,
-    "name": "Caught Mob Evil_Tome Default"
+    "name": "Sheep Spawn Orb"
   },
   {
     "id": 9553,
-    "name": "Caught Mob Magma_Toad Default"
+    "name": "Horse Spawn Orb"
   },
   {
     "id": 9554,
-    "name": "Timed Spike Bomb"
+    "name": "Camel Spawn Orb"
   },
   {
     "id": 9555,
-    "name": "Timed Spike Bomb|meta|charging2"
+    "name": "Iron Goofy Golem Spawn Orb"
   },
   {
     "id": 9556,
-    "name": "Timed Spike Bomb|meta|charging3"
+    "name": "Gold Goofy Golem Spawn Orb"
   },
   {
     "id": 9557,
-    "name": "Timed Spike Bomb|meta|charging4"
+    "name": "Diamond Goofy Golem Spawn Orb"
   },
   {
     "id": 9558,
-    "name": "Toxin Ball"
+    "name": "Moonstone Goofy Golem Spawn Orb"
   },
   {
     "id": 9559,
-    "name": "Aura XP Fragment"
+    "name": "Deer Spawn Orb"
   },
   {
     "id": 9560,
-    "name": "Aura XP Orb"
+    "name": "Slime Spawn Orb"
   },
   {
     "id": 9561,
-    "name": "Aura XP Potion"
+    "name": "Wolf Spawn Orb"
   },
   {
     "id": 9562,
-    "name": "Aura XP Potion II"
+    "name": "Wildcat Spawn Orb"
   },
   {
     "id": 9563,
-    "name": "Splash Aura XP Potion"
+    "name": "Spirit Golem Spawn Orb"
   },
   {
     "id": 9564,
-    "name": "Splash Aura XP Potion II"
+    "name": "Spirit Wolf Spawn Orb"
   },
   {
     "id": 9565,
-    "name": "Arrow of Aura XP"
+    "name": "Spirit Bear Spawn Orb"
   },
   {
     "id": 9566,
-    "name": "Firecracker"
+    "name": "Spirit Stag Spawn Orb"
   },
   {
     "id": 9567,
-    "name": "Rainbow Firecracker"
+    "name": "Spirit Gorilla Spawn Orb"
   },
   {
     "id": 9568,
-    "name": "Yellow Firecracker"
+    "name": "Bear Spawn Orb"
   },
   {
     "id": 9569,
-    "name": "White Firecracker"
+    "name": "Stag Spawn Orb"
   },
   {
     "id": 9570,
-    "name": "Red Firecracker"
+    "name": "Gold Watermelon Stag Spawn Orb"
   },
   {
     "id": 9571,
-    "name": "Purple Firecracker"
+    "name": "Gorilla Spawn Orb"
   },
   {
     "id": 9572,
-    "name": "Pink Firecracker"
+    "name": "Cave Golem Spawn Orb"
   },
   {
     "id": 9573,
-    "name": "Orange Firecracker"
+    "name": "Draugr Zombie Spawn Orb"
   },
   {
     "id": 9574,
-    "name": "Magenta Firecracker"
+    "name": "Draugr Skeleton Spawn Orb"
   },
   {
     "id": 9575,
-    "name": "Lime Firecracker"
+    "name": "Frost Golem Spawn Orb"
   },
   {
     "id": 9576,
-    "name": "Light Gray Firecracker"
+    "name": "Frost Zombie Spawn Orb"
   },
   {
     "id": 9577,
-    "name": "Light Blue Firecracker"
+    "name": "Frost Skeleton Spawn Orb"
   },
   {
     "id": 9578,
-    "name": "Green Firecracker"
+    "name": "Draugr Knight Spawn Orb"
   },
   {
     "id": 9579,
-    "name": "Gray Firecracker"
+    "name": "Draugr Huntress Spawn Orb"
   },
   {
     "id": 9580,
-    "name": "Cyan Firecracker"
+    "name": "Magma Golem Spawn Orb"
   },
   {
     "id": 9581,
-    "name": "Brown Firecracker"
+    "name": "Draugr Warper Spawn Orb"
   },
   {
     "id": 9582,
-    "name": "Blue Firecracker"
+    "name": "Frost Wraith Spawn Orb"
   },
   {
     "id": 9583,
-    "name": "Black Firecracker"
+    "name": "Draugr Reaver Spawn Orb"
   },
   {
     "id": 9584,
-    "name": "Firecracker Pebble"
+    "name": "Stalker Spawn Orb"
   },
   {
     "id": 9585,
-    "name": "Rainbow Firecracker Pebble"
+    "name": "Crone Spawn Orb"
   },
   {
     "id": 9586,
-    "name": "Yellow Firecracker Pebble"
+    "name": "Iron Guardian Spawn Orb"
   },
   {
     "id": 9587,
-    "name": "White Firecracker Pebble"
+    "name": "Gold Guardian Spawn Orb"
   },
   {
     "id": 9588,
-    "name": "Red Firecracker Pebble"
+    "name": "Diamond Guardian Spawn Orb"
   },
   {
     "id": 9589,
-    "name": "Purple Firecracker Pebble"
+    "name": "Moonstone Guardian Spawn Orb"
   },
   {
     "id": 9590,
-    "name": "Pink Firecracker Pebble"
+    "name": "Tiki Terror Spawn Orb"
   },
   {
     "id": 9591,
-    "name": "Orange Firecracker Pebble"
+    "name": "Mob Catcher"
   },
   {
     "id": 9592,
-    "name": "Magenta Firecracker Pebble"
+    "name": "Caught Mob Pig Default"
   },
   {
     "id": 9593,
-    "name": "Lime Firecracker Pebble"
+    "name": "Caught Mob Cow Default"
   },
   {
     "id": 9594,
-    "name": "Light Gray Firecracker Pebble"
+    "name": "Caught Mob Cow Cream"
   },
   {
     "id": 9595,
-    "name": "Light Blue Firecracker Pebble"
+    "name": "Caught Mob Sheep Default"
   },
   {
     "id": 9596,
-    "name": "Green Firecracker Pebble"
+    "name": "Caught Mob Sheep Black"
   },
   {
     "id": 9597,
-    "name": "Gray Firecracker Pebble"
+    "name": "Caught Mob Sheep Red"
   },
   {
     "id": 9598,
-    "name": "Cyan Firecracker Pebble"
+    "name": "Caught Mob Sheep Orange"
   },
   {
     "id": 9599,
-    "name": "Brown Firecracker Pebble"
+    "name": "Caught Mob Sheep Pink"
   },
   {
     "id": 9600,
-    "name": "Blue Firecracker Pebble"
+    "name": "Caught Mob Sheep Purple"
   },
   {
     "id": 9601,
-    "name": "Black Firecracker Pebble"
+    "name": "Caught Mob Sheep Yellow"
   },
   {
     "id": 9602,
-    "name": "WorldBuilder Wand"
+    "name": "Caught Mob Sheep Blue"
   },
   {
     "id": 9603,
-    "name": "Red Strongfish"
+    "name": "Caught Mob Sheep Brown"
   },
   {
     "id": 9604,
-    "name": "Green Strongfish"
+    "name": "Caught Mob Sheep Cyan"
   },
   {
     "id": 9605,
-    "name": "Moon Strongfish"
+    "name": "Caught Mob Sheep Gray"
   },
   {
     "id": 9606,
-    "name": "Wheatfish"
+    "name": "Caught Mob Sheep Green"
   },
   {
     "id": 9607,
-    "name": "Moonfish"
+    "name": "Caught Mob Sheep Lightblue"
   },
   {
     "id": 9608,
-    "name": "Bombfish"
+    "name": "Caught Mob Sheep Lightgray"
   },
   {
     "id": 9609,
-    "name": "Boomerang Fish"
+    "name": "Caught Mob Sheep Lime"
   },
   {
     "id": 9610,
-    "name": "Root Flounder"
+    "name": "Caught Mob Sheep Magenta"
   },
   {
     "id": 9611,
-    "name": "Abyss Carp"
+    "name": "Caught Mob Horse Default"
   },
   {
     "id": 9612,
-    "name": "Boulder Bass"
+    "name": "Caught Mob Horse Black"
   },
   {
     "id": 9613,
-    "name": "Barnaclejaw"
+    "name": "Caught Mob Horse Brown"
   },
   {
     "id": 9614,
-    "name": "Crystalized Wheatfish"
+    "name": "Caught Mob Horse Cream"
   },
   {
     "id": 9615,
-    "name": "Darter"
+    "name": "Caught Mob Camel Default"
   },
   {
     "id": 9616,
-    "name": "Shadow Darter"
+    "name": "Caught Mob Camel Brown"
   },
   {
     "id": 9617,
-    "name": "Electric Eel"
+    "name": "Caught Mob Iron_Goofy_Golem Default"
   },
   {
     "id": 9618,
-    "name": "Grass Snapper"
+    "name": "Caught Mob Iron_Goofy_Golem Flaking"
   },
   {
     "id": 9619,
-    "name": "Jungle Spinefish"
+    "name": "Caught Mob Iron_Goofy_Golem Patchy"
   },
   {
     "id": 9620,
-    "name": "Mangler Catfish"
+    "name": "Caught Mob Iron_Goofy_Golem Shedding"
   },
   {
     "id": 9621,
-    "name": "Mossback Arapaima"
+    "name": "Caught Mob Iron_Goofy_Golem Bare"
   },
   {
     "id": 9622,
-    "name": "Sandbelly Piranha"
+    "name": "Caught Mob Iron_Goofy_Golem Stone"
   },
   {
     "id": 9623,
-    "name": "Shadeback Ray"
+    "name": "Caught Mob Gold_Goofy_Golem Default"
   },
   {
     "id": 9624,
-    "name": "Mudbelly Tilapia"
+    "name": "Caught Mob Gold_Goofy_Golem Flaking"
   },
   {
     "id": 9625,
-    "name": "Mireback Carp"
+    "name": "Caught Mob Gold_Goofy_Golem Patchy"
   },
   {
     "id": 9626,
-    "name": "Rotslab Eel"
+    "name": "Caught Mob Gold_Goofy_Golem Shedding"
   },
   {
     "id": 9627,
-    "name": "Aether Minnow"
+    "name": "Caught Mob Gold_Goofy_Golem Bare"
   },
   {
     "id": 9628,
-    "name": "Murkborne Ray"
+    "name": "Caught Mob Gold_Goofy_Golem Stone"
   },
   {
     "id": 9629,
-    "name": "Eldertide Leviathan"
+    "name": "Caught Mob Diamond_Goofy_Golem Default"
   },
   {
     "id": 9630,
-    "name": "Oarfish"
+    "name": "Caught Mob Diamond_Goofy_Golem Flaking"
   },
   {
     "id": 9631,
-    "name": "Alpha Moon Strongfish"
+    "name": "Caught Mob Diamond_Goofy_Golem Patchy"
   },
   {
     "id": 9632,
-    "name": "Bamboo Catfish"
+    "name": "Caught Mob Diamond_Goofy_Golem Shedding"
   },
   {
     "id": 9633,
-    "name": "Blackwater Bream"
+    "name": "Caught Mob Diamond_Goofy_Golem Bare"
   },
   {
     "id": 9634,
-    "name": "Blackwater Leviathan"
+    "name": "Caught Mob Diamond_Goofy_Golem Stone"
   },
   {
     "id": 9635,
-    "name": "Boned Sturgeon"
+    "name": "Caught Mob Moonstone_Goofy_Golem Default"
   },
   {
     "id": 9636,
-    "name": "Bull Shark"
+    "name": "Caught Mob Moonstone_Goofy_Golem Flaking"
   },
   {
     "id": 9637,
-    "name": "Channel Sawfish"
+    "name": "Caught Mob Moonstone_Goofy_Golem Patchy"
   },
   {
     "id": 9638,
-    "name": "Coastal Mullet"
+    "name": "Caught Mob Moonstone_Goofy_Golem Shedding"
   },
   {
     "id": 9639,
-    "name": "Coelacanth"
+    "name": "Caught Mob Moonstone_Goofy_Golem Bare"
   },
   {
     "id": 9640,
-    "name": "Driftwood Catfish"
+    "name": "Caught Mob Moonstone_Goofy_Golem Stone"
   },
   {
     "id": 9641,
-    "name": "Eagle Ray"
+    "name": "Caught Mob Deer Default"
   },
   {
     "id": 9642,
-    "name": "Giant Grouper"
+    "name": "Caught Mob Slime Default"
   },
   {
     "id": 9643,
-    "name": "Giant Moray"
+    "name": "Caught Mob Wolf Default"
   },
   {
     "id": 9644,
-    "name": "Giant Stingray"
+    "name": "Caught Mob Wolf White"
   },
   {
     "id": 9645,
-    "name": "Golden Mahseer"
+    "name": "Caught Mob Wolf Brown"
   },
   {
     "id": 9646,
-    "name": "Greenfin Loach"
+    "name": "Caught Mob Wolf Grey"
   },
   {
     "id": 9647,
-    "name": "Mangrove Herring"
+    "name": "Caught Mob Wolf Spectral"
   },
   {
     "id": 9648,
-    "name": "Moonlit Boomerang Fish"
+    "name": "Caught Mob Wildcat Default"
   },
   {
     "id": 9649,
-    "name": "Moonstone Pupfish"
+    "name": "Caught Mob Wildcat Tabby"
   },
   {
     "id": 9650,
-    "name": "Mudline Perch"
+    "name": "Caught Mob Wildcat Grey"
   },
   {
     "id": 9651,
-    "name": "Murk Stingray"
+    "name": "Caught Mob Wildcat Black"
   },
   {
     "id": 9652,
-    "name": "Needlefish"
+    "name": "Caught Mob Wildcat Calico"
   },
   {
     "id": 9653,
-    "name": "Nomai Moray"
+    "name": "Caught Mob Wildcat Siamese"
   },
   {
     "id": 9654,
-    "name": "Pearlescent Moonfish"
+    "name": "Caught Mob Wildcat Leopard"
   },
   {
     "id": 9655,
-    "name": "Rainbow Guppy"
+    "name": "Caught Mob Spirit_Golem Default"
   },
   {
     "id": 9656,
-    "name": "Red Snapper"
+    "name": "Caught Mob Spirit_Wolf Default"
   },
   {
     "id": 9657,
-    "name": "Reedglass Minnow"
+    "name": "Caught Mob Spirit_Bear Default"
   },
   {
     "id": 9658,
-    "name": "Reef Sardine"
+    "name": "Caught Mob Spirit_Stag Default"
   },
   {
     "id": 9659,
-    "name": "Root Perch"
+    "name": "Caught Mob Spirit_Gorilla Default"
   },
   {
     "id": 9660,
-    "name": "Rust Scad"
+    "name": "Caught Mob Bear Default"
   },
   {
     "id": 9661,
-    "name": "Seahorse"
+    "name": "Caught Mob Stag Default"
   },
   {
     "id": 9662,
-    "name": "Snakehead"
+    "name": "Caught Mob Gold_Watermelon_Stag Default"
   },
   {
     "id": 9663,
-    "name": "Spined Stickleback"
+    "name": "Caught Mob Gorilla Default"
   },
   {
     "id": 9664,
-    "name": "Stone Grouper"
+    "name": "Caught Mob Cave_Golem Default"
   },
   {
     "id": 9665,
-    "name": "Sumpback Carp"
+    "name": "Caught Mob Cave_Golem Iron"
   },
   {
     "id": 9666,
-    "name": "Sunset Minnow"
+    "name": "Caught Mob Cave_Golem Corrupted"
   },
   {
     "id": 9667,
-    "name": "Tarpon"
+    "name": "Caught Mob Draugr_Zombie Default"
   },
   {
     "id": 9668,
-    "name": "Threadfin Bream"
+    "name": "Caught Mob Draugr_Zombie Longhairchestplate"
   },
   {
     "id": 9669,
-    "name": "Tri-Pointed Needlefish"
+    "name": "Caught Mob Draugr_Zombie Longhairclothed"
   },
   {
     "id": 9670,
-    "name": "Game Dev Fish"
+    "name": "Caught Mob Draugr_Zombie Shorthairclothed"
   },
   {
     "id": 9671,
-    "name": "Armoured Searobin"
+    "name": "Caught Mob Draugr_Zombie Flower"
   },
   {
     "id": 9672,
-    "name": "Ash Lionfish"
+    "name": "Caught Mob Draugr_Zombie Flower2"
   },
   {
     "id": 9673,
-    "name": "Barefrost Toothfish"
+    "name": "Caught Mob Draugr_Zombie Mushroom"
   },
   {
     "id": 9674,
-    "name": "Blackfin Icefish"
+    "name": "Caught Mob Draugr_Zombie Vine"
   },
   {
     "id": 9675,
-    "name": "Basalt Pipefish"
+    "name": "Caught Mob Draugr_Zombie Vine2"
   },
   {
     "id": 9676,
-    "name": "Brimstone Spikefish"
+    "name": "Caught Mob Draugr_Zombie Corrupted"
   },
   {
     "id": 9677,
-    "name": "Cinder Leviathan"
+    "name": "Caught Mob Draugr_Zombie Corrupted2"
   },
   {
     "id": 9678,
-    "name": "Crowned Flame Angelfish"
+    "name": "Caught Mob Draugr_Skeleton Default"
   },
   {
     "id": 9679,
-    "name": "Deepwater Lanternfish"
+    "name": "Caught Mob Frost_Golem Default"
   },
   {
     "id": 9680,
-    "name": "Driftice Capelin"
+    "name": "Caught Mob Frost_Zombie Default"
   },
   {
     "id": 9681,
-    "name": "Ember Chub"
+    "name": "Caught Mob Frost_Zombie Longhairchestplate"
   },
   {
     "id": 9682,
-    "name": "Embermark Wrasse"
+    "name": "Caught Mob Frost_Zombie Shorthairclothed"
   },
   {
     "id": 9683,
-    "name": "Eviota Vader"
+    "name": "Caught Mob Frost_Skeleton Default"
   },
   {
     "id": 9684,
-    "name": "Frost Herring"
+    "name": "Caught Mob Draugr_Knight Default"
   },
   {
     "id": 9685,
-    "name": "Frost Wolf Eel"
+    "name": "Caught Mob Draugr_Huntress Default"
   },
   {
     "id": 9686,
-    "name": "Frostpaint Notie"
+    "name": "Caught Mob Draugr_Huntress Chainmail"
   },
   {
     "id": 9687,
-    "name": "Frozen Grenadier"
+    "name": "Caught Mob Magma_Golem Default"
   },
   {
     "id": 9688,
-    "name": "Giant Trevally"
+    "name": "Caught Mob Draugr_Warper Default"
   },
   {
     "id": 9689,
-    "name": "Glacial Lanternfish"
+    "name": "Caught Mob Frost_Wraith Default"
   },
   {
     "id": 9690,
-    "name": "Glacial Silverfish"
+    "name": "Caught Mob Frost_Wraith Tattered"
   },
   {
     "id": 9691,
-    "name": "Heatwarp Flounder"
+    "name": "Caught Mob Frost_Wraith Frostking"
   },
   {
     "id": 9692,
-    "name": "Hatchetfish"
+    "name": "Caught Mob Frost_Wraith Accursed"
   },
   {
     "id": 9693,
-    "name": "Ice Spined Notothenia"
+    "name": "Caught Mob Draugr_Reaver Default"
   },
   {
     "id": 9694,
-    "name": "Iceshelf Skate"
+    "name": "Caught Mob Stalker Default"
   },
   {
     "id": 9695,
-    "name": "Icy Sculpin"
+    "name": "Caught Mob Stalker Crimson"
   },
   {
     "id": 9696,
-    "name": "Lavaflow Trout"
+    "name": "Caught Mob Stalker Frost"
   },
   {
     "id": 9697,
-    "name": "Lavawake Slopefish"
+    "name": "Caught Mob Stalker Void"
   },
   {
     "id": 9698,
-    "name": "Magma Sardinella"
+    "name": "Caught Mob Crone Default"
   },
   {
     "id": 9699,
-    "name": "Magma Trout"
+    "name": "Caught Mob Iron_Guardian Default"
   },
   {
     "id": 9700,
-    "name": "Marbled Moray Cod"
+    "name": "Caught Mob Gold_Guardian Default"
   },
   {
     "id": 9701,
-    "name": "Molten Lotella Cod"
+    "name": "Caught Mob Diamond_Guardian Default"
   },
   {
     "id": 9702,
-    "name": "Northern Wolffish"
+    "name": "Caught Mob Moonstone_Guardian Default"
   },
   {
     "id": 9703,
-    "name": "Paleice Rockcod"
+    "name": "Caught Mob Tiki_Terror Default"
   },
   {
     "id": 9704,
-    "name": "Permafrost Halibut"
+    "name": "Caught Mob Tiki_Terror Titan"
   },
   {
     "id": 9705,
-    "name": "Pithead"
+    "name": "Caught Mob Tiki_Terror Tormentor"
   },
   {
     "id": 9706,
-    "name": "Polarflash Electron"
+    "name": "Caught Mob Tiki_Terror Tyrant"
   },
   {
     "id": 9707,
-    "name": "Pyroclast Eel"
+    "name": "Caught Mob NPC Default"
   },
   {
     "id": 9708,
-    "name": "Pyroscale Grouper"
+    "name": "Caught Mob NPC Emma"
   },
   {
     "id": 9709,
-    "name": "Red Pyreside"
+    "name": "Caught Mob NPC Leo"
   },
   {
     "id": 9710,
-    "name": "Rimesnouted Lancetfish"
+    "name": "Caught Mob NPC Isabel"
   },
   {
     "id": 9711,
-    "name": "Scorched Sunfish"
+    "name": "Caught Mob NPC Sanjay"
   },
   {
     "id": 9712,
-    "name": "Scored Dace"
+    "name": "Caught Mob NPC Imara"
   },
   {
     "id": 9713,
-    "name": "Silver Dragonfish"
+    "name": "Caught Mob NPC Enoch"
   },
   {
     "id": 9714,
-    "name": "Snow Haddock"
+    "name": "Caught Mob NPC Sara"
   },
   {
     "id": 9715,
-    "name": "Volcanic Catfish"
+    "name": "Caught Mob NPC Carmen"
   },
   {
     "id": 9716,
-    "name": "Volcanic Semperi"
+    "name": "Caught Mob NPC Chef"
   },
   {
     "id": 9717,
-    "name": "Rusty Rod"
+    "name": "Caught Mob 67 Default"
   },
   {
     "id": 9718,
-    "name": "Lucky Rod"
+    "name": "Caught Mob Bobino_Musculino Default"
   },
   {
     "id": 9719,
-    "name": "Sturdy Rod"
+    "name": "Caught Mob Capitano_Explovissimo Default"
   },
   {
     "id": 9720,
-    "name": "Jungle Rod"
+    "name": "Caught Mob Desert_Fennec Default"
   },
   {
     "id": 9721,
-    "name": "Draugr Rod"
+    "name": "Caught Mob Armour_Collector Default"
   },
   {
     "id": 9722,
-    "name": "Cursed Rod"
+    "name": "Caught Mob Furnace_Knight Default"
   },
   {
     "id": 9723,
-    "name": "Tangle Resistant Rod"
+    "name": "Caught Mob Lil_Knight Default"
   },
   {
     "id": 9724,
-    "name": "Speed Rod"
+    "name": "Caught Mob Glass_Gremlin Default"
   },
   {
     "id": 9725,
-    "name": "Carbon Rod"
+    "name": "Caught Mob Glass_Bro Default"
   },
   {
     "id": 9726,
-    "name": "Deep Sea Rod"
+    "name": "Caught Mob Lord_Vulcan Default"
   },
   {
     "id": 9727,
-    "name": "Master Rod"
+    "name": "Caught Mob Zombie Default"
   },
   {
     "id": 9728,
-    "name": "Obsidian Rod"
+    "name": "Caught Mob Skeleton Default"
   },
   {
     "id": 9729,
-    "name": "Molten Magma Rod"
+    "name": "Caught Mob Mummy Default"
   },
   {
     "id": 9730,
-    "name": "Frost Rod"
+    "name": "Caught Mob Scorpion Default"
   },
   {
     "id": 9731,
-    "name": "Black Ice Rod"
+    "name": "Caught Mob Vulcanite Default"
   },
   {
     "id": 9732,
-    "name": "Mythic Rod"
+    "name": "Caught Mob Evil_Tome Default"
   },
   {
     "id": 9733,
-    "name": "Acorn"
+    "name": "Caught Mob Magma_Toad Default"
   },
   {
     "id": 9734,
-    "name": "Acorn Jelly"
+    "name": "Timed Spike Bomb"
   },
   {
     "id": 9735,
-    "name": "Cow's Milk"
+    "name": "Timed Spike Bomb|meta|charging2"
   },
   {
     "id": 9736,
-    "name": "Cheese"
+    "name": "Timed Spike Bomb|meta|charging3"
   },
   {
     "id": 9737,
-    "name": "Caught Fish"
+    "name": "Timed Spike Bomb|meta|charging4"
   },
   {
     "id": 9738,
-    "name": "Fish Fillet"
+    "name": "Toxin Ball"
   },
   {
     "id": 9739,
-    "name": "Meaty Bone"
+    "name": "Aura XP Fragment"
   },
   {
     "id": 9740,
-    "name": "Blinding Pebble"
+    "name": "Aura XP Orb"
   },
   {
     "id": 9741,
-    "name": "Sheep's Milk"
+    "name": "Aura XP Potion"
   },
   {
     "id": 9742,
-    "name": "Yoghurt Pot"
+    "name": "Aura XP Potion II"
   },
   {
     "id": 9743,
-    "name": "Truffle"
+    "name": "Splash Aura XP Potion"
   },
   {
     "id": 9744,
-    "name": "Truffle Oil"
+    "name": "Splash Aura XP Potion II"
   },
   {
     "id": 9745,
-    "name": "Oats"
+    "name": "Arrow of Aura XP"
   },
   {
     "id": 9746,
-    "name": "Porridge"
+    "name": "Firecracker"
   },
   {
     "id": 9747,
-    "name": "Dates"
+    "name": "Rainbow Firecracker"
   },
   {
     "id": 9748,
-    "name": "Date Pudding"
+    "name": "Yellow Firecracker"
   },
   {
     "id": 9749,
-    "name": "Poop"
+    "name": "White Firecracker"
   },
   {
     "id": 9750,
-    "name": "Fertiliser"
+    "name": "Red Firecracker"
   },
   {
     "id": 9751,
-    "name": "Medkit"
+    "name": "Purple Firecracker"
   },
   {
     "id": 9752,
-    "name": "Wood Spear"
+    "name": "Pink Firecracker"
   },
   {
     "id": 9753,
-    "name": "Stone Spear"
+    "name": "Orange Firecracker"
   },
   {
     "id": 9754,
-    "name": "Iron Spear"
+    "name": "Magenta Firecracker"
   },
   {
     "id": 9755,
-    "name": "Gold Spear"
+    "name": "Lime Firecracker"
   },
   {
     "id": 9756,
-    "name": "Diamond Spear"
+    "name": "Light Gray Firecracker"
   },
   {
     "id": 9757,
-    "name": "Moonstone Spear"
+    "name": "Light Blue Firecracker"
   },
   {
     "id": 9758,
-    "name": "Wood Dagger"
+    "name": "Green Firecracker"
   },
   {
     "id": 9759,
-    "name": "Stone Dagger"
+    "name": "Gray Firecracker"
   },
   {
     "id": 9760,
-    "name": "Iron Dagger"
+    "name": "Cyan Firecracker"
   },
   {
     "id": 9761,
-    "name": "Gold Dagger"
+    "name": "Brown Firecracker"
   },
   {
     "id": 9762,
-    "name": "Diamond Dagger"
+    "name": "Blue Firecracker"
   },
   {
     "id": 9763,
-    "name": "Moonstone Dagger"
+    "name": "Black Firecracker"
   },
   {
     "id": 9764,
-    "name": "Wood Boomerang"
+    "name": "Firecracker Pebble"
   },
   {
     "id": 9765,
-    "name": "Stone Boomerang"
+    "name": "Rainbow Firecracker Pebble"
   },
   {
     "id": 9766,
-    "name": "Iron Boomerang"
+    "name": "Yellow Firecracker Pebble"
   },
   {
     "id": 9767,
-    "name": "Gold Boomerang"
+    "name": "White Firecracker Pebble"
   },
   {
     "id": 9768,
-    "name": "Diamond Boomerang"
+    "name": "Red Firecracker Pebble"
   },
   {
     "id": 9769,
-    "name": "Moonstone Boomerang"
+    "name": "Purple Firecracker Pebble"
   },
   {
     "id": 9770,
-    "name": "Wood Club"
+    "name": "Pink Firecracker Pebble"
   },
   {
     "id": 9771,
-    "name": "Stone Club"
+    "name": "Orange Firecracker Pebble"
   },
   {
     "id": 9772,
-    "name": "Iron Club"
+    "name": "Magenta Firecracker Pebble"
   },
   {
     "id": 9773,
-    "name": "Gold Club"
+    "name": "Lime Firecracker Pebble"
   },
   {
     "id": 9774,
-    "name": "Diamond Club"
+    "name": "Light Gray Firecracker Pebble"
   },
   {
     "id": 9775,
-    "name": "Moonstone Club"
+    "name": "Light Blue Firecracker Pebble"
   },
   {
     "id": 9776,
-    "name": "Wood Mace"
+    "name": "Green Firecracker Pebble"
   },
   {
     "id": 9777,
-    "name": "Stone Mace"
+    "name": "Gray Firecracker Pebble"
   },
   {
     "id": 9778,
-    "name": "Iron Mace"
+    "name": "Cyan Firecracker Pebble"
   },
   {
     "id": 9779,
-    "name": "Gold Mace"
+    "name": "Brown Firecracker Pebble"
   },
   {
     "id": 9780,
-    "name": "Diamond Mace"
+    "name": "Blue Firecracker Pebble"
   },
   {
     "id": 9781,
-    "name": "Moonstone Mace"
+    "name": "Black Firecracker Pebble"
   },
   {
     "id": 9782,
-    "name": "Wood Whip"
+    "name": "WorldBuilder Wand"
   },
   {
     "id": 9783,
-    "name": "Stone Whip"
+    "name": "Red Strongfish"
   },
   {
     "id": 9784,
-    "name": "Iron Whip"
+    "name": "Green Strongfish"
   },
   {
     "id": 9785,
-    "name": "Gold Whip"
+    "name": "Moon Strongfish"
   },
   {
     "id": 9786,
-    "name": "Diamond Whip"
+    "name": "Wheatfish"
   },
   {
     "id": 9787,
-    "name": "Moonstone Whip"
+    "name": "Moonfish"
   },
   {
     "id": 9788,
-    "name": "Beef Stew"
+    "name": "Bombfish"
   },
   {
     "id": 9789,
-    "name": "Chicken"
+    "name": "Boomerang Fish"
   },
   {
     "id": 9790,
-    "name": "Coleslaw"
+    "name": "Root Flounder"
   },
   {
     "id": 9791,
-    "name": "Egg"
+    "name": "Abyss Carp"
   },
   {
     "id": 9792,
-    "name": "Fish N Chips"
+    "name": "Boulder Bass"
   },
   {
     "id": 9793,
-    "name": "Fried Rice"
+    "name": "Barnaclejaw"
   },
   {
     "id": 9794,
-    "name": "Lettuce"
+    "name": "Crystalized Wheatfish"
   },
   {
     "id": 9795,
-    "name": "Omelette"
+    "name": "Darter"
   },
   {
     "id": 9796,
-    "name": "Onion"
+    "name": "Shadow Darter"
   },
   {
     "id": 9797,
-    "name": "Red Cabbage"
+    "name": "Electric Eel"
   },
   {
     "id": 9798,
-    "name": "Roast Dinner"
+    "name": "Grass Snapper"
   },
   {
     "id": 9799,
-    "name": "Salad"
+    "name": "Jungle Spinefish"
   },
   {
     "id": 9800,
-    "name": "Stuffed Pepper"
+    "name": "Mangler Catfish"
   },
   {
     "id": 9801,
-    "name": "Sushi"
+    "name": "Mossback Arapaima"
   },
   {
     "id": 9802,
-    "name": "Tomato"
+    "name": "Sandbelly Piranha"
   },
   {
     "id": 9803,
-    "name": "Vegetable Soup"
+    "name": "Shadeback Ray"
   },
   {
     "id": 9804,
-    "name": "Common Lottery Ticket"
+    "name": "Mudbelly Tilapia"
   },
   {
     "id": 9805,
-    "name": "Uncommon Lottery Ticket"
+    "name": "Mireback Carp"
   },
   {
     "id": 9806,
-    "name": "Rare Lottery Ticket"
+    "name": "Rotslab Eel"
   },
   {
     "id": 9807,
-    "name": "Epic Lottery Ticket"
+    "name": "Aether Minnow"
   },
   {
     "id": 9808,
-    "name": "Legendary Lottery Ticket"
+    "name": "Murkborne Ray"
   },
   {
     "id": 9809,
-    "name": "Wood Clock"
+    "name": "Eldertide Leviathan"
   },
   {
     "id": 9810,
-    "name": "Wood Clock|meta|midnight"
+    "name": "Oarfish"
   },
   {
     "id": 9811,
-    "name": "Wood Clock|meta|late_night"
+    "name": "Alpha Moon Strongfish"
   },
   {
     "id": 9812,
-    "name": "Wood Clock|meta|sunrise"
+    "name": "Bamboo Catfish"
   },
   {
     "id": 9813,
-    "name": "Wood Clock|meta|early_day"
+    "name": "Blackwater Bream"
   },
   {
     "id": 9814,
-    "name": "Wood Clock|meta|late_day"
+    "name": "Blackwater Leviathan"
   },
   {
     "id": 9815,
-    "name": "Wood Clock|meta|sunset"
+    "name": "Boned Sturgeon"
   },
   {
     "id": 9816,
-    "name": "Wood Clock|meta|early_night"
+    "name": "Bull Shark"
   },
   {
     "id": 9817,
-    "name": "Gold Clock"
+    "name": "Channel Sawfish"
   },
   {
     "id": 9818,
-    "name": "Gold Clock|meta|midnight"
+    "name": "Coastal Mullet"
   },
   {
     "id": 9819,
-    "name": "Gold Clock|meta|late_night"
+    "name": "Coelacanth"
   },
   {
     "id": 9820,
-    "name": "Gold Clock|meta|sunrise"
+    "name": "Driftwood Catfish"
   },
   {
     "id": 9821,
-    "name": "Gold Clock|meta|early_day"
+    "name": "Eagle Ray"
   },
   {
     "id": 9822,
-    "name": "Gold Clock|meta|late_day"
+    "name": "Giant Grouper"
   },
   {
     "id": 9823,
-    "name": "Gold Clock|meta|sunset"
+    "name": "Giant Moray"
   },
   {
     "id": 9824,
-    "name": "Gold Clock|meta|early_night"
+    "name": "Giant Stingray"
   },
   {
     "id": 9825,
-    "name": "Lucky Sword Upgrade"
+    "name": "Golden Mahseer"
   },
   {
     "id": 9826,
-    "name": "Lucky Armour Upgrade"
+    "name": "Greenfin Loach"
   },
   {
     "id": 9827,
-    "name": "Lucky Tools Upgrade"
+    "name": "Mangrove Herring"
   },
   {
     "id": 9828,
-    "name": "Lucky Clover"
+    "name": "Moonlit Boomerang Fish"
   },
   {
     "id": 9829,
-    "name": "Void Net"
+    "name": "Moonstone Pupfish"
   },
   {
     "id": 9830,
-    "name": "Lucky Bomb"
+    "name": "Mudline Perch"
   },
   {
     "id": 9831,
-    "name": "Unlucky Bomb"
+    "name": "Murk Stingray"
   },
   {
     "id": 9832,
-    "name": "Swap Orb"
+    "name": "Needlefish"
   },
   {
     "id": 9833,
-    "name": "Golden Lucky Clover"
+    "name": "Nomai Moray"
   },
   {
     "id": 9834,
-    "name": "Demolition Sticky Bomb Launcher"
+    "name": "Pearlescent Moonfish"
   },
   {
     "id": 9835,
-    "name": "Demolition Impact Grenade Launcher"
+    "name": "Rainbow Guppy"
   },
   {
     "id": 9836,
-    "name": "Demolition Sticky Charge Launcher"
+    "name": "Red Snapper"
   },
   {
     "id": 9837,
-    "name": "Demolition Cluster Bomb Launcher"
+    "name": "Reedglass Minnow"
   },
   {
     "id": 9838,
-    "name": "Demolition Rocket Launcher"
+    "name": "Reef Sardine"
   },
   {
     "id": 9839,
-    "name": "Still Water Bucket"
+    "name": "Root Perch"
   },
   {
     "id": 9840,
-    "name": "Still Lava Bucket"
+    "name": "Rust Scad"
   },
   {
     "id": 9841,
-    "name": "Amethite"
+    "name": "Seahorse"
   },
   {
     "id": 9842,
-    "name": "Amethite Fragment"
+    "name": "Snakehead"
   },
   {
     "id": 9843,
-    "name": "Amethite Pickaxe"
+    "name": "Spined Stickleback"
   },
   {
     "id": 9844,
-    "name": "Amethite Axe"
+    "name": "Stone Grouper"
   },
   {
     "id": 9845,
-    "name": "Amethite Spade"
+    "name": "Sumpback Carp"
   },
   {
     "id": 9846,
-    "name": "Amethite Sword"
+    "name": "Sunset Minnow"
   },
   {
     "id": 9847,
-    "name": "Amethite Hoe"
+    "name": "Tarpon"
   },
   {
     "id": 9848,
-    "name": "Amethite Helmet"
+    "name": "Threadfin Bream"
   },
   {
     "id": 9849,
-    "name": "Amethite Chestplate"
+    "name": "Tri-Pointed Needlefish"
   },
   {
     "id": 9850,
-    "name": "Amethite Leggings"
+    "name": "Game Dev Fish"
   },
   {
     "id": 9851,
-    "name": "Amethite Boots"
+    "name": "Armoured Searobin"
   },
   {
     "id": 9852,
-    "name": "Amethite Gauntlets"
+    "name": "Ash Lionfish"
   },
   {
     "id": 9853,
-    "name": "Amethite Bow"
+    "name": "Barefrost Toothfish"
   },
   {
     "id": 9854,
-    "name": "Amethite Bow|meta|charging2"
+    "name": "Blackfin Icefish"
   },
   {
     "id": 9855,
-    "name": "Amethite Bow|meta|charging3"
+    "name": "Basalt Pipefish"
   },
   {
     "id": 9856,
-    "name": "Amethite Bow|meta|charging4"
+    "name": "Brimstone Spikefish"
   },
   {
     "id": 9857,
-    "name": "Amethite Crossbow"
+    "name": "Cinder Leviathan"
   },
   {
     "id": 9858,
-    "name": "Amethite Crossbow|meta|charging2"
+    "name": "Crowned Flame Angelfish"
   },
   {
     "id": 9859,
-    "name": "Amethite Crossbow|meta|charging3"
+    "name": "Deepwater Lanternfish"
   },
   {
     "id": 9860,
-    "name": "Amethite Crossbow|meta|charging4"
+    "name": "Driftice Capelin"
   },
   {
     "id": 9861,
-    "name": "Amethite Crossbow Charged"
+    "name": "Ember Chub"
   },
   {
     "id": 9862,
-    "name": "Amethite Spear"
+    "name": "Embermark Wrasse"
   },
   {
     "id": 9863,
-    "name": "Amethite Dagger"
+    "name": "Eviota Vader"
   },
   {
     "id": 9864,
-    "name": "Amethite Boomerang"
+    "name": "Frost Herring"
   },
   {
     "id": 9865,
-    "name": "Amethite Club"
+    "name": "Frost Wolf Eel"
   },
   {
     "id": 9866,
-    "name": "Amethite Mace"
+    "name": "Frostpaint Notie"
   },
   {
     "id": 9867,
-    "name": "Amethite Whip"
+    "name": "Frozen Grenadier"
   },
   {
     "id": 9868,
-    "name": "Magmasteel"
+    "name": "Giant Trevally"
   },
   {
     "id": 9869,
-    "name": "Magmasteel Fragment"
+    "name": "Glacial Lanternfish"
   },
   {
     "id": 9870,
-    "name": "Magmasteel Pickaxe"
+    "name": "Glacial Silverfish"
   },
   {
     "id": 9871,
-    "name": "Magmasteel Axe"
+    "name": "Heatwarp Flounder"
   },
   {
     "id": 9872,
-    "name": "Magmasteel Spade"
+    "name": "Hatchetfish"
   },
   {
     "id": 9873,
-    "name": "Magmasteel Sword"
+    "name": "Ice Spined Notothenia"
   },
   {
     "id": 9874,
-    "name": "Magmasteel Hoe"
+    "name": "Iceshelf Skate"
   },
   {
     "id": 9875,
-    "name": "Magmasteel Helmet"
+    "name": "Icy Sculpin"
   },
   {
     "id": 9876,
-    "name": "Magmasteel Chestplate"
+    "name": "Lavaflow Trout"
   },
   {
     "id": 9877,
-    "name": "Magmasteel Leggings"
+    "name": "Lavawake Slopefish"
   },
   {
     "id": 9878,
-    "name": "Magmasteel Boots"
+    "name": "Magma Sardinella"
   },
   {
     "id": 9879,
-    "name": "Magmasteel Gauntlets"
+    "name": "Magma Trout"
   },
   {
     "id": 9880,
-    "name": "Magmasteel Bow"
+    "name": "Marbled Moray Cod"
   },
   {
     "id": 9881,
-    "name": "Magmasteel Bow|meta|charging2"
+    "name": "Molten Lotella Cod"
   },
   {
     "id": 9882,
-    "name": "Magmasteel Bow|meta|charging3"
+    "name": "Northern Wolffish"
   },
   {
     "id": 9883,
-    "name": "Magmasteel Bow|meta|charging4"
+    "name": "Paleice Rockcod"
   },
   {
     "id": 9884,
-    "name": "Magmasteel Crossbow"
+    "name": "Permafrost Halibut"
   },
   {
     "id": 9885,
-    "name": "Magmasteel Crossbow|meta|charging2"
+    "name": "Pithead"
   },
   {
     "id": 9886,
-    "name": "Magmasteel Crossbow|meta|charging3"
+    "name": "Polarflash Electron"
   },
   {
     "id": 9887,
-    "name": "Magmasteel Crossbow|meta|charging4"
+    "name": "Pyroclast Eel"
   },
   {
     "id": 9888,
-    "name": "Magmasteel Crossbow Charged"
+    "name": "Pyroscale Grouper"
   },
   {
     "id": 9889,
-    "name": "Magmasteel Spear"
+    "name": "Red Pyreside"
   },
   {
     "id": 9890,
-    "name": "Magmasteel Dagger"
+    "name": "Rimesnouted Lancetfish"
   },
   {
     "id": 9891,
-    "name": "Magmasteel Boomerang"
+    "name": "Scorched Sunfish"
   },
   {
     "id": 9892,
-    "name": "Magmasteel Club"
+    "name": "Scored Dace"
   },
   {
     "id": 9893,
-    "name": "Magmasteel Mace"
+    "name": "Silver Dragonfish"
   },
   {
     "id": 9894,
-    "name": "Magmasteel Whip"
+    "name": "Snow Haddock"
   },
   {
     "id": 9895,
-    "name": "Rubellite"
+    "name": "Volcanic Catfish"
   },
   {
     "id": 9896,
-    "name": "Rubellite Fragment"
+    "name": "Volcanic Semperi"
   },
   {
     "id": 9897,
-    "name": "Rubellite Pickaxe"
+    "name": "Rusty Rod"
   },
   {
     "id": 9898,
-    "name": "Rubellite Axe"
+    "name": "Lucky Rod"
   },
   {
     "id": 9899,
-    "name": "Rubellite Spade"
+    "name": "Sturdy Rod"
   },
   {
     "id": 9900,
-    "name": "Rubellite Sword"
+    "name": "Jungle Rod"
   },
   {
     "id": 9901,
-    "name": "Rubellite Hoe"
+    "name": "Draugr Rod"
   },
   {
     "id": 9902,
-    "name": "Rubellite Helmet"
+    "name": "Cursed Rod"
   },
   {
     "id": 9903,
-    "name": "Rubellite Chestplate"
+    "name": "Tangle Resistant Rod"
   },
   {
     "id": 9904,
-    "name": "Rubellite Leggings"
+    "name": "Speed Rod"
   },
   {
     "id": 9905,
-    "name": "Rubellite Boots"
+    "name": "Carbon Rod"
   },
   {
     "id": 9906,
-    "name": "Rubellite Gauntlets"
+    "name": "Deep Sea Rod"
   },
   {
     "id": 9907,
-    "name": "Rubellite Bow"
+    "name": "Master Rod"
   },
   {
     "id": 9908,
-    "name": "Rubellite Bow|meta|charging2"
+    "name": "Obsidian Rod"
   },
   {
     "id": 9909,
-    "name": "Rubellite Bow|meta|charging3"
+    "name": "Molten Magma Rod"
   },
   {
     "id": 9910,
-    "name": "Rubellite Bow|meta|charging4"
+    "name": "Frost Rod"
   },
   {
     "id": 9911,
-    "name": "Rubellite Crossbow"
+    "name": "Black Ice Rod"
   },
   {
     "id": 9912,
-    "name": "Rubellite Crossbow|meta|charging2"
+    "name": "Mythic Rod"
   },
   {
     "id": 9913,
-    "name": "Rubellite Crossbow|meta|charging3"
+    "name": "Acorn"
   },
   {
     "id": 9914,
-    "name": "Rubellite Crossbow|meta|charging4"
+    "name": "Acorn Jelly"
   },
   {
     "id": 9915,
-    "name": "Rubellite Crossbow Charged"
+    "name": "Cow's Milk"
   },
   {
     "id": 9916,
-    "name": "Rubellite Spear"
+    "name": "Cheese"
   },
   {
     "id": 9917,
-    "name": "Rubellite Dagger"
+    "name": "Caught Fish"
   },
   {
     "id": 9918,
-    "name": "Rubellite Boomerang"
+    "name": "Fish Fillet"
   },
   {
     "id": 9919,
-    "name": "Rubellite Club"
+    "name": "Meaty Bone"
   },
   {
     "id": 9920,
-    "name": "Rubellite Mace"
+    "name": "Blinding Pebble"
   },
   {
     "id": 9921,
-    "name": "Rubellite Whip"
+    "name": "Sheep's Milk"
   },
   {
     "id": 9922,
-    "name": "Serpentite"
+    "name": "Yoghurt Pot"
   },
   {
     "id": 9923,
-    "name": "Serpentite Fragment"
+    "name": "Truffle"
   },
   {
     "id": 9924,
-    "name": "Serpentite Pickaxe"
+    "name": "Truffle Oil"
   },
   {
     "id": 9925,
-    "name": "Serpentite Axe"
+    "name": "Oats"
   },
   {
     "id": 9926,
-    "name": "Serpentite Spade"
+    "name": "Porridge"
   },
   {
     "id": 9927,
-    "name": "Serpentite Sword"
+    "name": "Dates"
   },
   {
     "id": 9928,
-    "name": "Serpentite Hoe"
+    "name": "Date Pudding"
   },
   {
     "id": 9929,
-    "name": "Serpentite Helmet"
+    "name": "Poop"
   },
   {
     "id": 9930,
-    "name": "Serpentite Chestplate"
+    "name": "Fertiliser"
   },
   {
     "id": 9931,
-    "name": "Serpentite Leggings"
+    "name": "Medkit"
   },
   {
     "id": 9932,
-    "name": "Serpentite Boots"
+    "name": "Wood Spear"
   },
   {
     "id": 9933,
-    "name": "Serpentite Gauntlets"
+    "name": "Stone Spear"
   },
   {
     "id": 9934,
-    "name": "Serpentite Bow"
+    "name": "Iron Spear"
   },
   {
     "id": 9935,
-    "name": "Serpentite Bow|meta|charging2"
+    "name": "Gold Spear"
   },
   {
     "id": 9936,
-    "name": "Serpentite Bow|meta|charging3"
+    "name": "Diamond Spear"
   },
   {
     "id": 9937,
-    "name": "Serpentite Bow|meta|charging4"
+    "name": "Moonstone Spear"
   },
   {
     "id": 9938,
-    "name": "Serpentite Crossbow"
+    "name": "Wood Dagger"
   },
   {
     "id": 9939,
-    "name": "Serpentite Crossbow|meta|charging2"
+    "name": "Stone Dagger"
   },
   {
     "id": 9940,
-    "name": "Serpentite Crossbow|meta|charging3"
+    "name": "Iron Dagger"
   },
   {
     "id": 9941,
-    "name": "Serpentite Crossbow|meta|charging4"
+    "name": "Gold Dagger"
   },
   {
     "id": 9942,
-    "name": "Serpentite Crossbow Charged"
+    "name": "Diamond Dagger"
   },
   {
     "id": 9943,
-    "name": "Serpentite Spear"
+    "name": "Moonstone Dagger"
   },
   {
     "id": 9944,
-    "name": "Serpentite Dagger"
+    "name": "Wood Boomerang"
   },
   {
     "id": 9945,
-    "name": "Serpentite Boomerang"
+    "name": "Stone Boomerang"
   },
   {
     "id": 9946,
-    "name": "Serpentite Club"
+    "name": "Iron Boomerang"
   },
   {
     "id": 9947,
-    "name": "Serpentite Mace"
+    "name": "Gold Boomerang"
   },
   {
     "id": 9948,
-    "name": "Serpentite Whip"
+    "name": "Diamond Boomerang"
   },
   {
     "id": 9949,
-    "name": "Cursemetal Helmet"
+    "name": "Moonstone Boomerang"
   },
   {
     "id": 9950,
-    "name": "Cursemetal Chestplate"
+    "name": "Wood Club"
   },
   {
     "id": 9951,
-    "name": "Cursemetal Gauntlets"
+    "name": "Stone Club"
   },
   {
     "id": 9952,
-    "name": "Cursemetal Leggings"
+    "name": "Iron Club"
   },
   {
     "id": 9953,
-    "name": "Cursemetal Boots"
+    "name": "Gold Club"
   },
   {
     "id": 9954,
-    "name": "Kingly Amethite Helmet"
+    "name": "Diamond Club"
   },
   {
     "id": 9955,
-    "name": "Kingly Amethite Chestplate"
+    "name": "Moonstone Club"
   },
   {
     "id": 9956,
-    "name": "Kingly Amethite Gauntlets"
+    "name": "Wood Mace"
   },
   {
     "id": 9957,
-    "name": "Kingly Amethite Leggings"
+    "name": "Stone Mace"
   },
   {
     "id": 9958,
-    "name": "Kingly Amethite Boots"
+    "name": "Iron Mace"
   },
   {
     "id": 9959,
-    "name": "Kingly Diamond Helmet"
+    "name": "Gold Mace"
   },
   {
     "id": 9960,
-    "name": "Kingly Diamond Chestplate"
+    "name": "Diamond Mace"
   },
   {
     "id": 9961,
-    "name": "Kingly Diamond Gauntlets"
+    "name": "Moonstone Mace"
   },
   {
     "id": 9962,
-    "name": "Kingly Diamond Leggings"
+    "name": "Wood Whip"
   },
   {
     "id": 9963,
-    "name": "Kingly Diamond Boots"
+    "name": "Stone Whip"
   },
   {
     "id": 9964,
-    "name": "Sanguine Shard"
+    "name": "Iron Whip"
   },
   {
     "id": 9965,
-    "name": "Sanguine Sword"
+    "name": "Gold Whip"
   },
   {
     "id": 9966,
-    "name": "Sanguine Bow"
+    "name": "Diamond Whip"
   },
   {
     "id": 9967,
-    "name": "Sanguine Bow|meta|charging2"
+    "name": "Moonstone Whip"
   },
   {
     "id": 9968,
-    "name": "Sanguine Bow|meta|charging3"
+    "name": "Beef Stew"
   },
   {
     "id": 9969,
-    "name": "Sanguine Bow|meta|charging4"
+    "name": "Chicken"
   },
   {
     "id": 9970,
-    "name": "Sanguine Crossbow"
+    "name": "Coleslaw"
   },
   {
     "id": 9971,
-    "name": "Sanguine Crossbow|meta|charging2"
+    "name": "Egg"
   },
   {
     "id": 9972,
-    "name": "Sanguine Crossbow|meta|charging3"
+    "name": "Fish N Chips"
   },
   {
     "id": 9973,
-    "name": "Sanguine Crossbow|meta|charging4"
+    "name": "Fried Rice"
   },
   {
     "id": 9974,
-    "name": "Sanguine Crossbow Charged"
+    "name": "Lettuce"
   },
   {
     "id": 9975,
-    "name": "Sanguine Spear"
+    "name": "Omelette"
   },
   {
     "id": 9976,
-    "name": "Sanguine Dagger"
+    "name": "Onion"
   },
   {
     "id": 9977,
-    "name": "Sanguine Club"
+    "name": "Red Cabbage"
   },
   {
     "id": 9978,
-    "name": "Sanguine Mace"
+    "name": "Roast Dinner"
   },
   {
     "id": 9979,
-    "name": "Sanguine Whip"
+    "name": "Salad"
   },
   {
     "id": 9980,
-    "name": "Sanguine Staff"
+    "name": "Stuffed Pepper"
   },
   {
     "id": 9981,
-    "name": "Sanguine Helmet"
+    "name": "Sushi"
   },
   {
     "id": 9982,
-    "name": "Sanguine Chestplate"
+    "name": "Tomato"
   },
   {
     "id": 9983,
-    "name": "Sanguine Gauntlets"
+    "name": "Vegetable Soup"
   },
   {
     "id": 9984,
-    "name": "Sanguine Leggings"
+    "name": "Common Lottery Ticket"
   },
   {
     "id": 9985,
-    "name": "Sanguine Boots"
+    "name": "Uncommon Lottery Ticket"
   },
   {
     "id": 9986,
-    "name": "Spectral Shard"
+    "name": "Rare Lottery Ticket"
   },
   {
     "id": 9987,
-    "name": "Spectral Sword"
+    "name": "Epic Lottery Ticket"
   },
   {
     "id": 9988,
-    "name": "Spectral Bow"
+    "name": "Legendary Lottery Ticket"
   },
   {
     "id": 9989,
-    "name": "Spectral Bow|meta|charging2"
+    "name": "Wood Clock"
   },
   {
     "id": 9990,
-    "name": "Spectral Bow|meta|charging3"
+    "name": "Wood Clock|meta|midnight"
   },
   {
     "id": 9991,
-    "name": "Spectral Bow|meta|charging4"
+    "name": "Wood Clock|meta|late_night"
   },
   {
     "id": 9992,
-    "name": "Spectral Crossbow"
+    "name": "Wood Clock|meta|sunrise"
   },
   {
     "id": 9993,
-    "name": "Spectral Crossbow|meta|charging2"
+    "name": "Wood Clock|meta|early_day"
   },
   {
     "id": 9994,
-    "name": "Spectral Crossbow|meta|charging3"
+    "name": "Wood Clock|meta|late_day"
   },
   {
     "id": 9995,
-    "name": "Spectral Crossbow|meta|charging4"
+    "name": "Wood Clock|meta|sunset"
   },
   {
     "id": 9996,
-    "name": "Spectral Crossbow Charged"
+    "name": "Wood Clock|meta|early_night"
   },
   {
     "id": 9997,
-    "name": "Spectral Spear"
+    "name": "Gold Clock"
   },
   {
     "id": 9998,
-    "name": "Spectral Dagger"
+    "name": "Gold Clock|meta|midnight"
   },
   {
     "id": 9999,
-    "name": "Spectral Club"
+    "name": "Gold Clock|meta|late_night"
   },
   {
     "id": 10000,
-    "name": "Spectral Mace"
+    "name": "Gold Clock|meta|sunrise"
   },
   {
     "id": 10001,
-    "name": "Spectral Whip"
+    "name": "Gold Clock|meta|early_day"
   },
   {
     "id": 10002,
-    "name": "Spectral Staff"
+    "name": "Gold Clock|meta|late_day"
   },
   {
     "id": 10003,
-    "name": "Spectral Helmet"
+    "name": "Gold Clock|meta|sunset"
   },
   {
     "id": 10004,
-    "name": "Spectral Chestplate"
+    "name": "Gold Clock|meta|early_night"
   },
   {
     "id": 10005,
-    "name": "Spectral Gauntlets"
+    "name": "Lucky Sword Upgrade"
   },
   {
     "id": 10006,
-    "name": "Spectral Leggings"
+    "name": "Lucky Armour Upgrade"
   },
   {
     "id": 10007,
-    "name": "Spectral Boots"
+    "name": "Lucky Tools Upgrade"
   },
   {
     "id": 10008,
-    "name": "Geo Shard"
+    "name": "Lucky Clover"
   },
   {
     "id": 10009,
-    "name": "Geo Sword"
+    "name": "Void Net"
   },
   {
     "id": 10010,
-    "name": "Geo Bow"
+    "name": "Lucky Bomb"
   },
   {
     "id": 10011,
-    "name": "Geo Bow|meta|charging2"
+    "name": "Unlucky Bomb"
   },
   {
     "id": 10012,
-    "name": "Geo Bow|meta|charging3"
+    "name": "Swap Orb"
   },
   {
     "id": 10013,
-    "name": "Geo Bow|meta|charging4"
+    "name": "Golden Lucky Clover"
   },
   {
     "id": 10014,
-    "name": "Geo Crossbow"
+    "name": "Demolition Sticky Bomb Launcher"
   },
   {
     "id": 10015,
-    "name": "Geo Crossbow|meta|charging2"
+    "name": "Demolition Impact Grenade Launcher"
   },
   {
     "id": 10016,
-    "name": "Geo Crossbow|meta|charging3"
+    "name": "Demolition Sticky Charge Launcher"
   },
   {
     "id": 10017,
-    "name": "Geo Crossbow|meta|charging4"
+    "name": "Demolition Cluster Bomb Launcher"
   },
   {
     "id": 10018,
-    "name": "Geo Crossbow Charged"
+    "name": "Demolition Rocket Launcher"
   },
   {
     "id": 10019,
-    "name": "Geo Spear"
+    "name": "Still Water Bucket"
   },
   {
     "id": 10020,
-    "name": "Geo Dagger"
+    "name": "Still Lava Bucket"
   },
   {
     "id": 10021,
-    "name": "Geo Club"
+    "name": "Amethite"
   },
   {
     "id": 10022,
-    "name": "Geo Mace"
+    "name": "Amethite Fragment"
   },
   {
     "id": 10023,
-    "name": "Geo Whip"
+    "name": "Amethite Pickaxe"
   },
   {
     "id": 10024,
-    "name": "Geo Staff"
+    "name": "Amethite Axe"
   },
   {
     "id": 10025,
-    "name": "Geo Helmet"
+    "name": "Amethite Spade"
   },
   {
     "id": 10026,
-    "name": "Geo Chestplate"
+    "name": "Amethite Sword"
   },
   {
     "id": 10027,
-    "name": "Geo Gauntlets"
+    "name": "Amethite Hoe"
   },
   {
     "id": 10028,
-    "name": "Geo Leggings"
+    "name": "Amethite Helmet"
   },
   {
     "id": 10029,
-    "name": "Geo Boots"
+    "name": "Amethite Chestplate"
   },
   {
     "id": 10030,
-    "name": "Astral Shard"
+    "name": "Amethite Leggings"
   },
   {
     "id": 10031,
-    "name": "Astral Sword"
+    "name": "Amethite Boots"
   },
   {
     "id": 10032,
-    "name": "Astral Bow"
+    "name": "Amethite Gauntlets"
   },
   {
     "id": 10033,
-    "name": "Astral Bow|meta|charging2"
+    "name": "Amethite Bow"
   },
   {
     "id": 10034,
-    "name": "Astral Bow|meta|charging3"
+    "name": "Amethite Bow|meta|charging2"
   },
   {
     "id": 10035,
-    "name": "Astral Bow|meta|charging4"
+    "name": "Amethite Bow|meta|charging3"
   },
   {
     "id": 10036,
-    "name": "Astral Crossbow"
+    "name": "Amethite Bow|meta|charging4"
   },
   {
     "id": 10037,
-    "name": "Astral Crossbow|meta|charging2"
+    "name": "Amethite Crossbow"
   },
   {
     "id": 10038,
-    "name": "Astral Crossbow|meta|charging3"
+    "name": "Amethite Crossbow|meta|charging2"
   },
   {
     "id": 10039,
-    "name": "Astral Crossbow|meta|charging4"
+    "name": "Amethite Crossbow|meta|charging3"
   },
   {
     "id": 10040,
-    "name": "Astral Crossbow Charged"
+    "name": "Amethite Crossbow|meta|charging4"
   },
   {
     "id": 10041,
-    "name": "Astral Spear"
+    "name": "Amethite Crossbow Charged"
   },
   {
     "id": 10042,
-    "name": "Astral Dagger"
+    "name": "Amethite Spear"
   },
   {
     "id": 10043,
-    "name": "Astral Club"
+    "name": "Amethite Dagger"
   },
   {
     "id": 10044,
-    "name": "Astral Mace"
+    "name": "Amethite Boomerang"
   },
   {
     "id": 10045,
-    "name": "Astral Whip"
+    "name": "Amethite Club"
   },
   {
     "id": 10046,
-    "name": "Astral Staff"
+    "name": "Amethite Mace"
   },
   {
     "id": 10047,
-    "name": "Astral Helmet"
+    "name": "Amethite Whip"
   },
   {
     "id": 10048,
-    "name": "Astral Chestplate"
+    "name": "Magmasteel"
   },
   {
     "id": 10049,
-    "name": "Astral Gauntlets"
+    "name": "Magmasteel Fragment"
   },
   {
     "id": 10050,
-    "name": "Astral Leggings"
+    "name": "Magmasteel Pickaxe"
   },
   {
     "id": 10051,
-    "name": "Astral Boots"
+    "name": "Magmasteel Axe"
   },
   {
     "id": 10052,
-    "name": "Wooden Key"
+    "name": "Magmasteel Spade"
   },
   {
     "id": 10053,
-    "name": "Stone Key"
+    "name": "Magmasteel Sword"
   },
   {
     "id": 10054,
-    "name": "Iron Key"
+    "name": "Magmasteel Hoe"
   },
   {
     "id": 10055,
-    "name": "Gold Key"
+    "name": "Magmasteel Helmet"
   },
   {
     "id": 10056,
-    "name": "Diamond Key"
+    "name": "Magmasteel Chestplate"
   },
   {
     "id": 10057,
-    "name": "Cracked Rubellite Pickaxe"
+    "name": "Magmasteel Leggings"
   },
   {
     "id": 10058,
-    "name": "Goldheart Engine"
+    "name": "Magmasteel Boots"
   },
   {
     "id": 10059,
-    "name": "Deepbite Drill Tip"
+    "name": "Magmasteel Gauntlets"
   },
   {
     "id": 10060,
-    "name": "Empty Fuel Cell"
+    "name": "Magmasteel Bow"
   },
   {
     "id": 10061,
-    "name": "Blackfire Fuel Cell"
+    "name": "Magmasteel Bow|meta|charging2"
   },
   {
     "id": 10062,
-    "name": "Doom Rivet"
+    "name": "Magmasteel Bow|meta|charging3"
   },
   {
     "id": 10063,
-    "name": "Doom Crest"
+    "name": "Magmasteel Bow|meta|charging4"
   },
   {
     "id": 10064,
-    "name": "Raw Copper"
+    "name": "Magmasteel Crossbow"
   },
   {
     "id": 10065,
-    "name": "Copper Bar"
+    "name": "Magmasteel Crossbow|meta|charging2"
   },
   {
     "id": 10066,
-    "name": "Iron Grit"
+    "name": "Magmasteel Crossbow|meta|charging3"
   },
   {
     "id": 10067,
-    "name": "Gold Grit"
+    "name": "Magmasteel Crossbow|meta|charging4"
   },
   {
     "id": 10068,
-    "name": "Copper Grit"
+    "name": "Magmasteel Crossbow Charged"
   },
   {
     "id": 10069,
-    "name": "Charcoal"
+    "name": "Magmasteel Spear"
   },
   {
     "id": 10070,
-    "name": "Recall Beacon"
+    "name": "Magmasteel Dagger"
   },
   {
     "id": 10071,
-    "name": "Iron Hammer"
+    "name": "Magmasteel Boomerang"
   },
   {
     "id": 10072,
-    "name": "Iron Plate"
+    "name": "Magmasteel Club"
   },
   {
     "id": 10073,
-    "name": "Copper Wire"
+    "name": "Magmasteel Mace"
   },
   {
     "id": 10074,
-    "name": "Motor"
+    "name": "Magmasteel Whip"
   },
   {
     "id": 10075,
-    "name": "Machine Parts"
+    "name": "Rubellite"
   },
   {
     "id": 10076,
-    "name": "Relay Coil"
+    "name": "Rubellite Fragment"
   },
   {
     "id": 10077,
-    "name": "Deposit Seed (Copper)"
+    "name": "Rubellite Pickaxe"
   },
   {
     "id": 10078,
-    "name": "Deposit Seed (Gold)"
+    "name": "Rubellite Axe"
   },
   {
     "id": 10079,
-    "name": "Deposit Seed (Voltite)"
+    "name": "Rubellite Spade"
   },
   {
     "id": 10080,
-    "name": "Deposit Seed (Coal)"
+    "name": "Rubellite Sword"
   },
   {
     "id": 10081,
-    "name": "Deposit Seed (Iron)"
+    "name": "Rubellite Hoe"
   },
   {
     "id": 10082,
-    "name": "Deposit Seed (Stone)"
+    "name": "Rubellite Helmet"
   },
   {
     "id": 10083,
-    "name": "Steel Bar"
+    "name": "Rubellite Chestplate"
   },
   {
     "id": 10084,
-    "name": "Gold Plate"
+    "name": "Rubellite Leggings"
   },
   {
     "id": 10085,
-    "name": "Logic Board"
+    "name": "Rubellite Boots"
   },
   {
     "id": 10086,
-    "name": "Machine Hull"
+    "name": "Rubellite Gauntlets"
   },
   {
     "id": 10087,
-    "name": "Raw Voltite"
+    "name": "Rubellite Bow"
   },
   {
     "id": 10088,
-    "name": "Power Coupler"
+    "name": "Rubellite Bow|meta|charging2"
   },
   {
     "id": 10089,
-    "name": "Ore Lens"
+    "name": "Rubellite Bow|meta|charging3"
   },
   {
     "id": 10090,
-    "name": "Homing Beacon"
+    "name": "Rubellite Bow|meta|charging4"
   },
   {
     "id": 10091,
-    "name": "Pull Charm"
+    "name": "Rubellite Crossbow"
   },
   {
     "id": 10092,
-    "name": "Vein Breaker"
+    "name": "Rubellite Crossbow|meta|charging2"
   },
   {
     "id": 10093,
-    "name": "Voltite Dust"
+    "name": "Rubellite Crossbow|meta|charging3"
   },
   {
     "id": 10094,
-    "name": "Voltite Cell"
+    "name": "Rubellite Crossbow|meta|charging4"
   },
   {
     "id": 10095,
-    "name": "Sky Pack"
+    "name": "Rubellite Crossbow Charged"
   },
   {
     "id": 10096,
-    "name": "Dusk Moss"
+    "name": "Rubellite Spear"
   },
   {
     "id": 10097,
-    "name": "Star Alloy"
+    "name": "Rubellite Dagger"
   },
   {
     "id": 10098,
-    "name": "Moonstone Dust"
+    "name": "Rubellite Boomerang"
   },
   {
     "id": 10099,
-    "name": "Comet Shard"
+    "name": "Rubellite Club"
   },
   {
     "id": 10100,
-    "name": "Comet Core"
+    "name": "Rubellite Mace"
   },
   {
     "id": 10101,
-    "name": "Starbore Drill"
+    "name": "Rubellite Whip"
   },
   {
     "id": 10102,
-    "name": "Core Tier 2"
+    "name": "Serpentite"
   },
   {
     "id": 10103,
-    "name": "Core Tier 3"
+    "name": "Serpentite Fragment"
   },
   {
     "id": 10104,
-    "name": "Core Tier 4"
+    "name": "Serpentite Pickaxe"
   },
   {
     "id": 10105,
-    "name": "Core Tier 5"
+    "name": "Serpentite Axe"
   },
   {
     "id": 10106,
-    "name": "Core Tier 6"
+    "name": "Serpentite Spade"
   },
   {
     "id": 10107,
-    "name": "Core Tier 7"
+    "name": "Serpentite Sword"
   },
   {
     "id": 10108,
-    "name": "Core Tier 8"
+    "name": "Serpentite Hoe"
   },
   {
     "id": 10109,
-    "name": "Core Tier 9"
+    "name": "Serpentite Helmet"
   },
   {
     "id": 10110,
-    "name": "Core Tier 10"
+    "name": "Serpentite Chestplate"
   },
   {
     "id": 10111,
-    "name": "Arc Caster"
+    "name": "Serpentite Leggings"
   },
   {
     "id": 10112,
-    "name": "Voltplate Helmet"
+    "name": "Serpentite Boots"
   },
   {
     "id": 10113,
-    "name": "Voltplate Chestplate"
+    "name": "Serpentite Gauntlets"
   },
   {
     "id": 10114,
-    "name": "Voltplate Gauntlets"
+    "name": "Serpentite Bow"
   },
   {
     "id": 10115,
-    "name": "Voltplate Leggings"
+    "name": "Serpentite Bow|meta|charging2"
   },
   {
     "id": 10116,
-    "name": "Voltplate Boots"
+    "name": "Serpentite Bow|meta|charging3"
   },
   {
     "id": 10117,
-    "name": "Wood Blade"
+    "name": "Serpentite Bow|meta|charging4"
   },
   {
     "id": 10118,
-    "name": "Wood Guard"
+    "name": "Serpentite Crossbow"
   },
   {
     "id": 10119,
-    "name": "Wood Handle"
+    "name": "Serpentite Crossbow|meta|charging2"
   },
   {
     "id": 10120,
-    "name": "Stone Blade"
+    "name": "Serpentite Crossbow|meta|charging3"
   },
   {
     "id": 10121,
-    "name": "Stone Guard"
+    "name": "Serpentite Crossbow|meta|charging4"
   },
   {
     "id": 10122,
-    "name": "Stone Handle"
+    "name": "Serpentite Crossbow Charged"
   },
   {
     "id": 10123,
-    "name": "Iron Blade"
+    "name": "Serpentite Spear"
   },
   {
     "id": 10124,
-    "name": "Iron Guard"
+    "name": "Serpentite Dagger"
   },
   {
     "id": 10125,
-    "name": "Iron Handle"
+    "name": "Serpentite Boomerang"
   },
   {
     "id": 10126,
-    "name": "Gold Blade"
+    "name": "Serpentite Club"
   },
   {
     "id": 10127,
-    "name": "Gold Guard"
+    "name": "Serpentite Mace"
   },
   {
     "id": 10128,
-    "name": "Gold Handle"
+    "name": "Serpentite Whip"
   },
   {
     "id": 10129,
-    "name": "Diamond Blade"
+    "name": "Cursemetal Helmet"
   },
   {
     "id": 10130,
-    "name": "Diamond Guard"
+    "name": "Cursemetal Chestplate"
   },
   {
     "id": 10131,
-    "name": "Diamond Handle"
+    "name": "Cursemetal Gauntlets"
   },
   {
     "id": 10132,
-    "name": "Moonstone Blade"
+    "name": "Cursemetal Leggings"
   },
   {
     "id": 10133,
-    "name": "Moonstone Guard"
+    "name": "Cursemetal Boots"
   },
   {
     "id": 10134,
-    "name": "Moonstone Handle"
+    "name": "Kingly Amethite Helmet"
   },
   {
     "id": 10135,
-    "name": "Magmasteel Blade"
+    "name": "Kingly Amethite Chestplate"
   },
   {
     "id": 10136,
-    "name": "Magmasteel Guard"
+    "name": "Kingly Amethite Gauntlets"
   },
   {
     "id": 10137,
-    "name": "Magmasteel Handle"
+    "name": "Kingly Amethite Leggings"
   },
   {
     "id": 10138,
-    "name": "Sanguine Blade"
+    "name": "Kingly Amethite Boots"
   },
   {
     "id": 10139,
-    "name": "Sanguine Guard"
+    "name": "Kingly Diamond Helmet"
   },
   {
     "id": 10140,
-    "name": "Sanguine Handle"
+    "name": "Kingly Diamond Chestplate"
   },
   {
     "id": 10141,
-    "name": "Astral Blade"
+    "name": "Kingly Diamond Gauntlets"
   },
   {
     "id": 10142,
-    "name": "Astral Guard"
+    "name": "Kingly Diamond Leggings"
   },
   {
     "id": 10143,
-    "name": "Astral Handle"
+    "name": "Kingly Diamond Boots"
   },
   {
     "id": 10144,
-    "name": "Moonstone Sword"
+    "name": "Sanguine Shard"
   },
   {
     "id": 10145,
-    "name": "Magmaward Fuel"
+    "name": "Sanguine Sword"
   },
   {
     "id": 10146,
-    "name": "Raw Uranium"
+    "name": "Sanguine Bow"
   },
   {
     "id": 10147,
-    "name": "Uranium Grit"
+    "name": "Sanguine Bow|meta|charging2"
   },
   {
     "id": 10148,
-    "name": "Uranium Pellet"
+    "name": "Sanguine Bow|meta|charging3"
   },
   {
     "id": 10149,
-    "name": "Plutonium Pellet"
+    "name": "Sanguine Bow|meta|charging4"
   },
   {
     "id": 10150,
-    "name": "Spent Pellet"
+    "name": "Sanguine Crossbow"
   },
   {
     "id": 10151,
-    "name": "Glow Dust"
+    "name": "Sanguine Crossbow|meta|charging2"
   },
   {
     "id": 10152,
-    "name": "Biomass"
+    "name": "Sanguine Crossbow|meta|charging3"
   },
   {
     "id": 10153,
-    "name": "Graphite"
+    "name": "Sanguine Crossbow|meta|charging4"
   },
   {
     "id": 10154,
-    "name": "Containment Plate"
+    "name": "Sanguine Crossbow Charged"
   },
   {
     "id": 10155,
-    "name": "Heat Exchanger"
+    "name": "Sanguine Spear"
   },
   {
     "id": 10156,
-    "name": "Focus Lens"
+    "name": "Sanguine Dagger"
   },
   {
     "id": 10157,
-    "name": "Nova Matter"
+    "name": "Sanguine Club"
   },
   {
     "id": 10158,
-    "name": "Deposit Seed (Uranium)"
+    "name": "Sanguine Mace"
   },
   {
     "id": 10159,
-    "name": "Reactor Blueprint"
+    "name": "Sanguine Whip"
   },
   {
     "id": 10160,
-    "name": "Wrench"
+    "name": "Sanguine Staff"
   },
   {
     "id": 10161,
-    "name": "Advanced Coupler"
+    "name": "Sanguine Helmet"
   },
   {
     "id": 10162,
-    "name": "Nova Coupler"
+    "name": "Sanguine Chestplate"
   },
   {
     "id": 10163,
-    "name": "Core Tier 11"
+    "name": "Sanguine Gauntlets"
   },
   {
     "id": 10164,
-    "name": "Core Tier 12"
+    "name": "Sanguine Leggings"
   },
   {
     "id": 10165,
-    "name": "Core Tier 13"
+    "name": "Sanguine Boots"
   },
   {
     "id": 10166,
-    "name": "Core Tier 14"
+    "name": "Spectral Shard"
   },
   {
     "id": 10167,
-    "name": "Core Tier 15"
+    "name": "Spectral Sword"
   },
   {
     "id": 10168,
-    "name": "Jet Chestplate"
+    "name": "Spectral Bow"
   },
   {
     "id": 10169,
-    "name": "Nova Jet Chestplate"
+    "name": "Spectral Bow|meta|charging2"
   },
   {
     "id": 10170,
-    "name": "Nova Helmet"
+    "name": "Spectral Bow|meta|charging3"
   },
   {
     "id": 10171,
-    "name": "Nova Chestplate"
+    "name": "Spectral Bow|meta|charging4"
   },
   {
     "id": 10172,
-    "name": "Nova Gauntlets"
+    "name": "Spectral Crossbow"
   },
   {
     "id": 10173,
-    "name": "Nova Leggings"
+    "name": "Spectral Crossbow|meta|charging2"
   },
   {
     "id": 10174,
-    "name": "Nova Boots"
+    "name": "Spectral Crossbow|meta|charging3"
   },
   {
     "id": 10175,
-    "name": "Nova Blade"
+    "name": "Spectral Crossbow|meta|charging4"
   },
   {
     "id": 10176,
-    "name": "Mob Cage"
+    "name": "Spectral Crossbow Charged"
   },
   {
     "id": 10177,
-    "name": "Caged Pig"
+    "name": "Spectral Spear"
   },
   {
     "id": 10178,
-    "name": "Caged Cow"
+    "name": "Spectral Dagger"
   },
   {
     "id": 10179,
-    "name": "Caged Sheep"
+    "name": "Spectral Club"
   },
   {
     "id": 10180,
-    "name": "Caged Deer"
+    "name": "Spectral Mace"
   },
   {
     "id": 10181,
-    "name": "Caged Stag"
+    "name": "Spectral Whip"
   },
   {
     "id": 10182,
-    "name": "Nova Multitool"
+    "name": "Spectral Staff"
   },
   {
     "id": 10183,
-    "name": "Pocket Terminal"
+    "name": "Spectral Helmet"
   },
   {
     "id": 10184,
-    "name": "Comet Beacon"
+    "name": "Spectral Chestplate"
   },
   {
     "id": 10185,
-    "name": "Nova Wrench"
+    "name": "Spectral Gauntlets"
   },
   {
     "id": 10186,
-    "name": "INTERNAL_MESH_Dash Off Roader Silhouette"
+    "name": "Spectral Leggings"
   },
   {
     "id": 10187,
-    "name": "INTERNAL_MESH_Dash Hovercraft Silhouette"
+    "name": "Spectral Boots"
   },
   {
     "id": 10188,
-    "name": "INTERNAL_MESH_Dash Armored Car Silhouette"
+    "name": "Geo Shard"
   },
   {
     "id": 10189,
-    "name": "INTERNAL_MESH_Dash Motorcycle Silhouette"
+    "name": "Geo Sword"
   },
   {
     "id": 10190,
-    "name": "INTERNAL_MESH_Dash Muscle Car Silhouette"
+    "name": "Geo Bow"
   },
   {
     "id": 10191,
-    "name": "INTERNAL_MESH_Dash Truck Silhouette"
+    "name": "Geo Bow|meta|charging2"
   },
   {
     "id": 10192,
-    "name": "INTERNAL_MESH_Dash Monster Truck Silhouette"
+    "name": "Geo Bow|meta|charging3"
   },
   {
     "id": 10193,
-    "name": "INTERNAL_MESH_Dash F1 Racer Silhouette"
+    "name": "Geo Bow|meta|charging4"
   },
   {
     "id": 10194,
-    "name": "INTERNAL_MESH_Dash Police Interceptor Silhouette"
+    "name": "Geo Crossbow"
   },
   {
     "id": 10195,
-    "name": "INTERNAL_MESH_Dash Amphibious Buggy Silhouette"
+    "name": "Geo Crossbow|meta|charging2"
   },
   {
     "id": 10196,
-    "name": "INTERNAL_MESH_Dash City Mini Silhouette"
+    "name": "Geo Crossbow|meta|charging3"
   },
   {
     "id": 10197,
-    "name": "INTERNAL_MESH_Dash Driver 0"
+    "name": "Geo Crossbow|meta|charging4"
   },
   {
     "id": 10198,
-    "name": "INTERNAL_MESH_Dash Driver 1"
+    "name": "Geo Crossbow Charged"
   },
   {
     "id": 10199,
-    "name": "INTERNAL_MESH_Dash Driver 2"
+    "name": "Geo Spear"
   },
   {
     "id": 10200,
-    "name": "INTERNAL_MESH_Dash Driver 3"
+    "name": "Geo Dagger"
   },
   {
     "id": 10201,
-    "name": "INTERNAL_MESH_Dash Driver 4"
+    "name": "Geo Club"
   },
   {
     "id": 10202,
-    "name": "City Mini"
+    "name": "Geo Mace"
   },
   {
     "id": 10203,
-    "name": "INTERNAL_MESH_City Mini"
+    "name": "Geo Whip"
   },
   {
     "id": 10204,
-    "name": "Muscle Car"
+    "name": "Geo Staff"
   },
   {
     "id": 10205,
-    "name": "INTERNAL_MESH_Muscle Car"
+    "name": "Geo Helmet"
   },
   {
     "id": 10206,
-    "name": "Police Car"
+    "name": "Geo Chestplate"
   },
   {
     "id": 10207,
-    "name": "INTERNAL_MESH_Police Car"
+    "name": "Geo Gauntlets"
   },
   {
     "id": 10208,
-    "name": "F1 Racer"
+    "name": "Geo Leggings"
   },
   {
     "id": 10209,
-    "name": "INTERNAL_MESH_F1 Racer"
+    "name": "Geo Boots"
   },
   {
     "id": 10210,
-    "name": "Truck"
+    "name": "Astral Shard"
   },
   {
     "id": 10211,
-    "name": "INTERNAL_MESH_Truck"
+    "name": "Astral Sword"
   },
   {
     "id": 10212,
-    "name": "Monster Truck"
+    "name": "Astral Bow"
   },
   {
     "id": 10213,
-    "name": "INTERNAL_MESH_Monster Truck"
+    "name": "Astral Bow|meta|charging2"
   },
   {
     "id": 10214,
-    "name": "Amphibious Buggy"
+    "name": "Astral Bow|meta|charging3"
   },
   {
     "id": 10215,
-    "name": "INTERNAL_MESH_Amphibious Buggy"
+    "name": "Astral Bow|meta|charging4"
   },
   {
     "id": 10216,
-    "name": "Motorcycle"
+    "name": "Astral Crossbow"
   },
   {
     "id": 10217,
+    "name": "Astral Crossbow|meta|charging2"
+  },
+  {
+    "id": 10218,
+    "name": "Astral Crossbow|meta|charging3"
+  },
+  {
+    "id": 10219,
+    "name": "Astral Crossbow|meta|charging4"
+  },
+  {
+    "id": 10220,
+    "name": "Astral Crossbow Charged"
+  },
+  {
+    "id": 10221,
+    "name": "Astral Spear"
+  },
+  {
+    "id": 10222,
+    "name": "Astral Dagger"
+  },
+  {
+    "id": 10223,
+    "name": "Astral Club"
+  },
+  {
+    "id": 10224,
+    "name": "Astral Mace"
+  },
+  {
+    "id": 10225,
+    "name": "Astral Whip"
+  },
+  {
+    "id": 10226,
+    "name": "Astral Staff"
+  },
+  {
+    "id": 10227,
+    "name": "Astral Helmet"
+  },
+  {
+    "id": 10228,
+    "name": "Astral Chestplate"
+  },
+  {
+    "id": 10229,
+    "name": "Astral Gauntlets"
+  },
+  {
+    "id": 10230,
+    "name": "Astral Leggings"
+  },
+  {
+    "id": 10231,
+    "name": "Astral Boots"
+  },
+  {
+    "id": 10232,
+    "name": "Wooden Key"
+  },
+  {
+    "id": 10233,
+    "name": "Stone Key"
+  },
+  {
+    "id": 10234,
+    "name": "Iron Key"
+  },
+  {
+    "id": 10235,
+    "name": "Gold Key"
+  },
+  {
+    "id": 10236,
+    "name": "Diamond Key"
+  },
+  {
+    "id": 10237,
+    "name": "Cracked Rubellite Pickaxe"
+  },
+  {
+    "id": 10238,
+    "name": "Goldheart Engine"
+  },
+  {
+    "id": 10239,
+    "name": "Deepbite Drill Tip"
+  },
+  {
+    "id": 10240,
+    "name": "Empty Fuel Cell"
+  },
+  {
+    "id": 10241,
+    "name": "Blackfire Fuel Cell"
+  },
+  {
+    "id": 10242,
+    "name": "Doom Rivet"
+  },
+  {
+    "id": 10243,
+    "name": "Doom Crest"
+  },
+  {
+    "id": 10244,
+    "name": "Raw Copper"
+  },
+  {
+    "id": 10245,
+    "name": "Copper Bar"
+  },
+  {
+    "id": 10246,
+    "name": "Iron Grit"
+  },
+  {
+    "id": 10247,
+    "name": "Gold Grit"
+  },
+  {
+    "id": 10248,
+    "name": "Copper Grit"
+  },
+  {
+    "id": 10249,
+    "name": "Charcoal"
+  },
+  {
+    "id": 10250,
+    "name": "Recall Beacon"
+  },
+  {
+    "id": 10251,
+    "name": "Iron Hammer"
+  },
+  {
+    "id": 10252,
+    "name": "Iron Plate"
+  },
+  {
+    "id": 10253,
+    "name": "Copper Wire"
+  },
+  {
+    "id": 10254,
+    "name": "Motor"
+  },
+  {
+    "id": 10255,
+    "name": "Machine Parts"
+  },
+  {
+    "id": 10256,
+    "name": "Relay Coil"
+  },
+  {
+    "id": 10257,
+    "name": "Deposit Seed (Copper)"
+  },
+  {
+    "id": 10258,
+    "name": "Deposit Seed (Gold)"
+  },
+  {
+    "id": 10259,
+    "name": "Deposit Seed (Voltite)"
+  },
+  {
+    "id": 10260,
+    "name": "Deposit Seed (Coal)"
+  },
+  {
+    "id": 10261,
+    "name": "Deposit Seed (Iron)"
+  },
+  {
+    "id": 10262,
+    "name": "Deposit Seed (Stone)"
+  },
+  {
+    "id": 10263,
+    "name": "Steel Bar"
+  },
+  {
+    "id": 10264,
+    "name": "Gold Plate"
+  },
+  {
+    "id": 10265,
+    "name": "Logic Board"
+  },
+  {
+    "id": 10266,
+    "name": "Machine Hull"
+  },
+  {
+    "id": 10267,
+    "name": "Raw Voltite"
+  },
+  {
+    "id": 10268,
+    "name": "Power Coupler"
+  },
+  {
+    "id": 10269,
+    "name": "Ore Lens"
+  },
+  {
+    "id": 10270,
+    "name": "Homing Beacon"
+  },
+  {
+    "id": 10271,
+    "name": "Pull Charm"
+  },
+  {
+    "id": 10272,
+    "name": "Vein Breaker"
+  },
+  {
+    "id": 10273,
+    "name": "Voltite Dust"
+  },
+  {
+    "id": 10274,
+    "name": "Voltite Cell"
+  },
+  {
+    "id": 10275,
+    "name": "Sky Pack"
+  },
+  {
+    "id": 10276,
+    "name": "Dusk Moss"
+  },
+  {
+    "id": 10277,
+    "name": "Star Alloy"
+  },
+  {
+    "id": 10278,
+    "name": "Moonstone Dust"
+  },
+  {
+    "id": 10279,
+    "name": "Comet Shard"
+  },
+  {
+    "id": 10280,
+    "name": "Comet Core"
+  },
+  {
+    "id": 10281,
+    "name": "Starbore Drill"
+  },
+  {
+    "id": 10282,
+    "name": "Core Tier 2"
+  },
+  {
+    "id": 10283,
+    "name": "Core Tier 3"
+  },
+  {
+    "id": 10284,
+    "name": "Core Tier 4"
+  },
+  {
+    "id": 10285,
+    "name": "Core Tier 5"
+  },
+  {
+    "id": 10286,
+    "name": "Core Tier 6"
+  },
+  {
+    "id": 10287,
+    "name": "Core Tier 7"
+  },
+  {
+    "id": 10288,
+    "name": "Core Tier 8"
+  },
+  {
+    "id": 10289,
+    "name": "Core Tier 9"
+  },
+  {
+    "id": 10290,
+    "name": "Core Tier 10"
+  },
+  {
+    "id": 10291,
+    "name": "Arc Caster"
+  },
+  {
+    "id": 10292,
+    "name": "Voltplate Helmet"
+  },
+  {
+    "id": 10293,
+    "name": "Voltplate Chestplate"
+  },
+  {
+    "id": 10294,
+    "name": "Voltplate Gauntlets"
+  },
+  {
+    "id": 10295,
+    "name": "Voltplate Leggings"
+  },
+  {
+    "id": 10296,
+    "name": "Voltplate Boots"
+  },
+  {
+    "id": 10297,
+    "name": "Wood Blade"
+  },
+  {
+    "id": 10298,
+    "name": "Wood Guard"
+  },
+  {
+    "id": 10299,
+    "name": "Wood Handle"
+  },
+  {
+    "id": 10300,
+    "name": "Stone Blade"
+  },
+  {
+    "id": 10301,
+    "name": "Stone Guard"
+  },
+  {
+    "id": 10302,
+    "name": "Stone Handle"
+  },
+  {
+    "id": 10303,
+    "name": "Iron Blade"
+  },
+  {
+    "id": 10304,
+    "name": "Iron Guard"
+  },
+  {
+    "id": 10305,
+    "name": "Iron Handle"
+  },
+  {
+    "id": 10306,
+    "name": "Gold Blade"
+  },
+  {
+    "id": 10307,
+    "name": "Gold Guard"
+  },
+  {
+    "id": 10308,
+    "name": "Gold Handle"
+  },
+  {
+    "id": 10309,
+    "name": "Diamond Blade"
+  },
+  {
+    "id": 10310,
+    "name": "Diamond Guard"
+  },
+  {
+    "id": 10311,
+    "name": "Diamond Handle"
+  },
+  {
+    "id": 10312,
+    "name": "Moonstone Blade"
+  },
+  {
+    "id": 10313,
+    "name": "Moonstone Guard"
+  },
+  {
+    "id": 10314,
+    "name": "Moonstone Handle"
+  },
+  {
+    "id": 10315,
+    "name": "Magmasteel Blade"
+  },
+  {
+    "id": 10316,
+    "name": "Magmasteel Guard"
+  },
+  {
+    "id": 10317,
+    "name": "Magmasteel Handle"
+  },
+  {
+    "id": 10318,
+    "name": "Sanguine Blade"
+  },
+  {
+    "id": 10319,
+    "name": "Sanguine Guard"
+  },
+  {
+    "id": 10320,
+    "name": "Sanguine Handle"
+  },
+  {
+    "id": 10321,
+    "name": "Astral Blade"
+  },
+  {
+    "id": 10322,
+    "name": "Astral Guard"
+  },
+  {
+    "id": 10323,
+    "name": "Astral Handle"
+  },
+  {
+    "id": 10324,
+    "name": "Moonstone Sword"
+  },
+  {
+    "id": 10325,
+    "name": "Magmaward Fuel"
+  },
+  {
+    "id": 10326,
+    "name": "Raw Uranium"
+  },
+  {
+    "id": 10327,
+    "name": "Uranium Grit"
+  },
+  {
+    "id": 10328,
+    "name": "Uranium Pellet"
+  },
+  {
+    "id": 10329,
+    "name": "Plutonium Pellet"
+  },
+  {
+    "id": 10330,
+    "name": "Spent Pellet"
+  },
+  {
+    "id": 10331,
+    "name": "Glow Dust"
+  },
+  {
+    "id": 10332,
+    "name": "Biomass"
+  },
+  {
+    "id": 10333,
+    "name": "Graphite"
+  },
+  {
+    "id": 10334,
+    "name": "Containment Plate"
+  },
+  {
+    "id": 10335,
+    "name": "Heat Exchanger"
+  },
+  {
+    "id": 10336,
+    "name": "Focus Lens"
+  },
+  {
+    "id": 10337,
+    "name": "Nova Matter"
+  },
+  {
+    "id": 10338,
+    "name": "Deposit Seed (Uranium)"
+  },
+  {
+    "id": 10339,
+    "name": "Reactor Blueprint"
+  },
+  {
+    "id": 10340,
+    "name": "Wrench"
+  },
+  {
+    "id": 10341,
+    "name": "Advanced Coupler"
+  },
+  {
+    "id": 10342,
+    "name": "Nova Coupler"
+  },
+  {
+    "id": 10343,
+    "name": "Core Tier 11"
+  },
+  {
+    "id": 10344,
+    "name": "Core Tier 12"
+  },
+  {
+    "id": 10345,
+    "name": "Core Tier 13"
+  },
+  {
+    "id": 10346,
+    "name": "Core Tier 14"
+  },
+  {
+    "id": 10347,
+    "name": "Core Tier 15"
+  },
+  {
+    "id": 10348,
+    "name": "Jet Chestplate"
+  },
+  {
+    "id": 10349,
+    "name": "Nova Jet Chestplate"
+  },
+  {
+    "id": 10350,
+    "name": "Nova Helmet"
+  },
+  {
+    "id": 10351,
+    "name": "Nova Chestplate"
+  },
+  {
+    "id": 10352,
+    "name": "Nova Gauntlets"
+  },
+  {
+    "id": 10353,
+    "name": "Nova Leggings"
+  },
+  {
+    "id": 10354,
+    "name": "Nova Boots"
+  },
+  {
+    "id": 10355,
+    "name": "Nova Blade"
+  },
+  {
+    "id": 10356,
+    "name": "Mob Cage"
+  },
+  {
+    "id": 10357,
+    "name": "Caged Pig"
+  },
+  {
+    "id": 10358,
+    "name": "Caged Cow"
+  },
+  {
+    "id": 10359,
+    "name": "Caged Sheep"
+  },
+  {
+    "id": 10360,
+    "name": "Caged Deer"
+  },
+  {
+    "id": 10361,
+    "name": "Caged Stag"
+  },
+  {
+    "id": 10362,
+    "name": "Nova Multitool"
+  },
+  {
+    "id": 10363,
+    "name": "Pocket Terminal"
+  },
+  {
+    "id": 10364,
+    "name": "Comet Beacon"
+  },
+  {
+    "id": 10365,
+    "name": "Nova Wrench"
+  },
+  {
+    "id": 10366,
+    "name": "INTERNAL_MESH_Dash Off Roader Silhouette"
+  },
+  {
+    "id": 10367,
+    "name": "INTERNAL_MESH_Dash Hovercraft Silhouette"
+  },
+  {
+    "id": 10368,
+    "name": "INTERNAL_MESH_Dash Armored Car Silhouette"
+  },
+  {
+    "id": 10369,
+    "name": "INTERNAL_MESH_Dash Motorcycle Silhouette"
+  },
+  {
+    "id": 10370,
+    "name": "INTERNAL_MESH_Dash Muscle Car Silhouette"
+  },
+  {
+    "id": 10371,
+    "name": "INTERNAL_MESH_Dash Truck Silhouette"
+  },
+  {
+    "id": 10372,
+    "name": "INTERNAL_MESH_Dash Monster Truck Silhouette"
+  },
+  {
+    "id": 10373,
+    "name": "INTERNAL_MESH_Dash F1 Racer Silhouette"
+  },
+  {
+    "id": 10374,
+    "name": "INTERNAL_MESH_Dash Police Interceptor Silhouette"
+  },
+  {
+    "id": 10375,
+    "name": "INTERNAL_MESH_Dash Amphibious Buggy Silhouette"
+  },
+  {
+    "id": 10376,
+    "name": "INTERNAL_MESH_Dash City Mini Silhouette"
+  },
+  {
+    "id": 10377,
+    "name": "INTERNAL_MESH_Dash Driver 0"
+  },
+  {
+    "id": 10378,
+    "name": "INTERNAL_MESH_Dash Driver 1"
+  },
+  {
+    "id": 10379,
+    "name": "INTERNAL_MESH_Dash Driver 2"
+  },
+  {
+    "id": 10380,
+    "name": "INTERNAL_MESH_Dash Driver 3"
+  },
+  {
+    "id": 10381,
+    "name": "INTERNAL_MESH_Dash Driver 4"
+  },
+  {
+    "id": 10382,
+    "name": "City Mini"
+  },
+  {
+    "id": 10383,
+    "name": "INTERNAL_MESH_City Mini"
+  },
+  {
+    "id": 10384,
+    "name": "Muscle Car"
+  },
+  {
+    "id": 10385,
+    "name": "INTERNAL_MESH_Muscle Car"
+  },
+  {
+    "id": 10386,
+    "name": "Police Car"
+  },
+  {
+    "id": 10387,
+    "name": "INTERNAL_MESH_Police Car"
+  },
+  {
+    "id": 10388,
+    "name": "F1 Racer"
+  },
+  {
+    "id": 10389,
+    "name": "INTERNAL_MESH_F1 Racer"
+  },
+  {
+    "id": 10390,
+    "name": "Truck"
+  },
+  {
+    "id": 10391,
+    "name": "INTERNAL_MESH_Truck"
+  },
+  {
+    "id": 10392,
+    "name": "Monster Truck"
+  },
+  {
+    "id": 10393,
+    "name": "INTERNAL_MESH_Monster Truck"
+  },
+  {
+    "id": 10394,
+    "name": "Amphibious Buggy"
+  },
+  {
+    "id": 10395,
+    "name": "INTERNAL_MESH_Amphibious Buggy"
+  },
+  {
+    "id": 10396,
+    "name": "Motorcycle"
+  },
+  {
+    "id": 10397,
     "name": "INTERNAL_MESH_Motorcycle"
   }
 ]

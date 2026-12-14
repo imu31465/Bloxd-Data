@@ -1,0 +1,26 @@
+{
+  "id": 8650,
+  "name": "Maple Door|meta|rot2|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Maple Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Maple Door",
+    "rootId": 173,
+    "metaStr": "meta|rot2|open|right",
+    "rot": 2,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0.875,
+    1,
+    1,
+    1
+  ]
+}

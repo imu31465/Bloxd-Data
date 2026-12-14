@@ -1,0 +1,27 @@
+{
+  "id": 8772,
+  "name": "_Pear Door Top|meta|rot3|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "drops": "Pear Door",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "_Pear Door Top Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "_Pear Door Top",
+    "rootId": 920,
+    "metaStr": "meta|rot3|open|right",
+    "rot": 3,
+    "open": true
+  },
+  "ib": [
+    0.875,
+    0,
+    0,
+    1,
+    1,
+    1
+  ]
+}

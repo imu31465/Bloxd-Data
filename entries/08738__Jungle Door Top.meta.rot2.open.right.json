@@ -1,0 +1,27 @@
+{
+  "id": 8738,
+  "name": "_Jungle Door Top|meta|rot2|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "drops": "Jungle Door",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "_Jungle Door Top Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "_Jungle Door Top",
+    "rootId": 578,
+    "metaStr": "meta|rot2|open|right",
+    "rot": 2,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0.875,
+    1,
+    1,
+    1
+  ]
+}

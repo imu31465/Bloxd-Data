@@ -1,0 +1,26 @@
+{
+  "id": 8714,
+  "name": "Aspen Door|meta|rot2|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Aspen Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Aspen Door",
+    "rootId": 554,
+    "metaStr": "meta|rot2|open|right",
+    "rot": 2,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0.875,
+    1,
+    1,
+    1
+  ]
+}

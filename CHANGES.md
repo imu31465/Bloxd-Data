@@ -1,71 +1,201 @@
 # Extraction Change Log
 
-- Latest checked build: [`bvbs3a.main.145410a6.js`](https://bloxd.io/static/js/bvbs3a.main.145410a6.js) — checked at 2026-12-14T07:46:56.735Z; entries unchanged since the last update below.
-- Assets: media 3585 · models 1642 · sounds 977 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3585 · models 1642 · sounds 977 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3585 · models 1642 · sounds 977 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3585 · models 1642 · sounds 977 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3585 (+13/-13) · models 1642 · sounds 977 (+2) · site 1621 · translations 19 (+19)
-
-- Assets: media 3585 (+11/-11) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3585 (+12/-13) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 (+12/-12) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 (+12/-12) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 (+12/-12) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 · models 1642 · sounds 975 · site 1621 · translations 19 (+19)
-
-- Assets: media 3586 (+12/-12) · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 · models 1642 · sounds 975 · site 1621 (+0) · translations 19 (+19)
-
-- Assets: media 3586 (+27/-28) · models 1642 · sounds 975 · site 1621 (+13) · translations 19 (+19)
-
-- Run at: 2026-12-08T06:59:21.984Z
-- Bundle: https://bloxd.io/static/js/0b7cto.main.2022fe5f.js
-- Entries: 10201 -> 10218
+- Run at: 2026-12-14T16:44:22.456Z
+- Bundle: https://bloxd.io/static/js/wzxp2c.main.0107583b.js
+- Entries: 10218 -> 10398
 
 | Type | Count |
 |---|---|
-| Added | 17 |
+| Added | 180 |
 | Removed | 0 |
 | ID changed | 1571 |
 
 <details>
-<summary>Added (17)</summary>
+<summary>Added (180)</summary>
 
-- ![Glass|meta|single](textures/08630_Glass.meta.single.png "texture") [Glass|meta|single](entries/08630_Glass.meta.single.json) (block) — display: Glass: **8630**
-- ![Black Glass|meta|single](textures/08631_Black%20Glass.meta.single.png "texture") [Black Glass|meta|single](entries/08631_Black%20Glass.meta.single.json) (block) — display: Black Glass: **8631**
-- ![Blue Glass|meta|single](textures/08632_Blue%20Glass.meta.single.png "texture") [Blue Glass|meta|single](entries/08632_Blue%20Glass.meta.single.json) (block) — display: Blue Glass: **8632**
-- ![Brown Glass|meta|single](textures/08633_Brown%20Glass.meta.single.png "texture") [Brown Glass|meta|single](entries/08633_Brown%20Glass.meta.single.json) (block) — display: Brown Glass: **8633**
-- ![Cyan Glass|meta|single](textures/08634_Cyan%20Glass.meta.single.png "texture") [Cyan Glass|meta|single](entries/08634_Cyan%20Glass.meta.single.json) (block) — display: Cyan Glass: **8634**
-- ![Gray Glass|meta|single](textures/08635_Gray%20Glass.meta.single.png "texture") [Gray Glass|meta|single](entries/08635_Gray%20Glass.meta.single.json) (block) — display: Gray Glass: **8635**
-- ![Light Gray Glass|meta|single](textures/08636_Light%20Gray%20Glass.meta.single.png "texture") [Light Gray Glass|meta|single](entries/08636_Light%20Gray%20Glass.meta.single.json) (block) — display: Light Gray Glass: **8636**
-- ![Green Glass|meta|single](textures/08637_Green%20Glass.meta.single.png "texture") [Green Glass|meta|single](entries/08637_Green%20Glass.meta.single.json) (block) — display: Green Glass: **8637**
-- ![Light Blue Glass|meta|single](textures/08638_Light%20Blue%20Glass.meta.single.png "texture") [Light Blue Glass|meta|single](entries/08638_Light%20Blue%20Glass.meta.single.json) (block) — display: Light Blue Glass: **8638**
-- ![Lime Glass|meta|single](textures/08639_Lime%20Glass.meta.single.png "texture") [Lime Glass|meta|single](entries/08639_Lime%20Glass.meta.single.json) (block) — display: Lime Glass: **8639**
-- ![Magenta Glass|meta|single](textures/08640_Magenta%20Glass.meta.single.png "texture") [Magenta Glass|meta|single](entries/08640_Magenta%20Glass.meta.single.json) (block) — display: Magenta Glass: **8640**
-- ![Orange Glass|meta|single](textures/08641_Orange%20Glass.meta.single.png "texture") [Orange Glass|meta|single](entries/08641_Orange%20Glass.meta.single.json) (block) — display: Orange Glass: **8641**
-- ![Pink Glass|meta|single](textures/08642_Pink%20Glass.meta.single.png "texture") [Pink Glass|meta|single](entries/08642_Pink%20Glass.meta.single.json) (block) — display: Pink Glass: **8642**
-- ![Purple Glass|meta|single](textures/08643_Purple%20Glass.meta.single.png "texture") [Purple Glass|meta|single](entries/08643_Purple%20Glass.meta.single.json) (block) — display: Purple Glass: **8643**
-- ![Red Glass|meta|single](textures/08644_Red%20Glass.meta.single.png "texture") [Red Glass|meta|single](entries/08644_Red%20Glass.meta.single.json) (block) — display: Red Glass: **8644**
-- ![White Glass|meta|single](textures/08645_White%20Glass.meta.single.png "texture") [White Glass|meta|single](entries/08645_White%20Glass.meta.single.json) (block) — display: White Glass: **8645**
-- ![Yellow Glass|meta|single](textures/08646_Yellow%20Glass.meta.single.png "texture") [Yellow Glass|meta|single](entries/08646_Yellow%20Glass.meta.single.json) (block) — display: Yellow Glass: **8646**
+- ![Maple Door|meta|rot1|closed|right](textures/08647_Maple%20Door.meta.rot1.closed.right.png "texture") [Maple Door|meta|rot1|closed|right](entries/08647_Maple%20Door.meta.rot1.closed.right.json) (block): **8647**
+- ![Maple Door|meta|rot1|open|right](textures/08648_Maple%20Door.meta.rot1.open.right.png "texture") [Maple Door|meta|rot1|open|right](entries/08648_Maple%20Door.meta.rot1.open.right.json) (block): **8648**
+- ![Maple Door|meta|rot2|closed|right](textures/08649_Maple%20Door.meta.rot2.closed.right.png "texture") [Maple Door|meta|rot2|closed|right](entries/08649_Maple%20Door.meta.rot2.closed.right.json) (block): **8649**
+- ![Maple Door|meta|rot2|open|right](textures/08650_Maple%20Door.meta.rot2.open.right.png "texture") [Maple Door|meta|rot2|open|right](entries/08650_Maple%20Door.meta.rot2.open.right.json) (block): **8650**
+- ![Maple Door|meta|rot3|closed|right](textures/08651_Maple%20Door.meta.rot3.closed.right.png "texture") [Maple Door|meta|rot3|closed|right](entries/08651_Maple%20Door.meta.rot3.closed.right.json) (block): **8651**
+- ![Maple Door|meta|rot3|open|right](textures/08652_Maple%20Door.meta.rot3.open.right.png "texture") [Maple Door|meta|rot3|open|right](entries/08652_Maple%20Door.meta.rot3.open.right.json) (block): **8652**
+- ![Maple Door|meta|rot4|closed|right](textures/08653_Maple%20Door.meta.rot4.closed.right.png "texture") [Maple Door|meta|rot4|closed|right](entries/08653_Maple%20Door.meta.rot4.closed.right.json) (block): **8653**
+- ![Maple Door|meta|rot4|open|right](textures/08654_Maple%20Door.meta.rot4.open.right.png "texture") [Maple Door|meta|rot4|open|right](entries/08654_Maple%20Door.meta.rot4.open.right.json) (block): **8654**
+- ![_Maple Door Top|meta|rot1|closed|right](textures/08655__Maple%20Door%20Top.meta.rot1.closed.right.png "texture") [_Maple Door Top|meta|rot1|closed|right](entries/08655__Maple%20Door%20Top.meta.rot1.closed.right.json) (block): **8655**
+- ![_Maple Door Top|meta|rot1|open|right](textures/08656__Maple%20Door%20Top.meta.rot1.open.right.png "texture") [_Maple Door Top|meta|rot1|open|right](entries/08656__Maple%20Door%20Top.meta.rot1.open.right.json) (block): **8656**
+- ![_Maple Door Top|meta|rot2|closed|right](textures/08657__Maple%20Door%20Top.meta.rot2.closed.right.png "texture") [_Maple Door Top|meta|rot2|closed|right](entries/08657__Maple%20Door%20Top.meta.rot2.closed.right.json) (block): **8657**
+- ![_Maple Door Top|meta|rot2|open|right](textures/08658__Maple%20Door%20Top.meta.rot2.open.right.png "texture") [_Maple Door Top|meta|rot2|open|right](entries/08658__Maple%20Door%20Top.meta.rot2.open.right.json) (block): **8658**
+- ![_Maple Door Top|meta|rot3|closed|right](textures/08659__Maple%20Door%20Top.meta.rot3.closed.right.png "texture") [_Maple Door Top|meta|rot3|closed|right](entries/08659__Maple%20Door%20Top.meta.rot3.closed.right.json) (block): **8659**
+- ![_Maple Door Top|meta|rot3|open|right](textures/08660__Maple%20Door%20Top.meta.rot3.open.right.png "texture") [_Maple Door Top|meta|rot3|open|right](entries/08660__Maple%20Door%20Top.meta.rot3.open.right.json) (block): **8660**
+- ![_Maple Door Top|meta|rot4|closed|right](textures/08661__Maple%20Door%20Top.meta.rot4.closed.right.png "texture") [_Maple Door Top|meta|rot4|closed|right](entries/08661__Maple%20Door%20Top.meta.rot4.closed.right.json) (block): **8661**
+- ![_Maple Door Top|meta|rot4|open|right](textures/08662__Maple%20Door%20Top.meta.rot4.open.right.png "texture") [_Maple Door Top|meta|rot4|open|right](entries/08662__Maple%20Door%20Top.meta.rot4.open.right.json) (block): **8662**
+- ![Pine Door|meta|rot1|closed|right](textures/08663_Pine%20Door.meta.rot1.closed.right.png "texture") [Pine Door|meta|rot1|closed|right](entries/08663_Pine%20Door.meta.rot1.closed.right.json) (block): **8663**
+- ![Pine Door|meta|rot1|open|right](textures/08664_Pine%20Door.meta.rot1.open.right.png "texture") [Pine Door|meta|rot1|open|right](entries/08664_Pine%20Door.meta.rot1.open.right.json) (block): **8664**
+- ![Pine Door|meta|rot2|closed|right](textures/08665_Pine%20Door.meta.rot2.closed.right.png "texture") [Pine Door|meta|rot2|closed|right](entries/08665_Pine%20Door.meta.rot2.closed.right.json) (block): **8665**
+- ![Pine Door|meta|rot2|open|right](textures/08666_Pine%20Door.meta.rot2.open.right.png "texture") [Pine Door|meta|rot2|open|right](entries/08666_Pine%20Door.meta.rot2.open.right.json) (block): **8666**
+- ![Pine Door|meta|rot3|closed|right](textures/08667_Pine%20Door.meta.rot3.closed.right.png "texture") [Pine Door|meta|rot3|closed|right](entries/08667_Pine%20Door.meta.rot3.closed.right.json) (block): **8667**
+- ![Pine Door|meta|rot3|open|right](textures/08668_Pine%20Door.meta.rot3.open.right.png "texture") [Pine Door|meta|rot3|open|right](entries/08668_Pine%20Door.meta.rot3.open.right.json) (block): **8668**
+- ![Pine Door|meta|rot4|closed|right](textures/08669_Pine%20Door.meta.rot4.closed.right.png "texture") [Pine Door|meta|rot4|closed|right](entries/08669_Pine%20Door.meta.rot4.closed.right.json) (block): **8669**
+- ![Pine Door|meta|rot4|open|right](textures/08670_Pine%20Door.meta.rot4.open.right.png "texture") [Pine Door|meta|rot4|open|right](entries/08670_Pine%20Door.meta.rot4.open.right.json) (block): **8670**
+- ![_Pine Door Top|meta|rot1|closed|right](textures/08671__Pine%20Door%20Top.meta.rot1.closed.right.png "texture") [_Pine Door Top|meta|rot1|closed|right](entries/08671__Pine%20Door%20Top.meta.rot1.closed.right.json) (block): **8671**
+- ![_Pine Door Top|meta|rot1|open|right](textures/08672__Pine%20Door%20Top.meta.rot1.open.right.png "texture") [_Pine Door Top|meta|rot1|open|right](entries/08672__Pine%20Door%20Top.meta.rot1.open.right.json) (block): **8672**
+- ![_Pine Door Top|meta|rot2|closed|right](textures/08673__Pine%20Door%20Top.meta.rot2.closed.right.png "texture") [_Pine Door Top|meta|rot2|closed|right](entries/08673__Pine%20Door%20Top.meta.rot2.closed.right.json) (block): **8673**
+- ![_Pine Door Top|meta|rot2|open|right](textures/08674__Pine%20Door%20Top.meta.rot2.open.right.png "texture") [_Pine Door Top|meta|rot2|open|right](entries/08674__Pine%20Door%20Top.meta.rot2.open.right.json) (block): **8674**
+- ![_Pine Door Top|meta|rot3|closed|right](textures/08675__Pine%20Door%20Top.meta.rot3.closed.right.png "texture") [_Pine Door Top|meta|rot3|closed|right](entries/08675__Pine%20Door%20Top.meta.rot3.closed.right.json) (block): **8675**
+- ![_Pine Door Top|meta|rot3|open|right](textures/08676__Pine%20Door%20Top.meta.rot3.open.right.png "texture") [_Pine Door Top|meta|rot3|open|right](entries/08676__Pine%20Door%20Top.meta.rot3.open.right.json) (block): **8676**
+- ![_Pine Door Top|meta|rot4|closed|right](textures/08677__Pine%20Door%20Top.meta.rot4.closed.right.png "texture") [_Pine Door Top|meta|rot4|closed|right](entries/08677__Pine%20Door%20Top.meta.rot4.closed.right.json) (block): **8677**
+- ![_Pine Door Top|meta|rot4|open|right](textures/08678__Pine%20Door%20Top.meta.rot4.open.right.png "texture") [_Pine Door Top|meta|rot4|open|right](entries/08678__Pine%20Door%20Top.meta.rot4.open.right.json) (block): **8678**
+- ![Plum Door|meta|rot1|closed|right](textures/08679_Plum%20Door.meta.rot1.closed.right.png "texture") [Plum Door|meta|rot1|closed|right](entries/08679_Plum%20Door.meta.rot1.closed.right.json) (block): **8679**
+- ![Plum Door|meta|rot1|open|right](textures/08680_Plum%20Door.meta.rot1.open.right.png "texture") [Plum Door|meta|rot1|open|right](entries/08680_Plum%20Door.meta.rot1.open.right.json) (block): **8680**
+- ![Plum Door|meta|rot2|closed|right](textures/08681_Plum%20Door.meta.rot2.closed.right.png "texture") [Plum Door|meta|rot2|closed|right](entries/08681_Plum%20Door.meta.rot2.closed.right.json) (block): **8681**
+- ![Plum Door|meta|rot2|open|right](textures/08682_Plum%20Door.meta.rot2.open.right.png "texture") [Plum Door|meta|rot2|open|right](entries/08682_Plum%20Door.meta.rot2.open.right.json) (block): **8682**
+- ![Plum Door|meta|rot3|closed|right](textures/08683_Plum%20Door.meta.rot3.closed.right.png "texture") [Plum Door|meta|rot3|closed|right](entries/08683_Plum%20Door.meta.rot3.closed.right.json) (block): **8683**
+- ![Plum Door|meta|rot3|open|right](textures/08684_Plum%20Door.meta.rot3.open.right.png "texture") [Plum Door|meta|rot3|open|right](entries/08684_Plum%20Door.meta.rot3.open.right.json) (block): **8684**
+- ![Plum Door|meta|rot4|closed|right](textures/08685_Plum%20Door.meta.rot4.closed.right.png "texture") [Plum Door|meta|rot4|closed|right](entries/08685_Plum%20Door.meta.rot4.closed.right.json) (block): **8685**
+- ![Plum Door|meta|rot4|open|right](textures/08686_Plum%20Door.meta.rot4.open.right.png "texture") [Plum Door|meta|rot4|open|right](entries/08686_Plum%20Door.meta.rot4.open.right.json) (block): **8686**
+- ![_Plum Door Top|meta|rot1|closed|right](textures/08687__Plum%20Door%20Top.meta.rot1.closed.right.png "texture") [_Plum Door Top|meta|rot1|closed|right](entries/08687__Plum%20Door%20Top.meta.rot1.closed.right.json) (block): **8687**
+- ![_Plum Door Top|meta|rot1|open|right](textures/08688__Plum%20Door%20Top.meta.rot1.open.right.png "texture") [_Plum Door Top|meta|rot1|open|right](entries/08688__Plum%20Door%20Top.meta.rot1.open.right.json) (block): **8688**
+- ![_Plum Door Top|meta|rot2|closed|right](textures/08689__Plum%20Door%20Top.meta.rot2.closed.right.png "texture") [_Plum Door Top|meta|rot2|closed|right](entries/08689__Plum%20Door%20Top.meta.rot2.closed.right.json) (block): **8689**
+- ![_Plum Door Top|meta|rot2|open|right](textures/08690__Plum%20Door%20Top.meta.rot2.open.right.png "texture") [_Plum Door Top|meta|rot2|open|right](entries/08690__Plum%20Door%20Top.meta.rot2.open.right.json) (block): **8690**
+- ![_Plum Door Top|meta|rot3|closed|right](textures/08691__Plum%20Door%20Top.meta.rot3.closed.right.png "texture") [_Plum Door Top|meta|rot3|closed|right](entries/08691__Plum%20Door%20Top.meta.rot3.closed.right.json) (block): **8691**
+- ![_Plum Door Top|meta|rot3|open|right](textures/08692__Plum%20Door%20Top.meta.rot3.open.right.png "texture") [_Plum Door Top|meta|rot3|open|right](entries/08692__Plum%20Door%20Top.meta.rot3.open.right.json) (block): **8692**
+- ![_Plum Door Top|meta|rot4|closed|right](textures/08693__Plum%20Door%20Top.meta.rot4.closed.right.png "texture") [_Plum Door Top|meta|rot4|closed|right](entries/08693__Plum%20Door%20Top.meta.rot4.closed.right.json) (block): **8693**
+- ![_Plum Door Top|meta|rot4|open|right](textures/08694__Plum%20Door%20Top.meta.rot4.open.right.png "texture") [_Plum Door Top|meta|rot4|open|right](entries/08694__Plum%20Door%20Top.meta.rot4.open.right.json) (block): **8694**
+- ![Cedar Door|meta|rot1|closed|right](textures/08695_Cedar%20Door.meta.rot1.closed.right.png "texture") [Cedar Door|meta|rot1|closed|right](entries/08695_Cedar%20Door.meta.rot1.closed.right.json) (block): **8695**
+- ![Cedar Door|meta|rot1|open|right](textures/08696_Cedar%20Door.meta.rot1.open.right.png "texture") [Cedar Door|meta|rot1|open|right](entries/08696_Cedar%20Door.meta.rot1.open.right.json) (block): **8696**
+- ![Cedar Door|meta|rot2|closed|right](textures/08697_Cedar%20Door.meta.rot2.closed.right.png "texture") [Cedar Door|meta|rot2|closed|right](entries/08697_Cedar%20Door.meta.rot2.closed.right.json) (block): **8697**
+- ![Cedar Door|meta|rot2|open|right](textures/08698_Cedar%20Door.meta.rot2.open.right.png "texture") [Cedar Door|meta|rot2|open|right](entries/08698_Cedar%20Door.meta.rot2.open.right.json) (block): **8698**
+- ![Cedar Door|meta|rot3|closed|right](textures/08699_Cedar%20Door.meta.rot3.closed.right.png "texture") [Cedar Door|meta|rot3|closed|right](entries/08699_Cedar%20Door.meta.rot3.closed.right.json) (block): **8699**
+- ![Cedar Door|meta|rot3|open|right](textures/08700_Cedar%20Door.meta.rot3.open.right.png "texture") [Cedar Door|meta|rot3|open|right](entries/08700_Cedar%20Door.meta.rot3.open.right.json) (block): **8700**
+- ![Cedar Door|meta|rot4|closed|right](textures/08701_Cedar%20Door.meta.rot4.closed.right.png "texture") [Cedar Door|meta|rot4|closed|right](entries/08701_Cedar%20Door.meta.rot4.closed.right.json) (block): **8701**
+- ![Cedar Door|meta|rot4|open|right](textures/08702_Cedar%20Door.meta.rot4.open.right.png "texture") [Cedar Door|meta|rot4|open|right](entries/08702_Cedar%20Door.meta.rot4.open.right.json) (block): **8702**
+- ![_Cedar Door Top|meta|rot1|closed|right](textures/08703__Cedar%20Door%20Top.meta.rot1.closed.right.png "texture") [_Cedar Door Top|meta|rot1|closed|right](entries/08703__Cedar%20Door%20Top.meta.rot1.closed.right.json) (block): **8703**
+- ![_Cedar Door Top|meta|rot1|open|right](textures/08704__Cedar%20Door%20Top.meta.rot1.open.right.png "texture") [_Cedar Door Top|meta|rot1|open|right](entries/08704__Cedar%20Door%20Top.meta.rot1.open.right.json) (block): **8704**
+- ![_Cedar Door Top|meta|rot2|closed|right](textures/08705__Cedar%20Door%20Top.meta.rot2.closed.right.png "texture") [_Cedar Door Top|meta|rot2|closed|right](entries/08705__Cedar%20Door%20Top.meta.rot2.closed.right.json) (block): **8705**
+- ![_Cedar Door Top|meta|rot2|open|right](textures/08706__Cedar%20Door%20Top.meta.rot2.open.right.png "texture") [_Cedar Door Top|meta|rot2|open|right](entries/08706__Cedar%20Door%20Top.meta.rot2.open.right.json) (block): **8706**
+- ![_Cedar Door Top|meta|rot3|closed|right](textures/08707__Cedar%20Door%20Top.meta.rot3.closed.right.png "texture") [_Cedar Door Top|meta|rot3|closed|right](entries/08707__Cedar%20Door%20Top.meta.rot3.closed.right.json) (block): **8707**
+- ![_Cedar Door Top|meta|rot3|open|right](textures/08708__Cedar%20Door%20Top.meta.rot3.open.right.png "texture") [_Cedar Door Top|meta|rot3|open|right](entries/08708__Cedar%20Door%20Top.meta.rot3.open.right.json) (block): **8708**
+- ![_Cedar Door Top|meta|rot4|closed|right](textures/08709__Cedar%20Door%20Top.meta.rot4.closed.right.png "texture") [_Cedar Door Top|meta|rot4|closed|right](entries/08709__Cedar%20Door%20Top.meta.rot4.closed.right.json) (block): **8709**
+- ![_Cedar Door Top|meta|rot4|open|right](textures/08710__Cedar%20Door%20Top.meta.rot4.open.right.png "texture") [_Cedar Door Top|meta|rot4|open|right](entries/08710__Cedar%20Door%20Top.meta.rot4.open.right.json) (block): **8710**
+- ![Aspen Door|meta|rot1|closed|right](textures/08711_Aspen%20Door.meta.rot1.closed.right.png "texture") [Aspen Door|meta|rot1|closed|right](entries/08711_Aspen%20Door.meta.rot1.closed.right.json) (block): **8711**
+- ![Aspen Door|meta|rot1|open|right](textures/08712_Aspen%20Door.meta.rot1.open.right.png "texture") [Aspen Door|meta|rot1|open|right](entries/08712_Aspen%20Door.meta.rot1.open.right.json) (block): **8712**
+- ![Aspen Door|meta|rot2|closed|right](textures/08713_Aspen%20Door.meta.rot2.closed.right.png "texture") [Aspen Door|meta|rot2|closed|right](entries/08713_Aspen%20Door.meta.rot2.closed.right.json) (block): **8713**
+- ![Aspen Door|meta|rot2|open|right](textures/08714_Aspen%20Door.meta.rot2.open.right.png "texture") [Aspen Door|meta|rot2|open|right](entries/08714_Aspen%20Door.meta.rot2.open.right.json) (block): **8714**
+- ![Aspen Door|meta|rot3|closed|right](textures/08715_Aspen%20Door.meta.rot3.closed.right.png "texture") [Aspen Door|meta|rot3|closed|right](entries/08715_Aspen%20Door.meta.rot3.closed.right.json) (block): **8715**
+- ![Aspen Door|meta|rot3|open|right](textures/08716_Aspen%20Door.meta.rot3.open.right.png "texture") [Aspen Door|meta|rot3|open|right](entries/08716_Aspen%20Door.meta.rot3.open.right.json) (block): **8716**
+- ![Aspen Door|meta|rot4|closed|right](textures/08717_Aspen%20Door.meta.rot4.closed.right.png "texture") [Aspen Door|meta|rot4|closed|right](entries/08717_Aspen%20Door.meta.rot4.closed.right.json) (block): **8717**
+- ![Aspen Door|meta|rot4|open|right](textures/08718_Aspen%20Door.meta.rot4.open.right.png "texture") [Aspen Door|meta|rot4|open|right](entries/08718_Aspen%20Door.meta.rot4.open.right.json) (block): **8718**
+- ![_Aspen Door Top|meta|rot1|closed|right](textures/08719__Aspen%20Door%20Top.meta.rot1.closed.right.png "texture") [_Aspen Door Top|meta|rot1|closed|right](entries/08719__Aspen%20Door%20Top.meta.rot1.closed.right.json) (block): **8719**
+- ![_Aspen Door Top|meta|rot1|open|right](textures/08720__Aspen%20Door%20Top.meta.rot1.open.right.png "texture") [_Aspen Door Top|meta|rot1|open|right](entries/08720__Aspen%20Door%20Top.meta.rot1.open.right.json) (block): **8720**
+- ![_Aspen Door Top|meta|rot2|closed|right](textures/08721__Aspen%20Door%20Top.meta.rot2.closed.right.png "texture") [_Aspen Door Top|meta|rot2|closed|right](entries/08721__Aspen%20Door%20Top.meta.rot2.closed.right.json) (block): **8721**
+- ![_Aspen Door Top|meta|rot2|open|right](textures/08722__Aspen%20Door%20Top.meta.rot2.open.right.png "texture") [_Aspen Door Top|meta|rot2|open|right](entries/08722__Aspen%20Door%20Top.meta.rot2.open.right.json) (block): **8722**
+- ![_Aspen Door Top|meta|rot3|closed|right](textures/08723__Aspen%20Door%20Top.meta.rot3.closed.right.png "texture") [_Aspen Door Top|meta|rot3|closed|right](entries/08723__Aspen%20Door%20Top.meta.rot3.closed.right.json) (block): **8723**
+- ![_Aspen Door Top|meta|rot3|open|right](textures/08724__Aspen%20Door%20Top.meta.rot3.open.right.png "texture") [_Aspen Door Top|meta|rot3|open|right](entries/08724__Aspen%20Door%20Top.meta.rot3.open.right.json) (block): **8724**
+- ![_Aspen Door Top|meta|rot4|closed|right](textures/08725__Aspen%20Door%20Top.meta.rot4.closed.right.png "texture") [_Aspen Door Top|meta|rot4|closed|right](entries/08725__Aspen%20Door%20Top.meta.rot4.closed.right.json) (block): **8725**
+- ![_Aspen Door Top|meta|rot4|open|right](textures/08726__Aspen%20Door%20Top.meta.rot4.open.right.png "texture") [_Aspen Door Top|meta|rot4|open|right](entries/08726__Aspen%20Door%20Top.meta.rot4.open.right.json) (block): **8726**
+- ![Jungle Door|meta|rot1|closed|right](textures/08727_Jungle%20Door.meta.rot1.closed.right.png "texture") [Jungle Door|meta|rot1|closed|right](entries/08727_Jungle%20Door.meta.rot1.closed.right.json) (block): **8727**
+- ![Jungle Door|meta|rot1|open|right](textures/08728_Jungle%20Door.meta.rot1.open.right.png "texture") [Jungle Door|meta|rot1|open|right](entries/08728_Jungle%20Door.meta.rot1.open.right.json) (block): **8728**
+- ![Jungle Door|meta|rot2|closed|right](textures/08729_Jungle%20Door.meta.rot2.closed.right.png "texture") [Jungle Door|meta|rot2|closed|right](entries/08729_Jungle%20Door.meta.rot2.closed.right.json) (block): **8729**
+- ![Jungle Door|meta|rot2|open|right](textures/08730_Jungle%20Door.meta.rot2.open.right.png "texture") [Jungle Door|meta|rot2|open|right](entries/08730_Jungle%20Door.meta.rot2.open.right.json) (block): **8730**
+- ![Jungle Door|meta|rot3|closed|right](textures/08731_Jungle%20Door.meta.rot3.closed.right.png "texture") [Jungle Door|meta|rot3|closed|right](entries/08731_Jungle%20Door.meta.rot3.closed.right.json) (block): **8731**
+- ![Jungle Door|meta|rot3|open|right](textures/08732_Jungle%20Door.meta.rot3.open.right.png "texture") [Jungle Door|meta|rot3|open|right](entries/08732_Jungle%20Door.meta.rot3.open.right.json) (block): **8732**
+- ![Jungle Door|meta|rot4|closed|right](textures/08733_Jungle%20Door.meta.rot4.closed.right.png "texture") [Jungle Door|meta|rot4|closed|right](entries/08733_Jungle%20Door.meta.rot4.closed.right.json) (block): **8733**
+- ![Jungle Door|meta|rot4|open|right](textures/08734_Jungle%20Door.meta.rot4.open.right.png "texture") [Jungle Door|meta|rot4|open|right](entries/08734_Jungle%20Door.meta.rot4.open.right.json) (block): **8734**
+- ![_Jungle Door Top|meta|rot1|closed|right](textures/08735__Jungle%20Door%20Top.meta.rot1.closed.right.png "texture") [_Jungle Door Top|meta|rot1|closed|right](entries/08735__Jungle%20Door%20Top.meta.rot1.closed.right.json) (block): **8735**
+- ![_Jungle Door Top|meta|rot1|open|right](textures/08736__Jungle%20Door%20Top.meta.rot1.open.right.png "texture") [_Jungle Door Top|meta|rot1|open|right](entries/08736__Jungle%20Door%20Top.meta.rot1.open.right.json) (block): **8736**
+- ![_Jungle Door Top|meta|rot2|closed|right](textures/08737__Jungle%20Door%20Top.meta.rot2.closed.right.png "texture") [_Jungle Door Top|meta|rot2|closed|right](entries/08737__Jungle%20Door%20Top.meta.rot2.closed.right.json) (block): **8737**
+- ![_Jungle Door Top|meta|rot2|open|right](textures/08738__Jungle%20Door%20Top.meta.rot2.open.right.png "texture") [_Jungle Door Top|meta|rot2|open|right](entries/08738__Jungle%20Door%20Top.meta.rot2.open.right.json) (block): **8738**
+- ![_Jungle Door Top|meta|rot3|closed|right](textures/08739__Jungle%20Door%20Top.meta.rot3.closed.right.png "texture") [_Jungle Door Top|meta|rot3|closed|right](entries/08739__Jungle%20Door%20Top.meta.rot3.closed.right.json) (block): **8739**
+- ![_Jungle Door Top|meta|rot3|open|right](textures/08740__Jungle%20Door%20Top.meta.rot3.open.right.png "texture") [_Jungle Door Top|meta|rot3|open|right](entries/08740__Jungle%20Door%20Top.meta.rot3.open.right.json) (block): **8740**
+- ![_Jungle Door Top|meta|rot4|closed|right](textures/08741__Jungle%20Door%20Top.meta.rot4.closed.right.png "texture") [_Jungle Door Top|meta|rot4|closed|right](entries/08741__Jungle%20Door%20Top.meta.rot4.closed.right.json) (block): **8741**
+- ![_Jungle Door Top|meta|rot4|open|right](textures/08742__Jungle%20Door%20Top.meta.rot4.open.right.png "texture") [_Jungle Door Top|meta|rot4|open|right](entries/08742__Jungle%20Door%20Top.meta.rot4.open.right.json) (block): **8742**
+- ![Palm Door|meta|rot1|closed|right](textures/08743_Palm%20Door.meta.rot1.closed.right.png "texture") [Palm Door|meta|rot1|closed|right](entries/08743_Palm%20Door.meta.rot1.closed.right.json) (block): **8743**
+- ![Palm Door|meta|rot1|open|right](textures/08744_Palm%20Door.meta.rot1.open.right.png "texture") [Palm Door|meta|rot1|open|right](entries/08744_Palm%20Door.meta.rot1.open.right.json) (block): **8744**
+- ![Palm Door|meta|rot2|closed|right](textures/08745_Palm%20Door.meta.rot2.closed.right.png "texture") [Palm Door|meta|rot2|closed|right](entries/08745_Palm%20Door.meta.rot2.closed.right.json) (block): **8745**
+- ![Palm Door|meta|rot2|open|right](textures/08746_Palm%20Door.meta.rot2.open.right.png "texture") [Palm Door|meta|rot2|open|right](entries/08746_Palm%20Door.meta.rot2.open.right.json) (block): **8746**
+- ![Palm Door|meta|rot3|closed|right](textures/08747_Palm%20Door.meta.rot3.closed.right.png "texture") [Palm Door|meta|rot3|closed|right](entries/08747_Palm%20Door.meta.rot3.closed.right.json) (block): **8747**
+- ![Palm Door|meta|rot3|open|right](textures/08748_Palm%20Door.meta.rot3.open.right.png "texture") [Palm Door|meta|rot3|open|right](entries/08748_Palm%20Door.meta.rot3.open.right.json) (block): **8748**
+- ![Palm Door|meta|rot4|closed|right](textures/08749_Palm%20Door.meta.rot4.closed.right.png "texture") [Palm Door|meta|rot4|closed|right](entries/08749_Palm%20Door.meta.rot4.closed.right.json) (block): **8749**
+- ![Palm Door|meta|rot4|open|right](textures/08750_Palm%20Door.meta.rot4.open.right.png "texture") [Palm Door|meta|rot4|open|right](entries/08750_Palm%20Door.meta.rot4.open.right.json) (block): **8750**
+- ![_Palm Door Top|meta|rot1|closed|right](textures/08751__Palm%20Door%20Top.meta.rot1.closed.right.png "texture") [_Palm Door Top|meta|rot1|closed|right](entries/08751__Palm%20Door%20Top.meta.rot1.closed.right.json) (block): **8751**
+- ![_Palm Door Top|meta|rot1|open|right](textures/08752__Palm%20Door%20Top.meta.rot1.open.right.png "texture") [_Palm Door Top|meta|rot1|open|right](entries/08752__Palm%20Door%20Top.meta.rot1.open.right.json) (block): **8752**
+- ![_Palm Door Top|meta|rot2|closed|right](textures/08753__Palm%20Door%20Top.meta.rot2.closed.right.png "texture") [_Palm Door Top|meta|rot2|closed|right](entries/08753__Palm%20Door%20Top.meta.rot2.closed.right.json) (block): **8753**
+- ![_Palm Door Top|meta|rot2|open|right](textures/08754__Palm%20Door%20Top.meta.rot2.open.right.png "texture") [_Palm Door Top|meta|rot2|open|right](entries/08754__Palm%20Door%20Top.meta.rot2.open.right.json) (block): **8754**
+- ![_Palm Door Top|meta|rot3|closed|right](textures/08755__Palm%20Door%20Top.meta.rot3.closed.right.png "texture") [_Palm Door Top|meta|rot3|closed|right](entries/08755__Palm%20Door%20Top.meta.rot3.closed.right.json) (block): **8755**
+- ![_Palm Door Top|meta|rot3|open|right](textures/08756__Palm%20Door%20Top.meta.rot3.open.right.png "texture") [_Palm Door Top|meta|rot3|open|right](entries/08756__Palm%20Door%20Top.meta.rot3.open.right.json) (block): **8756**
+- ![_Palm Door Top|meta|rot4|closed|right](textures/08757__Palm%20Door%20Top.meta.rot4.closed.right.png "texture") [_Palm Door Top|meta|rot4|closed|right](entries/08757__Palm%20Door%20Top.meta.rot4.closed.right.json) (block): **8757**
+- ![_Palm Door Top|meta|rot4|open|right](textures/08758__Palm%20Door%20Top.meta.rot4.open.right.png "texture") [_Palm Door Top|meta|rot4|open|right](entries/08758__Palm%20Door%20Top.meta.rot4.open.right.json) (block): **8758**
+- ![Pear Door|meta|rot1|closed|right](textures/08759_Pear%20Door.meta.rot1.closed.right.png "texture") [Pear Door|meta|rot1|closed|right](entries/08759_Pear%20Door.meta.rot1.closed.right.json) (block): **8759**
+- ![Pear Door|meta|rot1|open|right](textures/08760_Pear%20Door.meta.rot1.open.right.png "texture") [Pear Door|meta|rot1|open|right](entries/08760_Pear%20Door.meta.rot1.open.right.json) (block): **8760**
+- ![Pear Door|meta|rot2|closed|right](textures/08761_Pear%20Door.meta.rot2.closed.right.png "texture") [Pear Door|meta|rot2|closed|right](entries/08761_Pear%20Door.meta.rot2.closed.right.json) (block): **8761**
+- ![Pear Door|meta|rot2|open|right](textures/08762_Pear%20Door.meta.rot2.open.right.png "texture") [Pear Door|meta|rot2|open|right](entries/08762_Pear%20Door.meta.rot2.open.right.json) (block): **8762**
+- ![Pear Door|meta|rot3|closed|right](textures/08763_Pear%20Door.meta.rot3.closed.right.png "texture") [Pear Door|meta|rot3|closed|right](entries/08763_Pear%20Door.meta.rot3.closed.right.json) (block): **8763**
+- ![Pear Door|meta|rot3|open|right](textures/08764_Pear%20Door.meta.rot3.open.right.png "texture") [Pear Door|meta|rot3|open|right](entries/08764_Pear%20Door.meta.rot3.open.right.json) (block): **8764**
+- ![Pear Door|meta|rot4|closed|right](textures/08765_Pear%20Door.meta.rot4.closed.right.png "texture") [Pear Door|meta|rot4|closed|right](entries/08765_Pear%20Door.meta.rot4.closed.right.json) (block): **8765**
+- ![Pear Door|meta|rot4|open|right](textures/08766_Pear%20Door.meta.rot4.open.right.png "texture") [Pear Door|meta|rot4|open|right](entries/08766_Pear%20Door.meta.rot4.open.right.json) (block): **8766**
+- ![_Pear Door Top|meta|rot1|closed|right](textures/08767__Pear%20Door%20Top.meta.rot1.closed.right.png "texture") [_Pear Door Top|meta|rot1|closed|right](entries/08767__Pear%20Door%20Top.meta.rot1.closed.right.json) (block): **8767**
+- ![_Pear Door Top|meta|rot1|open|right](textures/08768__Pear%20Door%20Top.meta.rot1.open.right.png "texture") [_Pear Door Top|meta|rot1|open|right](entries/08768__Pear%20Door%20Top.meta.rot1.open.right.json) (block): **8768**
+- ![_Pear Door Top|meta|rot2|closed|right](textures/08769__Pear%20Door%20Top.meta.rot2.closed.right.png "texture") [_Pear Door Top|meta|rot2|closed|right](entries/08769__Pear%20Door%20Top.meta.rot2.closed.right.json) (block): **8769**
+- ![_Pear Door Top|meta|rot2|open|right](textures/08770__Pear%20Door%20Top.meta.rot2.open.right.png "texture") [_Pear Door Top|meta|rot2|open|right](entries/08770__Pear%20Door%20Top.meta.rot2.open.right.json) (block): **8770**
+- ![_Pear Door Top|meta|rot3|closed|right](textures/08771__Pear%20Door%20Top.meta.rot3.closed.right.png "texture") [_Pear Door Top|meta|rot3|closed|right](entries/08771__Pear%20Door%20Top.meta.rot3.closed.right.json) (block): **8771**
+- ![_Pear Door Top|meta|rot3|open|right](textures/08772__Pear%20Door%20Top.meta.rot3.open.right.png "texture") [_Pear Door Top|meta|rot3|open|right](entries/08772__Pear%20Door%20Top.meta.rot3.open.right.json) (block): **8772**
+- ![_Pear Door Top|meta|rot4|closed|right](textures/08773__Pear%20Door%20Top.meta.rot4.closed.right.png "texture") [_Pear Door Top|meta|rot4|closed|right](entries/08773__Pear%20Door%20Top.meta.rot4.closed.right.json) (block): **8773**
+- ![_Pear Door Top|meta|rot4|open|right](textures/08774__Pear%20Door%20Top.meta.rot4.open.right.png "texture") [_Pear Door Top|meta|rot4|open|right](entries/08774__Pear%20Door%20Top.meta.rot4.open.right.json) (block): **8774**
+- ![Cherry Door|meta|rot1|closed|right](textures/08775_Cherry%20Door.meta.rot1.closed.right.png "texture") [Cherry Door|meta|rot1|closed|right](entries/08775_Cherry%20Door.meta.rot1.closed.right.json) (block): **8775**
+- ![Cherry Door|meta|rot1|open|right](textures/08776_Cherry%20Door.meta.rot1.open.right.png "texture") [Cherry Door|meta|rot1|open|right](entries/08776_Cherry%20Door.meta.rot1.open.right.json) (block): **8776**
+- ![Cherry Door|meta|rot2|closed|right](textures/08777_Cherry%20Door.meta.rot2.closed.right.png "texture") [Cherry Door|meta|rot2|closed|right](entries/08777_Cherry%20Door.meta.rot2.closed.right.json) (block): **8777**
+- ![Cherry Door|meta|rot2|open|right](textures/08778_Cherry%20Door.meta.rot2.open.right.png "texture") [Cherry Door|meta|rot2|open|right](entries/08778_Cherry%20Door.meta.rot2.open.right.json) (block): **8778**
+- ![Cherry Door|meta|rot3|closed|right](textures/08779_Cherry%20Door.meta.rot3.closed.right.png "texture") [Cherry Door|meta|rot3|closed|right](entries/08779_Cherry%20Door.meta.rot3.closed.right.json) (block): **8779**
+- ![Cherry Door|meta|rot3|open|right](textures/08780_Cherry%20Door.meta.rot3.open.right.png "texture") [Cherry Door|meta|rot3|open|right](entries/08780_Cherry%20Door.meta.rot3.open.right.json) (block): **8780**
+- ![Cherry Door|meta|rot4|closed|right](textures/08781_Cherry%20Door.meta.rot4.closed.right.png "texture") [Cherry Door|meta|rot4|closed|right](entries/08781_Cherry%20Door.meta.rot4.closed.right.json) (block): **8781**
+- ![Cherry Door|meta|rot4|open|right](textures/08782_Cherry%20Door.meta.rot4.open.right.png "texture") [Cherry Door|meta|rot4|open|right](entries/08782_Cherry%20Door.meta.rot4.open.right.json) (block): **8782**
+- ![_Cherry Door Top|meta|rot1|closed|right](textures/08783__Cherry%20Door%20Top.meta.rot1.closed.right.png "texture") [_Cherry Door Top|meta|rot1|closed|right](entries/08783__Cherry%20Door%20Top.meta.rot1.closed.right.json) (block): **8783**
+- ![_Cherry Door Top|meta|rot1|open|right](textures/08784__Cherry%20Door%20Top.meta.rot1.open.right.png "texture") [_Cherry Door Top|meta|rot1|open|right](entries/08784__Cherry%20Door%20Top.meta.rot1.open.right.json) (block): **8784**
+- ![_Cherry Door Top|meta|rot2|closed|right](textures/08785__Cherry%20Door%20Top.meta.rot2.closed.right.png "texture") [_Cherry Door Top|meta|rot2|closed|right](entries/08785__Cherry%20Door%20Top.meta.rot2.closed.right.json) (block): **8785**
+- ![_Cherry Door Top|meta|rot2|open|right](textures/08786__Cherry%20Door%20Top.meta.rot2.open.right.png "texture") [_Cherry Door Top|meta|rot2|open|right](entries/08786__Cherry%20Door%20Top.meta.rot2.open.right.json) (block): **8786**
+- ![_Cherry Door Top|meta|rot3|closed|right](textures/08787__Cherry%20Door%20Top.meta.rot3.closed.right.png "texture") [_Cherry Door Top|meta|rot3|closed|right](entries/08787__Cherry%20Door%20Top.meta.rot3.closed.right.json) (block): **8787**
+- ![_Cherry Door Top|meta|rot3|open|right](textures/08788__Cherry%20Door%20Top.meta.rot3.open.right.png "texture") [_Cherry Door Top|meta|rot3|open|right](entries/08788__Cherry%20Door%20Top.meta.rot3.open.right.json) (block): **8788**
+- ![_Cherry Door Top|meta|rot4|closed|right](textures/08789__Cherry%20Door%20Top.meta.rot4.closed.right.png "texture") [_Cherry Door Top|meta|rot4|closed|right](entries/08789__Cherry%20Door%20Top.meta.rot4.closed.right.json) (block): **8789**
+- ![_Cherry Door Top|meta|rot4|open|right](textures/08790__Cherry%20Door%20Top.meta.rot4.open.right.png "texture") [_Cherry Door Top|meta|rot4|open|right](entries/08790__Cherry%20Door%20Top.meta.rot4.open.right.json) (block): **8790**
+- ![Spectral Door|meta|rot1|closed|right](textures/08791_Spectral%20Door.meta.rot1.closed.right.png "texture") [Spectral Door|meta|rot1|closed|right](entries/08791_Spectral%20Door.meta.rot1.closed.right.json) (block): **8791**
+- ![Spectral Door|meta|rot1|open|right](textures/08792_Spectral%20Door.meta.rot1.open.right.png "texture") [Spectral Door|meta|rot1|open|right](entries/08792_Spectral%20Door.meta.rot1.open.right.json) (block): **8792**
+- ![Spectral Door|meta|rot2|closed|right](textures/08793_Spectral%20Door.meta.rot2.closed.right.png "texture") [Spectral Door|meta|rot2|closed|right](entries/08793_Spectral%20Door.meta.rot2.closed.right.json) (block): **8793**
+- ![Spectral Door|meta|rot2|open|right](textures/08794_Spectral%20Door.meta.rot2.open.right.png "texture") [Spectral Door|meta|rot2|open|right](entries/08794_Spectral%20Door.meta.rot2.open.right.json) (block): **8794**
+- ![Spectral Door|meta|rot3|closed|right](textures/08795_Spectral%20Door.meta.rot3.closed.right.png "texture") [Spectral Door|meta|rot3|closed|right](entries/08795_Spectral%20Door.meta.rot3.closed.right.json) (block): **8795**
+- ![Spectral Door|meta|rot3|open|right](textures/08796_Spectral%20Door.meta.rot3.open.right.png "texture") [Spectral Door|meta|rot3|open|right](entries/08796_Spectral%20Door.meta.rot3.open.right.json) (block): **8796**
+- ![Spectral Door|meta|rot4|closed|right](textures/08797_Spectral%20Door.meta.rot4.closed.right.png "texture") [Spectral Door|meta|rot4|closed|right](entries/08797_Spectral%20Door.meta.rot4.closed.right.json) (block): **8797**
+- ![Spectral Door|meta|rot4|open|right](textures/08798_Spectral%20Door.meta.rot4.open.right.png "texture") [Spectral Door|meta|rot4|open|right](entries/08798_Spectral%20Door.meta.rot4.open.right.json) (block): **8798**
+- ![_Spectral Door Top|meta|rot1|closed|right](textures/08799__Spectral%20Door%20Top.meta.rot1.closed.right.png "texture") [_Spectral Door Top|meta|rot1|closed|right](entries/08799__Spectral%20Door%20Top.meta.rot1.closed.right.json) (block): **8799**
+- ![_Spectral Door Top|meta|rot1|open|right](textures/08800__Spectral%20Door%20Top.meta.rot1.open.right.png "texture") [_Spectral Door Top|meta|rot1|open|right](entries/08800__Spectral%20Door%20Top.meta.rot1.open.right.json) (block): **8800**
+- ![_Spectral Door Top|meta|rot2|closed|right](textures/08801__Spectral%20Door%20Top.meta.rot2.closed.right.png "texture") [_Spectral Door Top|meta|rot2|closed|right](entries/08801__Spectral%20Door%20Top.meta.rot2.closed.right.json) (block): **8801**
+- ![_Spectral Door Top|meta|rot2|open|right](textures/08802__Spectral%20Door%20Top.meta.rot2.open.right.png "texture") [_Spectral Door Top|meta|rot2|open|right](entries/08802__Spectral%20Door%20Top.meta.rot2.open.right.json) (block): **8802**
+- ![_Spectral Door Top|meta|rot3|closed|right](textures/08803__Spectral%20Door%20Top.meta.rot3.closed.right.png "texture") [_Spectral Door Top|meta|rot3|closed|right](entries/08803__Spectral%20Door%20Top.meta.rot3.closed.right.json) (block): **8803**
+- ![_Spectral Door Top|meta|rot3|open|right](textures/08804__Spectral%20Door%20Top.meta.rot3.open.right.png "texture") [_Spectral Door Top|meta|rot3|open|right](entries/08804__Spectral%20Door%20Top.meta.rot3.open.right.json) (block): **8804**
+- ![_Spectral Door Top|meta|rot4|closed|right](textures/08805__Spectral%20Door%20Top.meta.rot4.closed.right.png "texture") [_Spectral Door Top|meta|rot4|closed|right](entries/08805__Spectral%20Door%20Top.meta.rot4.closed.right.json) (block): **8805**
+- ![_Spectral Door Top|meta|rot4|open|right](textures/08806__Spectral%20Door%20Top.meta.rot4.open.right.png "texture") [_Spectral Door Top|meta|rot4|open|right](entries/08806__Spectral%20Door%20Top.meta.rot4.open.right.json) (block): **8806**
+- ![Mango Door|meta|rot1|closed|right](textures/08807_Mango%20Door.meta.rot1.closed.right.png "texture") [Mango Door|meta|rot1|closed|right](entries/08807_Mango%20Door.meta.rot1.closed.right.json) (block): **8807**
+- ![Mango Door|meta|rot1|open|right](textures/08808_Mango%20Door.meta.rot1.open.right.png "texture") [Mango Door|meta|rot1|open|right](entries/08808_Mango%20Door.meta.rot1.open.right.json) (block): **8808**
+- ![Mango Door|meta|rot2|closed|right](textures/08809_Mango%20Door.meta.rot2.closed.right.png "texture") [Mango Door|meta|rot2|closed|right](entries/08809_Mango%20Door.meta.rot2.closed.right.json) (block): **8809**
+- ![Mango Door|meta|rot2|open|right](textures/08810_Mango%20Door.meta.rot2.open.right.png "texture") [Mango Door|meta|rot2|open|right](entries/08810_Mango%20Door.meta.rot2.open.right.json) (block): **8810**
+- ![Mango Door|meta|rot3|closed|right](textures/08811_Mango%20Door.meta.rot3.closed.right.png "texture") [Mango Door|meta|rot3|closed|right](entries/08811_Mango%20Door.meta.rot3.closed.right.json) (block): **8811**
+- ![Mango Door|meta|rot3|open|right](textures/08812_Mango%20Door.meta.rot3.open.right.png "texture") [Mango Door|meta|rot3|open|right](entries/08812_Mango%20Door.meta.rot3.open.right.json) (block): **8812**
+- ![Mango Door|meta|rot4|closed|right](textures/08813_Mango%20Door.meta.rot4.closed.right.png "texture") [Mango Door|meta|rot4|closed|right](entries/08813_Mango%20Door.meta.rot4.closed.right.json) (block): **8813**
+- ![Mango Door|meta|rot4|open|right](textures/08814_Mango%20Door.meta.rot4.open.right.png "texture") [Mango Door|meta|rot4|open|right](entries/08814_Mango%20Door.meta.rot4.open.right.json) (block): **8814**
+- ![_Mango Door Top|meta|rot1|closed|right](textures/08815__Mango%20Door%20Top.meta.rot1.closed.right.png "texture") [_Mango Door Top|meta|rot1|closed|right](entries/08815__Mango%20Door%20Top.meta.rot1.closed.right.json) (block): **8815**
+- ![_Mango Door Top|meta|rot1|open|right](textures/08816__Mango%20Door%20Top.meta.rot1.open.right.png "texture") [_Mango Door Top|meta|rot1|open|right](entries/08816__Mango%20Door%20Top.meta.rot1.open.right.json) (block): **8816**
+- ![_Mango Door Top|meta|rot2|closed|right](textures/08817__Mango%20Door%20Top.meta.rot2.closed.right.png "texture") [_Mango Door Top|meta|rot2|closed|right](entries/08817__Mango%20Door%20Top.meta.rot2.closed.right.json) (block): **8817**
+- ![_Mango Door Top|meta|rot2|open|right](textures/08818__Mango%20Door%20Top.meta.rot2.open.right.png "texture") [_Mango Door Top|meta|rot2|open|right](entries/08818__Mango%20Door%20Top.meta.rot2.open.right.json) (block): **8818**
+- ![_Mango Door Top|meta|rot3|closed|right](textures/08819__Mango%20Door%20Top.meta.rot3.closed.right.png "texture") [_Mango Door Top|meta|rot3|closed|right](entries/08819__Mango%20Door%20Top.meta.rot3.closed.right.json) (block): **8819**
+- ![_Mango Door Top|meta|rot3|open|right](textures/08820__Mango%20Door%20Top.meta.rot3.open.right.png "texture") [_Mango Door Top|meta|rot3|open|right](entries/08820__Mango%20Door%20Top.meta.rot3.open.right.json) (block): **8820**
+- ![_Mango Door Top|meta|rot4|closed|right](textures/08821__Mango%20Door%20Top.meta.rot4.closed.right.png "texture") [_Mango Door Top|meta|rot4|closed|right](entries/08821__Mango%20Door%20Top.meta.rot4.closed.right.json) (block): **8821**
+- ![_Mango Door Top|meta|rot4|open|right](textures/08822__Mango%20Door%20Top.meta.rot4.open.right.png "texture") [_Mango Door Top|meta|rot4|open|right](entries/08822__Mango%20Door%20Top.meta.rot4.open.right.json) (block): **8822**
+- ![One Way Glass](textures/08823_One%20Way%20Glass.png "texture") [One Way Glass](entries/08823_One%20Way%20Glass.json) (block) — display: One-Way Glass: **8823**
+- ![One Way Glass|meta|rot2](textures/08824_One%20Way%20Glass.meta.rot2.png "texture") [One Way Glass|meta|rot2](entries/08824_One%20Way%20Glass.meta.rot2.json) (block) — display: One-Way Glass: **8824**
+- ![One Way Glass|meta|rot3](textures/08825_One%20Way%20Glass.meta.rot3.png "texture") [One Way Glass|meta|rot3](entries/08825_One%20Way%20Glass.meta.rot3.json) (block) — display: One-Way Glass: **8825**
+- ![One Way Glass|meta|rot4](textures/08826_One%20Way%20Glass.meta.rot4.png "texture") [One Way Glass|meta|rot4](entries/08826_One%20Way%20Glass.meta.rot4.json) (block) — display: One-Way Glass: **8826**
 
 </details>
 
-- Assets: media 3587 (+73/-49) · models 1642 · sounds 975 (+12) · site 1608 · translations 19 (+19)
+- Assets: media 3619 (+80/-46) · models 1642 · sounds 977 · site 1627 (+15/-9) · translations 19 (+19)
 ID changes: [ID-CHANGES.md](ID-CHANGES.md)
 Older updates: [HISTORY.md](HISTORY.md)

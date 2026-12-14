@@ -1,0 +1,26 @@
+{
+  "id": 8680,
+  "name": "Plum Door|meta|rot1|open|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "Plum Door Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "Plum Door",
+    "rootId": 522,
+    "metaStr": "meta|rot1|open|right",
+    "rot": 1,
+    "open": true
+  },
+  "ib": [
+    0,
+    0,
+    0,
+    0.125,
+    1,
+    1
+  ]
+}

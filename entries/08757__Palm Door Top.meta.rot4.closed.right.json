@@ -1,0 +1,27 @@
+{
+  "id": 8757,
+  "name": "_Palm Door Top|meta|rot4|closed|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "drops": "Palm Door",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "_Palm Door Top Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "_Palm Door Top",
+    "rootId": 594,
+    "metaStr": "meta|rot4|closed|right",
+    "rot": 4,
+    "open": false
+  },
+  "ib": [
+    0,
+    0,
+    0,
+    0.125,
+    1,
+    1
+  ]
+}

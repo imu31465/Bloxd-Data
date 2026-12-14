@@ -1,0 +1,27 @@
+{
+  "id": 8821,
+  "name": "_Mango Door Top|meta|rot4|closed|right",
+  "kind": "block",
+  "ttb": 3600,
+  "harvestType": "wood",
+  "drops": "Mango Door",
+  "particlesIgnoreBlack": true,
+  "model": "door",
+  "blockModel": "_Mango Door Top Hinge Right",
+  "stackable": true,
+  "meta": {
+    "rootName": "_Mango Door Top",
+    "rootId": 1978,
+    "metaStr": "meta|rot4|closed|right",
+    "rot": 4,
+    "open": false
+  },
+  "ib": [
+    0,
+    0,
+    0,
+    0.125,
+    1,
+    1
+  ]
+}
