@@ -2,6 +2,1783 @@
 
 Diffs from older updates, newest first. Thumbnails are only shown in [CHANGES.md](CHANGES.md) and [ID-CHANGES.md](ID-CHANGES.md) (the latest diff) to keep this file renderable.
 
+- Run at: 2026-12-14T16:44:22.456Z
+- Bundle: https://bloxd.io/static/js/wzxp2c.main.0107583b.js
+- Entries: 10218 -> 10398
+
+| Type | Count |
+|---|---|
+| Added | 180 |
+| Removed | 0 |
+| ID changed | 1571 |
+
+<details>
+<summary>Added (180)</summary>
+
+- Maple Door|meta|rot1|closed|right (block): **8647**
+- Maple Door|meta|rot1|open|right (block): **8648**
+- Maple Door|meta|rot2|closed|right (block): **8649**
+- Maple Door|meta|rot2|open|right (block): **8650**
+- Maple Door|meta|rot3|closed|right (block): **8651**
+- Maple Door|meta|rot3|open|right (block): **8652**
+- Maple Door|meta|rot4|closed|right (block): **8653**
+- Maple Door|meta|rot4|open|right (block): **8654**
+- _Maple Door Top|meta|rot1|closed|right (block): **8655**
+- _Maple Door Top|meta|rot1|open|right (block): **8656**
+- _Maple Door Top|meta|rot2|closed|right (block): **8657**
+- _Maple Door Top|meta|rot2|open|right (block): **8658**
+- _Maple Door Top|meta|rot3|closed|right (block): **8659**
+- _Maple Door Top|meta|rot3|open|right (block): **8660**
+- _Maple Door Top|meta|rot4|closed|right (block): **8661**
+- _Maple Door Top|meta|rot4|open|right (block): **8662**
+- Pine Door|meta|rot1|closed|right (block): **8663**
+- Pine Door|meta|rot1|open|right (block): **8664**
+- Pine Door|meta|rot2|closed|right (block): **8665**
+- Pine Door|meta|rot2|open|right (block): **8666**
+- Pine Door|meta|rot3|closed|right (block): **8667**
+- Pine Door|meta|rot3|open|right (block): **8668**
+- Pine Door|meta|rot4|closed|right (block): **8669**
+- Pine Door|meta|rot4|open|right (block): **8670**
+- _Pine Door Top|meta|rot1|closed|right (block): **8671**
+- _Pine Door Top|meta|rot1|open|right (block): **8672**
+- _Pine Door Top|meta|rot2|closed|right (block): **8673**
+- _Pine Door Top|meta|rot2|open|right (block): **8674**
+- _Pine Door Top|meta|rot3|closed|right (block): **8675**
+- _Pine Door Top|meta|rot3|open|right (block): **8676**
+- _Pine Door Top|meta|rot4|closed|right (block): **8677**
+- _Pine Door Top|meta|rot4|open|right (block): **8678**
+- Plum Door|meta|rot1|closed|right (block): **8679**
+- Plum Door|meta|rot1|open|right (block): **8680**
+- Plum Door|meta|rot2|closed|right (block): **8681**
+- Plum Door|meta|rot2|open|right (block): **8682**
+- Plum Door|meta|rot3|closed|right (block): **8683**
+- Plum Door|meta|rot3|open|right (block): **8684**
+- Plum Door|meta|rot4|closed|right (block): **8685**
+- Plum Door|meta|rot4|open|right (block): **8686**
+- _Plum Door Top|meta|rot1|closed|right (block): **8687**
+- _Plum Door Top|meta|rot1|open|right (block): **8688**
+- _Plum Door Top|meta|rot2|closed|right (block): **8689**
+- _Plum Door Top|meta|rot2|open|right (block): **8690**
+- _Plum Door Top|meta|rot3|closed|right (block): **8691**
+- _Plum Door Top|meta|rot3|open|right (block): **8692**
+- _Plum Door Top|meta|rot4|closed|right (block): **8693**
+- _Plum Door Top|meta|rot4|open|right (block): **8694**
+- Cedar Door|meta|rot1|closed|right (block): **8695**
+- Cedar Door|meta|rot1|open|right (block): **8696**
+- Cedar Door|meta|rot2|closed|right (block): **8697**
+- Cedar Door|meta|rot2|open|right (block): **8698**
+- Cedar Door|meta|rot3|closed|right (block): **8699**
+- Cedar Door|meta|rot3|open|right (block): **8700**
+- Cedar Door|meta|rot4|closed|right (block): **8701**
+- Cedar Door|meta|rot4|open|right (block): **8702**
+- _Cedar Door Top|meta|rot1|closed|right (block): **8703**
+- _Cedar Door Top|meta|rot1|open|right (block): **8704**
+- _Cedar Door Top|meta|rot2|closed|right (block): **8705**
+- _Cedar Door Top|meta|rot2|open|right (block): **8706**
+- _Cedar Door Top|meta|rot3|closed|right (block): **8707**
+- _Cedar Door Top|meta|rot3|open|right (block): **8708**
+- _Cedar Door Top|meta|rot4|closed|right (block): **8709**
+- _Cedar Door Top|meta|rot4|open|right (block): **8710**
+- Aspen Door|meta|rot1|closed|right (block): **8711**
+- Aspen Door|meta|rot1|open|right (block): **8712**
+- Aspen Door|meta|rot2|closed|right (block): **8713**
+- Aspen Door|meta|rot2|open|right (block): **8714**
+- Aspen Door|meta|rot3|closed|right (block): **8715**
+- Aspen Door|meta|rot3|open|right (block): **8716**
+- Aspen Door|meta|rot4|closed|right (block): **8717**
+- Aspen Door|meta|rot4|open|right (block): **8718**
+- _Aspen Door Top|meta|rot1|closed|right (block): **8719**
+- _Aspen Door Top|meta|rot1|open|right (block): **8720**
+- _Aspen Door Top|meta|rot2|closed|right (block): **8721**
+- _Aspen Door Top|meta|rot2|open|right (block): **8722**
+- _Aspen Door Top|meta|rot3|closed|right (block): **8723**
+- _Aspen Door Top|meta|rot3|open|right (block): **8724**
+- _Aspen Door Top|meta|rot4|closed|right (block): **8725**
+- _Aspen Door Top|meta|rot4|open|right (block): **8726**
+- Jungle Door|meta|rot1|closed|right (block): **8727**
+- Jungle Door|meta|rot1|open|right (block): **8728**
+- Jungle Door|meta|rot2|closed|right (block): **8729**
+- Jungle Door|meta|rot2|open|right (block): **8730**
+- Jungle Door|meta|rot3|closed|right (block): **8731**
+- Jungle Door|meta|rot3|open|right (block): **8732**
+- Jungle Door|meta|rot4|closed|right (block): **8733**
+- Jungle Door|meta|rot4|open|right (block): **8734**
+- _Jungle Door Top|meta|rot1|closed|right (block): **8735**
+- _Jungle Door Top|meta|rot1|open|right (block): **8736**
+- _Jungle Door Top|meta|rot2|closed|right (block): **8737**
+- _Jungle Door Top|meta|rot2|open|right (block): **8738**
+- _Jungle Door Top|meta|rot3|closed|right (block): **8739**
+- _Jungle Door Top|meta|rot3|open|right (block): **8740**
+- _Jungle Door Top|meta|rot4|closed|right (block): **8741**
+- _Jungle Door Top|meta|rot4|open|right (block): **8742**
+- Palm Door|meta|rot1|closed|right (block): **8743**
+- Palm Door|meta|rot1|open|right (block): **8744**
+- Palm Door|meta|rot2|closed|right (block): **8745**
+- Palm Door|meta|rot2|open|right (block): **8746**
+- Palm Door|meta|rot3|closed|right (block): **8747**
+- Palm Door|meta|rot3|open|right (block): **8748**
+- Palm Door|meta|rot4|closed|right (block): **8749**
+- Palm Door|meta|rot4|open|right (block): **8750**
+- _Palm Door Top|meta|rot1|closed|right (block): **8751**
+- _Palm Door Top|meta|rot1|open|right (block): **8752**
+- _Palm Door Top|meta|rot2|closed|right (block): **8753**
+- _Palm Door Top|meta|rot2|open|right (block): **8754**
+- _Palm Door Top|meta|rot3|closed|right (block): **8755**
+- _Palm Door Top|meta|rot3|open|right (block): **8756**
+- _Palm Door Top|meta|rot4|closed|right (block): **8757**
+- _Palm Door Top|meta|rot4|open|right (block): **8758**
+- Pear Door|meta|rot1|closed|right (block): **8759**
+- Pear Door|meta|rot1|open|right (block): **8760**
+- Pear Door|meta|rot2|closed|right (block): **8761**
+- Pear Door|meta|rot2|open|right (block): **8762**
+- Pear Door|meta|rot3|closed|right (block): **8763**
+- Pear Door|meta|rot3|open|right (block): **8764**
+- Pear Door|meta|rot4|closed|right (block): **8765**
+- Pear Door|meta|rot4|open|right (block): **8766**
+- _Pear Door Top|meta|rot1|closed|right (block): **8767**
+- _Pear Door Top|meta|rot1|open|right (block): **8768**
+- _Pear Door Top|meta|rot2|closed|right (block): **8769**
+- _Pear Door Top|meta|rot2|open|right (block): **8770**
+- _Pear Door Top|meta|rot3|closed|right (block): **8771**
+- _Pear Door Top|meta|rot3|open|right (block): **8772**
+- _Pear Door Top|meta|rot4|closed|right (block): **8773**
+- _Pear Door Top|meta|rot4|open|right (block): **8774**
+- Cherry Door|meta|rot1|closed|right (block): **8775**
+- Cherry Door|meta|rot1|open|right (block): **8776**
+- Cherry Door|meta|rot2|closed|right (block): **8777**
+- Cherry Door|meta|rot2|open|right (block): **8778**
+- Cherry Door|meta|rot3|closed|right (block): **8779**
+- Cherry Door|meta|rot3|open|right (block): **8780**
+- Cherry Door|meta|rot4|closed|right (block): **8781**
+- Cherry Door|meta|rot4|open|right (block): **8782**
+- _Cherry Door Top|meta|rot1|closed|right (block): **8783**
+- _Cherry Door Top|meta|rot1|open|right (block): **8784**
+- _Cherry Door Top|meta|rot2|closed|right (block): **8785**
+- _Cherry Door Top|meta|rot2|open|right (block): **8786**
+- _Cherry Door Top|meta|rot3|closed|right (block): **8787**
+- _Cherry Door Top|meta|rot3|open|right (block): **8788**
+- _Cherry Door Top|meta|rot4|closed|right (block): **8789**
+- _Cherry Door Top|meta|rot4|open|right (block): **8790**
+- Spectral Door|meta|rot1|closed|right (block): **8791**
+- Spectral Door|meta|rot1|open|right (block): **8792**
+- Spectral Door|meta|rot2|closed|right (block): **8793**
+- Spectral Door|meta|rot2|open|right (block): **8794**
+- Spectral Door|meta|rot3|closed|right (block): **8795**
+- Spectral Door|meta|rot3|open|right (block): **8796**
+- Spectral Door|meta|rot4|closed|right (block): **8797**
+- Spectral Door|meta|rot4|open|right (block): **8798**
+- _Spectral Door Top|meta|rot1|closed|right (block): **8799**
+- _Spectral Door Top|meta|rot1|open|right (block): **8800**
+- _Spectral Door Top|meta|rot2|closed|right (block): **8801**
+- _Spectral Door Top|meta|rot2|open|right (block): **8802**
+- _Spectral Door Top|meta|rot3|closed|right (block): **8803**
+- _Spectral Door Top|meta|rot3|open|right (block): **8804**
+- _Spectral Door Top|meta|rot4|closed|right (block): **8805**
+- _Spectral Door Top|meta|rot4|open|right (block): **8806**
+- Mango Door|meta|rot1|closed|right (block): **8807**
+- Mango Door|meta|rot1|open|right (block): **8808**
+- Mango Door|meta|rot2|closed|right (block): **8809**
+- Mango Door|meta|rot2|open|right (block): **8810**
+- Mango Door|meta|rot3|closed|right (block): **8811**
+- Mango Door|meta|rot3|open|right (block): **8812**
+- Mango Door|meta|rot4|closed|right (block): **8813**
+- Mango Door|meta|rot4|open|right (block): **8814**
+- _Mango Door Top|meta|rot1|closed|right (block): **8815**
+- _Mango Door Top|meta|rot1|open|right (block): **8816**
+- _Mango Door Top|meta|rot2|closed|right (block): **8817**
+- _Mango Door Top|meta|rot2|open|right (block): **8818**
+- _Mango Door Top|meta|rot3|closed|right (block): **8819**
+- _Mango Door Top|meta|rot3|open|right (block): **8820**
+- _Mango Door Top|meta|rot4|closed|right (block): **8821**
+- _Mango Door Top|meta|rot4|open|right (block): **8822**
+- One Way Glass (block) — display: One-Way Glass: **8823**
+- One Way Glass|meta|rot2 (block) — display: One-Way Glass: **8824**
+- One Way Glass|meta|rot3 (block) — display: One-Way Glass: **8825**
+- One Way Glass|meta|rot4 (block) — display: One-Way Glass: **8826**
+
+</details>
+
+- Assets: media 3619 (+80/-46) · models 1642 · sounds 977 · site 1627 (+15/-9) · translations 19 (+19)
+
+<details>
+<summary>ID changed (1571)</summary>
+
+- Wood Pickaxe (item · Tool): 8647 -> **8827**
+- Stone Pickaxe (item · Tool): 8648 -> **8828**
+- Iron Pickaxe (item · Tool): 8649 -> **8829**
+- Gold Pickaxe (item · Tool): 8650 -> **8830**
+- Diamond Pickaxe (item · Tool): 8651 -> **8831**
+- Moonstone Pickaxe (item · Tool): 8652 -> **8832**
+- Golem Pickaxe (item · Tool): 8653 -> **8833**
+- Wood Axe (item · Tool): 8654 -> **8834**
+- Stone Axe (item · Tool): 8655 -> **8835**
+- Iron Axe (item · Tool): 8656 -> **8836**
+- Gold Axe (item · Tool): 8657 -> **8837**
+- Diamond Axe (item · Tool): 8658 -> **8838**
+- Moonstone Axe (item · Tool): 8659 -> **8839**
+- Artisan Axe (item · Tool): 8660 -> **8840**
+- Wood Spade (item · Tool): 8661 -> **8841**
+- Stone Spade (item · Tool): 8662 -> **8842**
+- Iron Spade (item · Tool): 8663 -> **8843**
+- Gold Spade (item · Tool): 8664 -> **8844**
+- Diamond Spade (item · Tool): 8665 -> **8845**
+- Wood Sword (item · Tool): 8666 -> **8846**
+- Stone Sword (item · Tool): 8667 -> **8847**
+- Iron Sword (item · Tool): 8668 -> **8848**
+- Gold Sword (item · Tool): 8669 -> **8849**
+- Diamond Sword (item · Tool): 8670 -> **8850**
+- Knight Sword (item · Tool): 8671 -> **8851**
+- Wood Hoe (item · Tool): 8672 -> **8852**
+- Stone Hoe (item · Tool): 8673 -> **8853**
+- Iron Hoe (item · Tool): 8674 -> **8854**
+- Gold Hoe (item · Tool): 8675 -> **8855**
+- Diamond Hoe (item · Tool): 8676 -> **8856**
+- Flashlight (item · Item): 8677 -> **8857**
+- Mining Helmet (item · Armour): 8678 -> **8858**
+- Wood Helmet (item · Armour): 8679 -> **8859**
+- Iron Helmet (item · Armour): 8680 -> **8860**
+- Gold Helmet (item · Armour): 8681 -> **8861**
+- Diamond Helmet (item · Armour): 8682 -> **8862**
+- Wood Chestplate (item · Armour): 8683 -> **8863**
+- Iron Chestplate (item · Armour): 8684 -> **8864**
+- Gold Chestplate (item · Armour): 8685 -> **8865**
+- Diamond Chestplate (item · Armour): 8686 -> **8866**
+- Fur Chestplate (item · Armour): 8687 -> **8867**
+- Wood Leggings (item · Armour): 8688 -> **8868**
+- Iron Leggings (item · Armour): 8689 -> **8869**
+- Gold Leggings (item · Armour): 8690 -> **8870**
+- Diamond Leggings (item · Armour): 8691 -> **8871**
+- Wood Boots (item · Armour): 8692 -> **8872**
+- Iron Boots (item · Armour): 8693 -> **8873**
+- Gold Boots (item · Armour): 8694 -> **8874**
+- Diamond Boots (item · Armour): 8695 -> **8875**
+- Spiked Boots (item · Armour): 8696 -> **8876**
+- Wood Gauntlets (item · Armour): 8697 -> **8877**
+- Iron Gauntlets (item · Armour): 8698 -> **8878**
+- Gold Gauntlets (item · Armour): 8699 -> **8879**
+- Diamond Gauntlets (item · Armour): 8700 -> **8880**
+- Military Helmet (item · Armour): 8701 -> **8881**
+- Military Chestplate (item · Armour): 8702 -> **8882**
+- Military Gauntlets (item · Armour): 8703 -> **8883**
+- Military Leggings (item · Armour): 8704 -> **8884**
+- Military Boots (item · Armour): 8705 -> **8885**
+- White Wood Helmet (item · GrayscaleArmour): 8706 -> **8886**
+- White Wood Chestplate (item · GrayscaleArmour): 8707 -> **8887**
+- White Wood Leggings (item · GrayscaleArmour): 8708 -> **8888**
+- White Wood Boots (item · GrayscaleArmour): 8709 -> **8889**
+- White Wood Gauntlets (item · GrayscaleArmour): 8710 -> **8890**
+- Orange Wood Helmet (item · GrayscaleArmour): 8711 -> **8891**
+- Orange Wood Chestplate (item · GrayscaleArmour): 8712 -> **8892**
+- Orange Wood Leggings (item · GrayscaleArmour): 8713 -> **8893**
+- Orange Wood Boots (item · GrayscaleArmour): 8714 -> **8894**
+- Orange Wood Gauntlets (item · GrayscaleArmour): 8715 -> **8895**
+- Magenta Wood Helmet (item · GrayscaleArmour): 8716 -> **8896**
+- Magenta Wood Chestplate (item · GrayscaleArmour): 8717 -> **8897**
+- Magenta Wood Leggings (item · GrayscaleArmour): 8718 -> **8898**
+- Magenta Wood Boots (item · GrayscaleArmour): 8719 -> **8899**
+- Magenta Wood Gauntlets (item · GrayscaleArmour): 8720 -> **8900**
+- Light Blue Wood Helmet (item · GrayscaleArmour): 8721 -> **8901**
+- Light Blue Wood Chestplate (item · GrayscaleArmour): 8722 -> **8902**
+- Light Blue Wood Leggings (item · GrayscaleArmour): 8723 -> **8903**
+- Light Blue Wood Boots (item · GrayscaleArmour): 8724 -> **8904**
+- Light Blue Wood Gauntlets (item · GrayscaleArmour): 8725 -> **8905**
+- Yellow Wood Helmet (item · GrayscaleArmour): 8726 -> **8906**
+- Yellow Wood Chestplate (item · GrayscaleArmour): 8727 -> **8907**
+- Yellow Wood Leggings (item · GrayscaleArmour): 8728 -> **8908**
+- Yellow Wood Boots (item · GrayscaleArmour): 8729 -> **8909**
+- Yellow Wood Gauntlets (item · GrayscaleArmour): 8730 -> **8910**
+- Lime Wood Helmet (item · GrayscaleArmour): 8731 -> **8911**
+- Lime Wood Chestplate (item · GrayscaleArmour): 8732 -> **8912**
+- Lime Wood Leggings (item · GrayscaleArmour): 8733 -> **8913**
+- Lime Wood Boots (item · GrayscaleArmour): 8734 -> **8914**
+- Lime Wood Gauntlets (item · GrayscaleArmour): 8735 -> **8915**
+- Pink Wood Helmet (item · GrayscaleArmour): 8736 -> **8916**
+- Pink Wood Chestplate (item · GrayscaleArmour): 8737 -> **8917**
+- Pink Wood Leggings (item · GrayscaleArmour): 8738 -> **8918**
+- Pink Wood Boots (item · GrayscaleArmour): 8739 -> **8919**
+- Pink Wood Gauntlets (item · GrayscaleArmour): 8740 -> **8920**
+- Gray Wood Helmet (item · GrayscaleArmour): 8741 -> **8921**
+- Gray Wood Chestplate (item · GrayscaleArmour): 8742 -> **8922**
+- Gray Wood Leggings (item · GrayscaleArmour): 8743 -> **8923**
+- Gray Wood Boots (item · GrayscaleArmour): 8744 -> **8924**
+- Gray Wood Gauntlets (item · GrayscaleArmour): 8745 -> **8925**
+- Light Gray Wood Helmet (item · GrayscaleArmour): 8746 -> **8926**
+- Light Gray Wood Chestplate (item · GrayscaleArmour): 8747 -> **8927**
+- Light Gray Wood Leggings (item · GrayscaleArmour): 8748 -> **8928**
+- Light Gray Wood Boots (item · GrayscaleArmour): 8749 -> **8929**
+- Light Gray Wood Gauntlets (item · GrayscaleArmour): 8750 -> **8930**
+- Cyan Wood Helmet (item · GrayscaleArmour): 8751 -> **8931**
+- Cyan Wood Chestplate (item · GrayscaleArmour): 8752 -> **8932**
+- Cyan Wood Leggings (item · GrayscaleArmour): 8753 -> **8933**
+- Cyan Wood Boots (item · GrayscaleArmour): 8754 -> **8934**
+- Cyan Wood Gauntlets (item · GrayscaleArmour): 8755 -> **8935**
+- Purple Wood Helmet (item · GrayscaleArmour): 8756 -> **8936**
+- Purple Wood Chestplate (item · GrayscaleArmour): 8757 -> **8937**
+- Purple Wood Leggings (item · GrayscaleArmour): 8758 -> **8938**
+- Purple Wood Boots (item · GrayscaleArmour): 8759 -> **8939**
+- Purple Wood Gauntlets (item · GrayscaleArmour): 8760 -> **8940**
+- Blue Wood Helmet (item · GrayscaleArmour): 8761 -> **8941**
+- Blue Wood Chestplate (item · GrayscaleArmour): 8762 -> **8942**
+- Blue Wood Leggings (item · GrayscaleArmour): 8763 -> **8943**
+- Blue Wood Boots (item · GrayscaleArmour): 8764 -> **8944**
+- Blue Wood Gauntlets (item · GrayscaleArmour): 8765 -> **8945**
+- Brown Wood Helmet (item · GrayscaleArmour): 8766 -> **8946**
+- Brown Wood Chestplate (item · GrayscaleArmour): 8767 -> **8947**
+- Brown Wood Leggings (item · GrayscaleArmour): 8768 -> **8948**
+- Brown Wood Boots (item · GrayscaleArmour): 8769 -> **8949**
+- Brown Wood Gauntlets (item · GrayscaleArmour): 8770 -> **8950**
+- Green Wood Helmet (item · GrayscaleArmour): 8771 -> **8951**
+- Green Wood Chestplate (item · GrayscaleArmour): 8772 -> **8952**
+- Green Wood Leggings (item · GrayscaleArmour): 8773 -> **8953**
+- Green Wood Boots (item · GrayscaleArmour): 8774 -> **8954**
+- Green Wood Gauntlets (item · GrayscaleArmour): 8775 -> **8955**
+- Red Wood Helmet (item · GrayscaleArmour): 8776 -> **8956**
+- Red Wood Chestplate (item · GrayscaleArmour): 8777 -> **8957**
+- Red Wood Leggings (item · GrayscaleArmour): 8778 -> **8958**
+- Red Wood Boots (item · GrayscaleArmour): 8779 -> **8959**
+- Red Wood Gauntlets (item · GrayscaleArmour): 8780 -> **8960**
+- Black Wood Helmet (item · GrayscaleArmour): 8781 -> **8961**
+- Black Wood Chestplate (item · GrayscaleArmour): 8782 -> **8962**
+- Black Wood Leggings (item · GrayscaleArmour): 8783 -> **8963**
+- Black Wood Boots (item · GrayscaleArmour): 8784 -> **8964**
+- Black Wood Gauntlets (item · GrayscaleArmour): 8785 -> **8965**
+- Shears (item · Tool): 8786 -> **8966**
+- Artisan Shears (item · Tool): 8787 -> **8967**
+- Stick (item · Item): 8788 -> **8968**
+- Coal (item · Item): 8789 -> **8969**
+- Raw Iron (item · Item): 8790 -> **8970**
+- Iron Bar (item · Item): 8791 -> **8971**
+- Iron Fragment (item · Item): 8792 -> **8972**
+- Raw Gold (item · Item): 8793 -> **8973**
+- Gold Bar (item · Item): 8794 -> **8974**
+- Gold Fragment (item · Item): 8795 -> **8975**
+- Diamond (item · Item): 8796 -> **8976**
+- Diamond Fragment (item · Item): 8797 -> **8977**
+- Moonstone (item · Item): 8798 -> **8978**
+- Lunite (item · Item): 8799 -> **8979**
+- Moonstone Fragment (item · Item): 8800 -> **8980**
+- Bowl (item · Item): 8801 -> **8981**
+- Partially Full Bowl of Cranberries (item · Chargeable) — display: Bowl Of Cranberries: 8802 -> **8982**
+- Half Full Bowl of Cranberries (item · Chargeable) — display: Bowl Of Cranberries: 8803 -> **8983**
+- Nearly Full Bowl of Cranberries (item · Chargeable) — display: Bowl Of Cranberries: 8804 -> **8984**
+- Bowl of Cranberries (item · Chargeable) — display: Bowl Of Cranberries: 8805 -> **8985**
+- Mushroom Soup (item · Chargeable): 8806 -> **8986**
+- Glowing Soup (item · Chargeable): 8807 -> **8987**
+- Night Vision Soup (item · Chargeable): 8808 -> **8988**
+- Cotton (item · Item): 8809 -> **8989**
+- Gold Crop (item · Item): 8810 -> **8990**
+- Bucket (item · Item): 8811 -> **8991**
+- Water Bucket (item · Item): 8812 -> **8992**
+- Lava Bucket (item · Item): 8813 -> **8993**
+- Boat (item · Item): 8814 -> **8994**
+- INTERNAL_MESH_Boat (item · Item): 8815 -> **8995**
+- Obsidian Boat (item · Item): 8816 -> **8996**
+- INTERNAL_MESH_Obsidian Boat (item · Item): 8817 -> **8997**
+- Speedboat (item · Item): 8818 -> **8998**
+- INTERNAL_MESH_Speedboat (item · Item): 8819 -> **8999**
+- Wood Hang Glider (item · Item): 8820 -> **9000**
+- INTERNAL_MESH_Wood Hang Glider (item · Item): 8821 -> **9001**
+- Iron Hang Glider (item · Item): 8822 -> **9002**
+- INTERNAL_MESH_Iron Hang Glider (item · Item): 8823 -> **9003**
+- Gold Hang Glider (item · Item): 8824 -> **9004**
+- INTERNAL_MESH_Gold Hang Glider (item · Item): 8825 -> **9005**
+- Diamond Hang Glider (item · Item): 8826 -> **9006**
+- INTERNAL_MESH_Diamond Hang Glider (item · Item): 8827 -> **9007**
+- Hovercraft (item · Item): 8828 -> **9008**
+- INTERNAL_MESH_Hovercraft (item · Item): 8829 -> **9009**
+- Yellow Kart (item · Item): 8830 -> **9010**
+- White Kart (item · Item): 8831 -> **9011**
+- Red Kart (item · Item): 8832 -> **9012**
+- Purple Kart (item · Item): 8833 -> **9013**
+- Pink Kart (item · Item): 8834 -> **9014**
+- Orange Kart (item · Item): 8835 -> **9015**
+- Magenta Kart (item · Item): 8836 -> **9016**
+- Lime Kart (item · Item): 8837 -> **9017**
+- Light Gray Kart (item · Item): 8838 -> **9018**
+- Light Blue Kart (item · Item): 8839 -> **9019**
+- Green Kart (item · Item): 8840 -> **9020**
+- Gray Kart (item · Item): 8841 -> **9021**
+- Cyan Kart (item · Item): 8842 -> **9022**
+- Brown Kart (item · Item): 8843 -> **9023**
+- Blue Kart (item · Item): 8844 -> **9024**
+- Black Kart (item · Item): 8845 -> **9025**
+- INTERNAL_MESH_Yellow Kart (item · Item): 8846 -> **9026**
+- INTERNAL_MESH_White Kart (item · Item): 8847 -> **9027**
+- INTERNAL_MESH_Red Kart (item · Item): 8848 -> **9028**
+- INTERNAL_MESH_Purple Kart (item · Item): 8849 -> **9029**
+- INTERNAL_MESH_Pink Kart (item · Item): 8850 -> **9030**
+- INTERNAL_MESH_Orange Kart (item · Item): 8851 -> **9031**
+- INTERNAL_MESH_Magenta Kart (item · Item): 8852 -> **9032**
+- INTERNAL_MESH_Lime Kart (item · Item): 8853 -> **9033**
+- INTERNAL_MESH_Light Gray Kart (item · Item): 8854 -> **9034**
+- INTERNAL_MESH_Light Blue Kart (item · Item): 8855 -> **9035**
+- INTERNAL_MESH_Green Kart (item · Item): 8856 -> **9036**
+- INTERNAL_MESH_Gray Kart (item · Item): 8857 -> **9037**
+- INTERNAL_MESH_Cyan Kart (item · Item): 8858 -> **9038**
+- INTERNAL_MESH_Brown Kart (item · Item): 8859 -> **9039**
+- INTERNAL_MESH_Blue Kart (item · Item): 8860 -> **9040**
+- INTERNAL_MESH_Black Kart (item · Item): 8861 -> **9041**
+- Off Roader (item · Item): 8862 -> **9042**
+- INTERNAL_MESH_Off Roader (item · Item): 8863 -> **9043**
+- Gold Mining Drill (item · Item): 8864 -> **9044**
+- Iron Mining Drill (item · Item): 8865 -> **9045**
+- Diamond Mining Drill (item · Item): 8866 -> **9046**
+- Moonstone Mining Drill (item · Item): 8867 -> **9047**
+- Armored Car (item · Item): 8868 -> **9048**
+- INTERNAL_MESH_Gold Mining Drill (item · Item): 8869 -> **9049**
+- INTERNAL_MESH_Iron Mining Drill (item · Item): 8870 -> **9050**
+- INTERNAL_MESH_Diamond Mining Drill (item · Item): 8871 -> **9051**
+- INTERNAL_MESH_Moonstone Mining Drill (item · Item): 8872 -> **9052**
+- INTERNAL_MESH_Armored Car (item · Item): 8873 -> **9053**
+- Light Blue Car (item · Item): 8874 -> **9054**
+- INTERNAL_MESH_Car (item · Item): 8875 -> **9055**
+- Snowball (item · Item): 8876 -> **9056**
+- Snowball Launcher (item · FullAuto): 8877 -> **9057**
+- Pebble (item · Item): 8878 -> **9058**
+- Reinforced Pebble (item · Item): 8879 -> **9059**
+- Bullet (item · Item): 8880 -> **9060**
+- Ball (item · Item): 8881 -> **9061**
+- Reinforced Ball (item · Item): 8882 -> **9062**
+- Frag Grenade (item · Item): 8883 -> **9063**
+- Mining Grenade (item · Item): 8884 -> **9064**
+- Smoke Grenade (item · Item): 8885 -> **9065**
+- Moonstone Orb (item · Item): 8886 -> **9066**
+- Fireball (item · Item): 8887 -> **9067**
+- Bouncy Bomb (item · Item): 8888 -> **9068**
+- RPG (item · FullAuto): 8889 -> **9069**
+- Obby RPG (item · FullAuto) — display: RPG: 8890 -> **9070**
+- Super RPG (item · FullAuto): 8891 -> **9071**
+- Grenade Launcher (item · FullAuto): 8892 -> **9072**
+- Iceball (item · Item): 8893 -> **9073**
+- 67 Base Projectile (item · Item): 8894 -> **9074**
+- 67 Boosted Projectile (item · Item): 8895 -> **9075**
+- Capitano Grenade (item · Item): 8896 -> **9076**
+- Scatter Pellet (item · Item): 8897 -> **9077**
+- Wood Bow (item · Chargeable): 8898 -> **9078**
+- Wood Bow|meta|charging2 (item · Chargeable) — display: Wood Bow: 8899 -> **9079**
+- Wood Bow|meta|charging3 (item · Chargeable) — display: Wood Bow: 8900 -> **9080**
+- Wood Bow|meta|charging4 (item · Chargeable) — display: Wood Bow: 8901 -> **9081**
+- Stone Bow (item · Chargeable): 8902 -> **9082**
+- Stone Bow|meta|charging2 (item · Chargeable) — display: Stone Bow: 8903 -> **9083**
+- Stone Bow|meta|charging3 (item · Chargeable) — display: Stone Bow: 8904 -> **9084**
+- Stone Bow|meta|charging4 (item · Chargeable) — display: Stone Bow: 8905 -> **9085**
+- Iron Bow (item · Chargeable): 8906 -> **9086**
+- Iron Bow|meta|charging2 (item · Chargeable) — display: Iron Bow: 8907 -> **9087**
+- Iron Bow|meta|charging3 (item · Chargeable) — display: Iron Bow: 8908 -> **9088**
+- Iron Bow|meta|charging4 (item · Chargeable) — display: Iron Bow: 8909 -> **9089**
+- Gold Bow (item · Chargeable): 8910 -> **9090**
+- Gold Bow|meta|charging2 (item · Chargeable) — display: Gold Bow: 8911 -> **9091**
+- Gold Bow|meta|charging3 (item · Chargeable) — display: Gold Bow: 8912 -> **9092**
+- Gold Bow|meta|charging4 (item · Chargeable) — display: Gold Bow: 8913 -> **9093**
+- Diamond Bow (item · Chargeable): 8914 -> **9094**
+- Diamond Bow|meta|charging2 (item · Chargeable) — display: Diamond Bow: 8915 -> **9095**
+- Diamond Bow|meta|charging3 (item · Chargeable) — display: Diamond Bow: 8916 -> **9096**
+- Diamond Bow|meta|charging4 (item · Chargeable) — display: Diamond Bow: 8917 -> **9097**
+- Wood Crossbow (item · Chargeable): 8918 -> **9098**
+- Wood Crossbow|meta|charging2 (item · Chargeable) — display: Wood Crossbow: 8919 -> **9099**
+- Wood Crossbow|meta|charging3 (item · Chargeable) — display: Wood Crossbow: 8920 -> **9100**
+- Wood Crossbow|meta|charging4 (item · Chargeable) — display: Wood Crossbow: 8921 -> **9101**
+- Stone Crossbow (item · Chargeable): 8922 -> **9102**
+- Stone Crossbow|meta|charging2 (item · Chargeable) — display: Stone Crossbow: 8923 -> **9103**
+- Stone Crossbow|meta|charging3 (item · Chargeable) — display: Stone Crossbow: 8924 -> **9104**
+- Stone Crossbow|meta|charging4 (item · Chargeable) — display: Stone Crossbow: 8925 -> **9105**
+- Iron Crossbow (item · Chargeable): 8926 -> **9106**
+- Iron Crossbow|meta|charging2 (item · Chargeable) — display: Iron Crossbow: 8927 -> **9107**
+- Iron Crossbow|meta|charging3 (item · Chargeable) — display: Iron Crossbow: 8928 -> **9108**
+- Iron Crossbow|meta|charging4 (item · Chargeable) — display: Iron Crossbow: 8929 -> **9109**
+- Gold Crossbow (item · Chargeable): 8930 -> **9110**
+- Gold Crossbow|meta|charging2 (item · Chargeable) — display: Gold Crossbow: 8931 -> **9111**
+- Gold Crossbow|meta|charging3 (item · Chargeable) — display: Gold Crossbow: 8932 -> **9112**
+- Gold Crossbow|meta|charging4 (item · Chargeable) — display: Gold Crossbow: 8933 -> **9113**
+- Diamond Crossbow (item · Chargeable): 8934 -> **9114**
+- Diamond Crossbow|meta|charging2 (item · Chargeable) — display: Diamond Crossbow: 8935 -> **9115**
+- Diamond Crossbow|meta|charging3 (item · Chargeable) — display: Diamond Crossbow: 8936 -> **9116**
+- Diamond Crossbow|meta|charging4 (item · Chargeable) — display: Diamond Crossbow: 8937 -> **9117**
+- Wood Crossbow Charged (item · Chargeable): 8938 -> **9118**
+- Stone Crossbow Charged (item · Chargeable): 8939 -> **9119**
+- Iron Crossbow Charged (item · Chargeable): 8940 -> **9120**
+- Gold Crossbow Charged (item · Chargeable): 8941 -> **9121**
+- Diamond Crossbow Charged (item · Chargeable): 8942 -> **9122**
+- Arrow (item · Item): 8943 -> **9123**
+- Compass (item · Directional): 8944 -> **9124**
+- Compass|meta|dir2 (item · Directional) — display: Compass: 8945 -> **9125**
+- Compass|meta|dir3 (item · Directional) — display: Compass: 8946 -> **9126**
+- Compass|meta|dir4 (item · Directional) — display: Compass: 8947 -> **9127**
+- Compass|meta|dir5 (item · Directional) — display: Compass: 8948 -> **9128**
+- Compass|meta|dir6 (item · Directional) — display: Compass: 8949 -> **9129**
+- Compass|meta|dir7 (item · Directional) — display: Compass: 8950 -> **9130**
+- Compass|meta|dir8 (item · Directional) — display: Compass: 8951 -> **9131**
+- Compass|meta|dir9 (item · Directional) — display: Compass: 8952 -> **9132**
+- Compass|meta|dir10 (item · Directional) — display: Compass: 8953 -> **9133**
+- Compass|meta|dir11 (item · Directional) — display: Compass: 8954 -> **9134**
+- Compass|meta|dir12 (item · Directional) — display: Compass: 8955 -> **9135**
+- Chunk Map (item · Item): 8956 -> **9136**
+- Bread (item · Chargeable): 8957 -> **9137**
+- Bowl of Rice (item · Chargeable): 8958 -> **9138**
+- Apple (item · Chargeable): 8959 -> **9139**
+- Plum (item · Chargeable): 8960 -> **9140**
+- Coconut (item · Item): 8961 -> **9141**
+- Cracked Coconut (item · Chargeable): 8962 -> **9142**
+- Pear (item · Chargeable): 8963 -> **9143**
+- Cherry (item · Chargeable): 8964 -> **9144**
+- Banana (item · Chargeable): 8965 -> **9145**
+- Watermelon Slice (item · Chargeable): 8966 -> **9146**
+- Gold Watermelon Slice (item · Chargeable): 8967 -> **9147**
+- Melon Slice (item · Chargeable): 8968 -> **9148**
+- Gold Melon Slice (item · Chargeable): 8969 -> **9149**
+- Pumpkin Pie (item · Chargeable): 8970 -> **9150**
+- Corn (item · Chargeable): 8971 -> **9151**
+- Cornbread (item · Chargeable): 8972 -> **9152**
+- Chili Pepper (item · Chargeable): 8973 -> **9153**
+- Mango (item · Item): 8974 -> **9154**
+- Carrot (item · Chargeable): 8975 -> **9155**
+- Gold Carrot (item · Chargeable): 8976 -> **9156**
+- Raw Potato (item · Chargeable): 8977 -> **9157**
+- Baked Potato (item · Chargeable): 8978 -> **9158**
+- Beetroot (item · Chargeable): 8979 -> **9159**
+- Raw Porkchop (item · Chargeable): 8980 -> **9160**
+- Cooked Porkchop (item · Chargeable): 8981 -> **9161**
+- Raw Beef (item · Chargeable): 8982 -> **9162**
+- Steak (item · Chargeable): 8983 -> **9163**
+- Raw Mutton (item · Chargeable): 8984 -> **9164**
+- Cooked Mutton (item · Chargeable): 8985 -> **9165**
+- Raw Venison (item · Chargeable): 8986 -> **9166**
+- Cooked Venison (item · Chargeable): 8987 -> **9167**
+- Rotten Flesh (item · Chargeable): 8988 -> **9168**
+- Rotten Brain (item · Chargeable): 8989 -> **9169**
+- Bone (item · Item): 8990 -> **9170**
+- Bone Meal (item · Item): 8991 -> **9171**
+- Leather (item · Item): 8992 -> **9172**
+- Saddle (item · Item): 8993 -> **9173**
+- Spirit Saddle (item · Item): 8994 -> **9174**
+- Fur (item · Item): 8995 -> **9175**
+- Golem Eye (item · Item): 8996 -> **9176**
+- Knight Heart (item · Item): 8997 -> **9177**
+- Teleport Heart (item · Item): 8998 -> **9178**
+- Frost Shard (item · Item): 8999 -> **9179**
+- Molten Cog (item · Item): 9000 -> **9180**
+- Choir Bell (item · Item): 9001 -> **9181**
+- Siege Core (item · Item): 9002 -> **9182**
+- Flywheel (item · Item): 9003 -> **9183**
+- Radiant Spark (item · Item): 9004 -> **9184**
+- Brood Sac (item · Item): 9005 -> **9185**
+- Bandolier (item · Item): 9006 -> **9186**
+- Name Tag (item · Item): 9007 -> **9187**
+- Book (item · Item): 9008 -> **9188**
+- Empty Bottle (item · Item): 9009 -> **9189**
+- Water Bottle (item · Chargeable): 9010 -> **9190**
+- Slowness Potion (item · Chargeable): 9011 -> **9191**
+- Slowness Potion II (item · Chargeable): 9012 -> **9192**
+- Splash Slowness Potion (item · Item): 9013 -> **9193**
+- Splash Slowness Potion II (item · Item): 9014 -> **9194**
+- Arrow of Slowness (item · Item): 9015 -> **9195**
+- Poison Potion (item · Chargeable): 9016 -> **9196**
+- Poison Potion II (item · Chargeable): 9017 -> **9197**
+- Splash Poison Potion (item · Item): 9018 -> **9198**
+- Splash Poison Potion II (item · Item): 9019 -> **9199**
+- Arrow of Poison (item · Item): 9020 -> **9200**
+- Weakness Potion (item · Chargeable): 9021 -> **9201**
+- Weakness Potion II (item · Chargeable): 9022 -> **9202**
+- Splash Weakness Potion (item · Item): 9023 -> **9203**
+- Splash Weakness Potion II (item · Item): 9024 -> **9204**
+- Arrow of Weakness (item · Item): 9025 -> **9205**
+- Instant Damage Potion (item · Chargeable): 9026 -> **9206**
+- Instant Damage Potion II (item · Chargeable): 9027 -> **9207**
+- Splash Instant Damage Potion (item · Item): 9028 -> **9208**
+- Splash Instant Damage Potion II (item · Item): 9029 -> **9209**
+- Arrow of Instant Damage (item · Item): 9030 -> **9210**
+- Milk Potion (item · Chargeable): 9031 -> **9211**
+- Splash Milk Potion (item · Item): 9032 -> **9212**
+- Arrow of Milk (item · Item): 9033 -> **9213**
+- Speed Potion (item · Chargeable): 9034 -> **9214**
+- Speed Potion II (item · Chargeable): 9035 -> **9215**
+- Splash Speed Potion (item · Item): 9036 -> **9216**
+- Splash Speed Potion II (item · Item): 9037 -> **9217**
+- Arrow of Speed (item · Item): 9038 -> **9218**
+- Defense Potion (item · Chargeable): 9039 -> **9219**
+- Defense Potion II (item · Chargeable): 9040 -> **9220**
+- Splash Defense Potion (item · Item): 9041 -> **9221**
+- Splash Defense Potion II (item · Item): 9042 -> **9222**
+- Arrow of Defense (item · Item): 9043 -> **9223**
+- Strength Potion (item · Chargeable): 9044 -> **9224**
+- Strength Potion II (item · Chargeable): 9045 -> **9225**
+- Splash Strength Potion (item · Item): 9046 -> **9226**
+- Splash Strength Potion II (item · Item): 9047 -> **9227**
+- Arrow of Strength (item · Item): 9048 -> **9228**
+- Invisibility Potion (item · Chargeable): 9049 -> **9229**
+- Splash Invisibility Potion (item · Item): 9050 -> **9230**
+- Arrow of Invisibility (item · Item): 9051 -> **9231**
+- Jump Potion (item · Chargeable): 9052 -> **9232**
+- Jump Potion II (item · Chargeable): 9053 -> **9233**
+- Splash Jump Potion (item · Item): 9054 -> **9234**
+- Splash Jump Potion II (item · Item): 9055 -> **9235**
+- Arrow of Jumping (item · Item): 9056 -> **9236**
+- Knockback Potion (item · Chargeable): 9057 -> **9237**
+- Splash Knockback Potion (item · Item): 9058 -> **9238**
+- Splash Knockback Potion II (item · Item): 9059 -> **9239**
+- Arrow of Knockback (item · Item): 9060 -> **9240**
+- Regeneration Potion (item · Chargeable): 9061 -> **9241**
+- Regeneration Potion II (item · Chargeable): 9062 -> **9242**
+- Splash Regeneration Potion (item · Item): 9063 -> **9243**
+- Splash Regeneration Potion II (item · Item): 9064 -> **9244**
+- Arrow of Regeneration (item · Item): 9065 -> **9245**
+- Instant Healing Potion (item · Chargeable): 9066 -> **9246**
+- Instant Healing Potion II (item · Chargeable): 9067 -> **9247**
+- Splash Instant Healing Potion (item · Item): 9068 -> **9248**
+- Splash Instant Healing Potion II (item · Item): 9069 -> **9249**
+- Arrow of Instant Healing (item · Item): 9070 -> **9250**
+- Haste Potion (item · Chargeable): 9071 -> **9251**
+- Haste Potion II (item · Chargeable): 9072 -> **9252**
+- Splash Haste Potion (item · Item): 9073 -> **9253**
+- Splash Haste Potion II (item · Item): 9074 -> **9254**
+- Arrow of Haste (item · Item): 9075 -> **9255**
+- Shield Potion (item · Chargeable): 9076 -> **9256**
+- Shield Potion II (item · Chargeable): 9077 -> **9257**
+- Splash Shield Potion (item · Item): 9078 -> **9258**
+- Splash Shield Potion II (item · Item): 9079 -> **9259**
+- Arrow of Shield (item · Item): 9080 -> **9260**
+- Double Jump Potion (item · Chargeable): 9081 -> **9261**
+- Splash Double Jump Potion (item · Item): 9082 -> **9262**
+- Arrow of Double Jump (item · Item): 9083 -> **9263**
+- Heat Resistance Potion (item · Chargeable): 9084 -> **9264**
+- Splash Heat Resistance Potion (item · Item): 9085 -> **9265**
+- Arrow of Heat Resistance (item · Item): 9086 -> **9266**
+- X-Ray Vision Potion (item · Chargeable): 9087 -> **9267**
+- Splash X-Ray Vision Potion (item · Item): 9088 -> **9268**
+- Arrow of X-Ray Vision (item · Item): 9089 -> **9269**
+- Mining Yield Potion (item · Chargeable): 9090 -> **9270**
+- Mining Yield Potion II (item · Chargeable): 9091 -> **9271**
+- Splash Mining Yield Potion (item · Item): 9092 -> **9272**
+- Splash Mining Yield Potion II (item · Item): 9093 -> **9273**
+- Arrow of Mining Yield (item · Item): 9094 -> **9274**
+- Brain Rot Potion (item · Chargeable): 9095 -> **9275**
+- Splash Brain Rot Potion (item · Item): 9096 -> **9276**
+- Arrow of Brain Rot (item · Item): 9097 -> **9277**
+- Chaos Potion (item · Chargeable): 9098 -> **9278**
+- Teleportation Potion (item · Chargeable): 9099 -> **9279**
+- Ammo (item · Item): 9100 -> **9280**
+- AK-47 (item · Gun): 9101 -> **9281**
+- AK-47|RequiresAmmo (item · Gun) — display: AK-47: 9102 -> **9282**
+- M16 (item · Gun): 9103 -> **9283**
+- M16|RequiresAmmo (item · Gun) — display: M16: 9104 -> **9284**
+- MP40 (item · Gun): 9105 -> **9285**
+- MP40|RequiresAmmo (item · Gun) — display: MP40: 9106 -> **9286**
+- TAR-21 (item · Gun): 9107 -> **9287**
+- TAR-21|RequiresAmmo (item · Gun) — display: TAR-21: 9108 -> **9288**
+- M1911 (item · Gun): 9109 -> **9289**
+- M1911|RequiresAmmo (item · Gun) — display: M1911: 9110 -> **9290**
+- One Shot Pistol (item · Gun): 9111 -> **9291**
+- One Shot Pistol|RequiresAmmo (item · Gun) — display: One Shot Pistol: 9112 -> **9292**
+- Double Barrel (item · Gun): 9113 -> **9293**
+- Double Barrel|RequiresAmmo (item · Gun) — display: Double Barrel: 9114 -> **9294**
+- AWP (item · Gun): 9115 -> **9295**
+- AWP|RequiresAmmo (item · Gun) — display: AWP: 9116 -> **9296**
+- Deagle (item · Gun): 9117 -> **9297**
+- Deagle|RequiresAmmo (item · Gun) — display: Deagle: 9118 -> **9298**
+- Striker-12 (item · Gun): 9119 -> **9299**
+- Striker-12|RequiresAmmo (item · Gun) — display: Striker-12: 9120 -> **9300**
+- VSR (item · Gun): 9121 -> **9301**
+- VSR|RequiresAmmo (item · Gun) — display: VSR: 9122 -> **9302**
+- DMR (item · Gun): 9123 -> **9303**
+- DMR|RequiresAmmo (item · Gun) — display: DMR: 9124 -> **9304**
+- Minigun (item · Gun): 9125 -> **9305**
+- Minigun|RequiresAmmo (item · Gun) — display: Minigun: 9126 -> **9306**
+- FMR (item · Gun): 9127 -> **9307**
+- FMR|RequiresAmmo (item · Gun) — display: FMR: 9128 -> **9308**
+- SKAR (item · Gun): 9129 -> **9309**
+- SKAR|RequiresAmmo (item · Gun) — display: SKAR: 9130 -> **9310**
+- Block-19 (item · Gun): 9131 -> **9311**
+- Block-19|RequiresAmmo (item · Gun) — display: Block-19: 9132 -> **9312**
+- Mini Izu (item · Gun): 9133 -> **9313**
+- Mini Izu|RequiresAmmo (item · Gun) — display: Mini Izu: 9134 -> **9314**
+- GPMG (item · Gun): 9135 -> **9315**
+- GPMG|RequiresAmmo (item · Gun) — display: GPMG: 9136 -> **9316**
+- Gold Coin (item · Item): 9137 -> **9317**
+- Updraft (item · FullAuto): 9138 -> **9318**
+- Snowdash (item · FullAuto): 9139 -> **9319**
+- Floor Creator (item · Item): 9140 -> **9320**
+- Moonstone Remote Explosive (item · Item): 9141 -> **9321**
+- Moonstone Remote (item · Item): 9142 -> **9322**
+- Ice Bridge (item · Item): 9143 -> **9323**
+- Maple Planks Bridge (item · Item): 9144 -> **9324**
+- Messy Stone Bridge (item · Item): 9145 -> **9325**
+- Yellow Balloon (item · Item): 9146 -> **9326**
+- White Balloon (item · Item): 9147 -> **9327**
+- Red Balloon (item · Item): 9148 -> **9328**
+- Purple Balloon (item · Item): 9149 -> **9329**
+- Pink Balloon (item · Item): 9150 -> **9330**
+- Orange Balloon (item · Item): 9151 -> **9331**
+- Magenta Balloon (item · Item): 9152 -> **9332**
+- Lime Balloon (item · Item): 9153 -> **9333**
+- Light Gray Balloon (item · Item): 9154 -> **9334**
+- Light Blue Balloon (item · Item): 9155 -> **9335**
+- Green Balloon (item · Item): 9156 -> **9336**
+- Gray Balloon (item · Item): 9157 -> **9337**
+- Cyan Balloon (item · Item): 9158 -> **9338**
+- Brown Balloon (item · Item): 9159 -> **9339**
+- Blue Balloon (item · Item): 9160 -> **9340**
+- Black Balloon (item · Item): 9161 -> **9341**
+- INTERNAL_MESH_Yellow Balloon (item · Item): 9162 -> **9342**
+- INTERNAL_MESH_White Balloon (item · Item): 9163 -> **9343**
+- INTERNAL_MESH_Red Balloon (item · Item): 9164 -> **9344**
+- INTERNAL_MESH_Purple Balloon (item · Item): 9165 -> **9345**
+- INTERNAL_MESH_Pink Balloon (item · Item): 9166 -> **9346**
+- INTERNAL_MESH_Orange Balloon (item · Item): 9167 -> **9347**
+- INTERNAL_MESH_Magenta Balloon (item · Item): 9168 -> **9348**
+- INTERNAL_MESH_Lime Balloon (item · Item): 9169 -> **9349**
+- INTERNAL_MESH_Light Gray Balloon (item · Item): 9170 -> **9350**
+- INTERNAL_MESH_Light Blue Balloon (item · Item): 9171 -> **9351**
+- INTERNAL_MESH_Green Balloon (item · Item): 9172 -> **9352**
+- INTERNAL_MESH_Gray Balloon (item · Item): 9173 -> **9353**
+- INTERNAL_MESH_Cyan Balloon (item · Item): 9174 -> **9354**
+- INTERNAL_MESH_Brown Balloon (item · Item): 9175 -> **9355**
+- INTERNAL_MESH_Blue Balloon (item · Item): 9176 -> **9356**
+- INTERNAL_MESH_Black Balloon (item · Item): 9177 -> **9357**
+- Yellow Popup Tower (item · Item): 9178 -> **9358**
+- White Popup Tower (item · Item): 9179 -> **9359**
+- Red Popup Tower (item · Item): 9180 -> **9360**
+- Purple Popup Tower (item · Item): 9181 -> **9361**
+- Pink Popup Tower (item · Item): 9182 -> **9362**
+- Orange Popup Tower (item · Item): 9183 -> **9363**
+- Magenta Popup Tower (item · Item): 9184 -> **9364**
+- Lime Popup Tower (item · Item): 9185 -> **9365**
+- Light Gray Popup Tower (item · Item): 9186 -> **9366**
+- Light Blue Popup Tower (item · Item): 9187 -> **9367**
+- Green Popup Tower (item · Item): 9188 -> **9368**
+- Gray Popup Tower (item · Item): 9189 -> **9369**
+- Cyan Popup Tower (item · Item): 9190 -> **9370**
+- Brown Popup Tower (item · Item): 9191 -> **9371**
+- Blue Popup Tower (item · Item): 9192 -> **9372**
+- Black Popup Tower (item · Item): 9193 -> **9373**
+- Yellow Paintball Gun (item · FullAuto): 9194 -> **9374**
+- White Paintball Gun (item · FullAuto): 9195 -> **9375**
+- Red Paintball Gun (item · FullAuto): 9196 -> **9376**
+- Purple Paintball Gun (item · FullAuto): 9197 -> **9377**
+- Pink Paintball Gun (item · FullAuto): 9198 -> **9378**
+- Orange Paintball Gun (item · FullAuto): 9199 -> **9379**
+- Magenta Paintball Gun (item · FullAuto): 9200 -> **9380**
+- Lime Paintball Gun (item · FullAuto): 9201 -> **9381**
+- Light Gray Paintball Gun (item · FullAuto): 9202 -> **9382**
+- Light Blue Paintball Gun (item · FullAuto): 9203 -> **9383**
+- Green Paintball Gun (item · FullAuto): 9204 -> **9384**
+- Gray Paintball Gun (item · FullAuto): 9205 -> **9385**
+- Cyan Paintball Gun (item · FullAuto): 9206 -> **9386**
+- Brown Paintball Gun (item · FullAuto): 9207 -> **9387**
+- Blue Paintball Gun (item · FullAuto): 9208 -> **9388**
+- Black Paintball Gun (item · FullAuto): 9209 -> **9389**
+- Yellow Paintball (item · Item): 9210 -> **9390**
+- White Paintball (item · Item): 9211 -> **9391**
+- Red Paintball (item · Item): 9212 -> **9392**
+- Purple Paintball (item · Item): 9213 -> **9393**
+- Pink Paintball (item · Item): 9214 -> **9394**
+- Orange Paintball (item · Item): 9215 -> **9395**
+- Magenta Paintball (item · Item): 9216 -> **9396**
+- Lime Paintball (item · Item): 9217 -> **9397**
+- Light Gray Paintball (item · Item): 9218 -> **9398**
+- Light Blue Paintball (item · Item): 9219 -> **9399**
+- Green Paintball (item · Item): 9220 -> **9400**
+- Gray Paintball (item · Item): 9221 -> **9401**
+- Cyan Paintball (item · Item): 9222 -> **9402**
+- Brown Paintball (item · Item): 9223 -> **9403**
+- Blue Paintball (item · Item): 9224 -> **9404**
+- Black Paintball (item · Item): 9225 -> **9405**
+- Yellow Heavy Paintball Gun (item · FullAuto): 9226 -> **9406**
+- White Heavy Paintball Gun (item · FullAuto): 9227 -> **9407**
+- Red Heavy Paintball Gun (item · FullAuto): 9228 -> **9408**
+- Purple Heavy Paintball Gun (item · FullAuto): 9229 -> **9409**
+- Pink Heavy Paintball Gun (item · FullAuto): 9230 -> **9410**
+- Orange Heavy Paintball Gun (item · FullAuto): 9231 -> **9411**
+- Magenta Heavy Paintball Gun (item · FullAuto): 9232 -> **9412**
+- Lime Heavy Paintball Gun (item · FullAuto): 9233 -> **9413**
+- Light Gray Heavy Paintball Gun (item · FullAuto): 9234 -> **9414**
+- Light Blue Heavy Paintball Gun (item · FullAuto): 9235 -> **9415**
+- Green Heavy Paintball Gun (item · FullAuto): 9236 -> **9416**
+- Gray Heavy Paintball Gun (item · FullAuto): 9237 -> **9417**
+- Cyan Heavy Paintball Gun (item · FullAuto): 9238 -> **9418**
+- Brown Heavy Paintball Gun (item · FullAuto): 9239 -> **9419**
+- Blue Heavy Paintball Gun (item · FullAuto): 9240 -> **9420**
+- Black Heavy Paintball Gun (item · FullAuto): 9241 -> **9421**
+- Yellow Paintball Explosive Item (item · Item) — display: Yellow Paintball Explosive: 9242 -> **9422**
+- White Paintball Explosive Item (item · Item) — display: White Paintball Explosive: 9243 -> **9423**
+- Red Paintball Explosive Item (item · Item) — display: Red Paintball Explosive: 9244 -> **9424**
+- Purple Paintball Explosive Item (item · Item) — display: Purple Paintball Explosive: 9245 -> **9425**
+- Pink Paintball Explosive Item (item · Item) — display: Pink Paintball Explosive: 9246 -> **9426**
+- Orange Paintball Explosive Item (item · Item) — display: Orange Paintball Explosive: 9247 -> **9427**
+- Magenta Paintball Explosive Item (item · Item) — display: Magenta Paintball Explosive: 9248 -> **9428**
+- Lime Paintball Explosive Item (item · Item) — display: Lime Paintball Explosive: 9249 -> **9429**
+- Light Gray Paintball Explosive Item (item · Item) — display: Light Gray Paintball Explosive: 9250 -> **9430**
+- Light Blue Paintball Explosive Item (item · Item) — display: Light Blue Paintball Explosive: 9251 -> **9431**
+- Green Paintball Explosive Item (item · Item) — display: Green Paintball Explosive: 9252 -> **9432**
+- Gray Paintball Explosive Item (item · Item) — display: Gray Paintball Explosive: 9253 -> **9433**
+- Cyan Paintball Explosive Item (item · Item) — display: Cyan Paintball Explosive: 9254 -> **9434**
+- Brown Paintball Explosive Item (item · Item) — display: Brown Paintball Explosive: 9255 -> **9435**
+- Blue Paintball Explosive Item (item · Item) — display: Blue Paintball Explosive: 9256 -> **9436**
+- Black Paintball Explosive Item (item · Item) — display: Black Paintball Explosive: 9257 -> **9437**
+- Yellow Sticky Paintball Explosive Item (item · Item): 9258 -> **9438**
+- White Sticky Paintball Explosive Item (item · Item): 9259 -> **9439**
+- Red Sticky Paintball Explosive Item (item · Item): 9260 -> **9440**
+- Purple Sticky Paintball Explosive Item (item · Item): 9261 -> **9441**
+- Pink Sticky Paintball Explosive Item (item · Item): 9262 -> **9442**
+- Orange Sticky Paintball Explosive Item (item · Item): 9263 -> **9443**
+- Magenta Sticky Paintball Explosive Item (item · Item): 9264 -> **9444**
+- Lime Sticky Paintball Explosive Item (item · Item): 9265 -> **9445**
+- Light Gray Sticky Paintball Explosive Item (item · Item): 9266 -> **9446**
+- Light Blue Sticky Paintball Explosive Item (item · Item): 9267 -> **9447**
+- Green Sticky Paintball Explosive Item (item · Item): 9268 -> **9448**
+- Gray Sticky Paintball Explosive Item (item · Item): 9269 -> **9449**
+- Cyan Sticky Paintball Explosive Item (item · Item): 9270 -> **9450**
+- Brown Sticky Paintball Explosive Item (item · Item): 9271 -> **9451**
+- Blue Sticky Paintball Explosive Item (item · Item): 9272 -> **9452**
+- Black Sticky Paintball Explosive Item (item · Item): 9273 -> **9453**
+- Yellow Seeking Paintball Explosive Item (item · Item) — display: Yellow Seeking Paintball Explosive: 9274 -> **9454**
+- White Seeking Paintball Explosive Item (item · Item) — display: White Seeking Paintball Explosive: 9275 -> **9455**
+- Red Seeking Paintball Explosive Item (item · Item) — display: Red Seeking Paintball Explosive: 9276 -> **9456**
+- Purple Seeking Paintball Explosive Item (item · Item) — display: Purple Seeking Paintball Explosive: 9277 -> **9457**
+- Pink Seeking Paintball Explosive Item (item · Item) — display: Pink Seeking Paintball Explosive: 9278 -> **9458**
+- Orange Seeking Paintball Explosive Item (item · Item) — display: Orange Seeking Paintball Explosive: 9279 -> **9459**
+- Magenta Seeking Paintball Explosive Item (item · Item) — display: Magenta Seeking Paintball Explosive: 9280 -> **9460**
+- Lime Seeking Paintball Explosive Item (item · Item) — display: Lime Seeking Paintball Explosive: 9281 -> **9461**
+- Light Gray Seeking Paintball Explosive Item (item · Item) — display: Light Gray Seeking Paintball Explosive: 9282 -> **9462**
+- Light Blue Seeking Paintball Explosive Item (item · Item) — display: Light Blue Seeking Paintball Explosive: 9283 -> **9463**
+- Green Seeking Paintball Explosive Item (item · Item) — display: Green Seeking Paintball Explosive: 9284 -> **9464**
+- Gray Seeking Paintball Explosive Item (item · Item) — display: Gray Seeking Paintball Explosive: 9285 -> **9465**
+- Cyan Seeking Paintball Explosive Item (item · Item) — display: Cyan Seeking Paintball Explosive: 9286 -> **9466**
+- Brown Seeking Paintball Explosive Item (item · Item) — display: Brown Seeking Paintball Explosive: 9287 -> **9467**
+- Blue Seeking Paintball Explosive Item (item · Item) — display: Blue Seeking Paintball Explosive: 9288 -> **9468**
+- Black Seeking Paintball Explosive Item (item · Item) — display: Black Seeking Paintball Explosive: 9289 -> **9469**
+- Yellow Quick Paintball Explosive Item (item · Item) — display: Yellow Quick Paintball Explosive: 9290 -> **9470**
+- White Quick Paintball Explosive Item (item · Item) — display: White Quick Paintball Explosive: 9291 -> **9471**
+- Red Quick Paintball Explosive Item (item · Item) — display: Red Quick Paintball Explosive: 9292 -> **9472**
+- Purple Quick Paintball Explosive Item (item · Item) — display: Purple Quick Paintball Explosive: 9293 -> **9473**
+- Pink Quick Paintball Explosive Item (item · Item) — display: Pink Quick Paintball Explosive: 9294 -> **9474**
+- Orange Quick Paintball Explosive Item (item · Item) — display: Orange Quick Paintball Explosive: 9295 -> **9475**
+- Magenta Quick Paintball Explosive Item (item · Item) — display: Magenta Quick Paintball Explosive: 9296 -> **9476**
+- Lime Quick Paintball Explosive Item (item · Item) — display: Lime Quick Paintball Explosive: 9297 -> **9477**
+- Light Gray Quick Paintball Explosive Item (item · Item) — display: Light Gray Quick Paintball Explosive: 9298 -> **9478**
+- Light Blue Quick Paintball Explosive Item (item · Item) — display: Light Blue Quick Paintball Explosive: 9299 -> **9479**
+- Green Quick Paintball Explosive Item (item · Item) — display: Green Quick Paintball Explosive: 9300 -> **9480**
+- Gray Quick Paintball Explosive Item (item · Item) — display: Gray Quick Paintball Explosive: 9301 -> **9481**
+- Cyan Quick Paintball Explosive Item (item · Item) — display: Cyan Quick Paintball Explosive: 9302 -> **9482**
+- Brown Quick Paintball Explosive Item (item · Item) — display: Brown Quick Paintball Explosive: 9303 -> **9483**
+- Blue Quick Paintball Explosive Item (item · Item) — display: Blue Quick Paintball Explosive: 9304 -> **9484**
+- Black Quick Paintball Explosive Item (item · Item) — display: Black Quick Paintball Explosive: 9305 -> **9485**
+- Yellow Paint Bow (item · Chargeable): 9306 -> **9486**
+- Yellow Paint Bow|meta|charging2 (item · Chargeable) — display: Yellow Paint Bow: 9307 -> **9487**
+- Yellow Paint Bow|meta|charging3 (item · Chargeable) — display: Yellow Paint Bow: 9308 -> **9488**
+- Yellow Paint Bow|meta|charging4 (item · Chargeable) — display: Yellow Paint Bow: 9309 -> **9489**
+- White Paint Bow (item · Chargeable): 9310 -> **9490**
+- White Paint Bow|meta|charging2 (item · Chargeable) — display: White Paint Bow: 9311 -> **9491**
+- White Paint Bow|meta|charging3 (item · Chargeable) — display: White Paint Bow: 9312 -> **9492**
+- White Paint Bow|meta|charging4 (item · Chargeable) — display: White Paint Bow: 9313 -> **9493**
+- Red Paint Bow (item · Chargeable): 9314 -> **9494**
+- Red Paint Bow|meta|charging2 (item · Chargeable) — display: Red Paint Bow: 9315 -> **9495**
+- Red Paint Bow|meta|charging3 (item · Chargeable) — display: Red Paint Bow: 9316 -> **9496**
+- Red Paint Bow|meta|charging4 (item · Chargeable) — display: Red Paint Bow: 9317 -> **9497**
+- Purple Paint Bow (item · Chargeable): 9318 -> **9498**
+- Purple Paint Bow|meta|charging2 (item · Chargeable) — display: Purple Paint Bow: 9319 -> **9499**
+- Purple Paint Bow|meta|charging3 (item · Chargeable) — display: Purple Paint Bow: 9320 -> **9500**
+- Purple Paint Bow|meta|charging4 (item · Chargeable) — display: Purple Paint Bow: 9321 -> **9501**
+- Pink Paint Bow (item · Chargeable): 9322 -> **9502**
+- Pink Paint Bow|meta|charging2 (item · Chargeable) — display: Pink Paint Bow: 9323 -> **9503**
+- Pink Paint Bow|meta|charging3 (item · Chargeable) — display: Pink Paint Bow: 9324 -> **9504**
+- Pink Paint Bow|meta|charging4 (item · Chargeable) — display: Pink Paint Bow: 9325 -> **9505**
+- Orange Paint Bow (item · Chargeable): 9326 -> **9506**
+- Orange Paint Bow|meta|charging2 (item · Chargeable) — display: Orange Paint Bow: 9327 -> **9507**
+- Orange Paint Bow|meta|charging3 (item · Chargeable) — display: Orange Paint Bow: 9328 -> **9508**
+- Orange Paint Bow|meta|charging4 (item · Chargeable) — display: Orange Paint Bow: 9329 -> **9509**
+- Magenta Paint Bow (item · Chargeable): 9330 -> **9510**
+- Magenta Paint Bow|meta|charging2 (item · Chargeable) — display: Magenta Paint Bow: 9331 -> **9511**
+- Magenta Paint Bow|meta|charging3 (item · Chargeable) — display: Magenta Paint Bow: 9332 -> **9512**
+- Magenta Paint Bow|meta|charging4 (item · Chargeable) — display: Magenta Paint Bow: 9333 -> **9513**
+- Lime Paint Bow (item · Chargeable): 9334 -> **9514**
+- Lime Paint Bow|meta|charging2 (item · Chargeable) — display: Lime Paint Bow: 9335 -> **9515**
+- Lime Paint Bow|meta|charging3 (item · Chargeable) — display: Lime Paint Bow: 9336 -> **9516**
+- Lime Paint Bow|meta|charging4 (item · Chargeable) — display: Lime Paint Bow: 9337 -> **9517**
+- Light Gray Paint Bow (item · Chargeable): 9338 -> **9518**
+- Light Gray Paint Bow|meta|charging2 (item · Chargeable) — display: Light Gray Paint Bow: 9339 -> **9519**
+- Light Gray Paint Bow|meta|charging3 (item · Chargeable) — display: Light Gray Paint Bow: 9340 -> **9520**
+- Light Gray Paint Bow|meta|charging4 (item · Chargeable) — display: Light Gray Paint Bow: 9341 -> **9521**
+- Light Blue Paint Bow (item · Chargeable): 9342 -> **9522**
+- Light Blue Paint Bow|meta|charging2 (item · Chargeable) — display: Light Blue Paint Bow: 9343 -> **9523**
+- Light Blue Paint Bow|meta|charging3 (item · Chargeable) — display: Light Blue Paint Bow: 9344 -> **9524**
+- Light Blue Paint Bow|meta|charging4 (item · Chargeable) — display: Light Blue Paint Bow: 9345 -> **9525**
+- Green Paint Bow (item · Chargeable): 9346 -> **9526**
+- Green Paint Bow|meta|charging2 (item · Chargeable) — display: Green Paint Bow: 9347 -> **9527**
+- Green Paint Bow|meta|charging3 (item · Chargeable) — display: Green Paint Bow: 9348 -> **9528**
+- Green Paint Bow|meta|charging4 (item · Chargeable) — display: Green Paint Bow: 9349 -> **9529**
+- Gray Paint Bow (item · Chargeable): 9350 -> **9530**
+- Gray Paint Bow|meta|charging2 (item · Chargeable) — display: Gray Paint Bow: 9351 -> **9531**
+- Gray Paint Bow|meta|charging3 (item · Chargeable) — display: Gray Paint Bow: 9352 -> **9532**
+- Gray Paint Bow|meta|charging4 (item · Chargeable) — display: Gray Paint Bow: 9353 -> **9533**
+- Cyan Paint Bow (item · Chargeable): 9354 -> **9534**
+- Cyan Paint Bow|meta|charging2 (item · Chargeable) — display: Cyan Paint Bow: 9355 -> **9535**
+- Cyan Paint Bow|meta|charging3 (item · Chargeable) — display: Cyan Paint Bow: 9356 -> **9536**
+- Cyan Paint Bow|meta|charging4 (item · Chargeable) — display: Cyan Paint Bow: 9357 -> **9537**
+- Brown Paint Bow (item · Chargeable): 9358 -> **9538**
+- Brown Paint Bow|meta|charging2 (item · Chargeable) — display: Brown Paint Bow: 9359 -> **9539**
+- Brown Paint Bow|meta|charging3 (item · Chargeable) — display: Brown Paint Bow: 9360 -> **9540**
+- Brown Paint Bow|meta|charging4 (item · Chargeable) — display: Brown Paint Bow: 9361 -> **9541**
+- Blue Paint Bow (item · Chargeable): 9362 -> **9542**
+- Blue Paint Bow|meta|charging2 (item · Chargeable) — display: Blue Paint Bow: 9363 -> **9543**
+- Blue Paint Bow|meta|charging3 (item · Chargeable) — display: Blue Paint Bow: 9364 -> **9544**
+- Blue Paint Bow|meta|charging4 (item · Chargeable) — display: Blue Paint Bow: 9365 -> **9545**
+- Black Paint Bow (item · Chargeable): 9366 -> **9546**
+- Black Paint Bow|meta|charging2 (item · Chargeable) — display: Black Paint Bow: 9367 -> **9547**
+- Black Paint Bow|meta|charging3 (item · Chargeable) — display: Black Paint Bow: 9368 -> **9548**
+- Black Paint Bow|meta|charging4 (item · Chargeable) — display: Black Paint Bow: 9369 -> **9549**
+- Pig Spawn Orb (item · Item): 9370 -> **9550**
+- Cow Spawn Orb (item · Item): 9371 -> **9551**
+- Sheep Spawn Orb (item · Item): 9372 -> **9552**
+- Horse Spawn Orb (item · Item): 9373 -> **9553**
+- Camel Spawn Orb (item · Item): 9374 -> **9554**
+- Iron Goofy Golem Spawn Orb (item · Item): 9375 -> **9555**
+- Gold Goofy Golem Spawn Orb (item · Item): 9376 -> **9556**
+- Diamond Goofy Golem Spawn Orb (item · Item): 9377 -> **9557**
+- Moonstone Goofy Golem Spawn Orb (item · Item): 9378 -> **9558**
+- Deer Spawn Orb (item · Item): 9379 -> **9559**
+- Slime Spawn Orb (item · Item): 9380 -> **9560**
+- Wolf Spawn Orb (item · Item): 9381 -> **9561**
+- Wildcat Spawn Orb (item · Item): 9382 -> **9562**
+- Spirit Golem Spawn Orb (item · Item): 9383 -> **9563**
+- Spirit Wolf Spawn Orb (item · Item): 9384 -> **9564**
+- Spirit Bear Spawn Orb (item · Item): 9385 -> **9565**
+- Spirit Stag Spawn Orb (item · Item): 9386 -> **9566**
+- Spirit Gorilla Spawn Orb (item · Item): 9387 -> **9567**
+- Bear Spawn Orb (item · Item): 9388 -> **9568**
+- Stag Spawn Orb (item · Item): 9389 -> **9569**
+- Gold Watermelon Stag Spawn Orb (item · Item): 9390 -> **9570**
+- Gorilla Spawn Orb (item · Item): 9391 -> **9571**
+- Cave Golem Spawn Orb (item · Item): 9392 -> **9572**
+- Draugr Zombie Spawn Orb (item · Item): 9393 -> **9573**
+- Draugr Skeleton Spawn Orb (item · Item): 9394 -> **9574**
+- Frost Golem Spawn Orb (item · Item): 9395 -> **9575**
+- Frost Zombie Spawn Orb (item · Item): 9396 -> **9576**
+- Frost Skeleton Spawn Orb (item · Item): 9397 -> **9577**
+- Draugr Knight Spawn Orb (item · Item): 9398 -> **9578**
+- Draugr Huntress Spawn Orb (item · Item): 9399 -> **9579**
+- Magma Golem Spawn Orb (item · Item): 9400 -> **9580**
+- Draugr Warper Spawn Orb (item · Item): 9401 -> **9581**
+- Frost Wraith Spawn Orb (item · Item): 9402 -> **9582**
+- Draugr Reaver Spawn Orb (item · Item): 9403 -> **9583**
+- Stalker Spawn Orb (item · Item): 9404 -> **9584**
+- Crone Spawn Orb (item · Item): 9405 -> **9585**
+- Iron Guardian Spawn Orb (item · Item): 9406 -> **9586**
+- Gold Guardian Spawn Orb (item · Item): 9407 -> **9587**
+- Diamond Guardian Spawn Orb (item · Item): 9408 -> **9588**
+- Moonstone Guardian Spawn Orb (item · Item): 9409 -> **9589**
+- Tiki Terror Spawn Orb (item · Item): 9410 -> **9590**
+- Mob Catcher (item · Item) — display: Pet Catcher: 9411 -> **9591**
+- Caught Mob Pig Default (item · Item): 9412 -> **9592**
+- Caught Mob Cow Default (item · Item): 9413 -> **9593**
+- Caught Mob Cow Cream (item · Item): 9414 -> **9594**
+- Caught Mob Sheep Default (item · Item): 9415 -> **9595**
+- Caught Mob Sheep Black (item · Item): 9416 -> **9596**
+- Caught Mob Sheep Red (item · Item): 9417 -> **9597**
+- Caught Mob Sheep Orange (item · Item): 9418 -> **9598**
+- Caught Mob Sheep Pink (item · Item): 9419 -> **9599**
+- Caught Mob Sheep Purple (item · Item): 9420 -> **9600**
+- Caught Mob Sheep Yellow (item · Item): 9421 -> **9601**
+- Caught Mob Sheep Blue (item · Item): 9422 -> **9602**
+- Caught Mob Sheep Brown (item · Item): 9423 -> **9603**
+- Caught Mob Sheep Cyan (item · Item): 9424 -> **9604**
+- Caught Mob Sheep Gray (item · Item): 9425 -> **9605**
+- Caught Mob Sheep Green (item · Item): 9426 -> **9606**
+- Caught Mob Sheep Lightblue (item · Item): 9427 -> **9607**
+- Caught Mob Sheep Lightgray (item · Item): 9428 -> **9608**
+- Caught Mob Sheep Lime (item · Item): 9429 -> **9609**
+- Caught Mob Sheep Magenta (item · Item): 9430 -> **9610**
+- Caught Mob Horse Default (item · Item): 9431 -> **9611**
+- Caught Mob Horse Black (item · Item): 9432 -> **9612**
+- Caught Mob Horse Brown (item · Item): 9433 -> **9613**
+- Caught Mob Horse Cream (item · Item): 9434 -> **9614**
+- Caught Mob Camel Default (item · Item): 9435 -> **9615**
+- Caught Mob Camel Brown (item · Item): 9436 -> **9616**
+- Caught Mob Iron_Goofy_Golem Default (item · Item): 9437 -> **9617**
+- Caught Mob Iron_Goofy_Golem Flaking (item · Item): 9438 -> **9618**
+- Caught Mob Iron_Goofy_Golem Patchy (item · Item): 9439 -> **9619**
+- Caught Mob Iron_Goofy_Golem Shedding (item · Item): 9440 -> **9620**
+- Caught Mob Iron_Goofy_Golem Bare (item · Item): 9441 -> **9621**
+- Caught Mob Iron_Goofy_Golem Stone (item · Item): 9442 -> **9622**
+- Caught Mob Gold_Goofy_Golem Default (item · Item): 9443 -> **9623**
+- Caught Mob Gold_Goofy_Golem Flaking (item · Item): 9444 -> **9624**
+- Caught Mob Gold_Goofy_Golem Patchy (item · Item): 9445 -> **9625**
+- Caught Mob Gold_Goofy_Golem Shedding (item · Item): 9446 -> **9626**
+- Caught Mob Gold_Goofy_Golem Bare (item · Item): 9447 -> **9627**
+- Caught Mob Gold_Goofy_Golem Stone (item · Item): 9448 -> **9628**
+- Caught Mob Diamond_Goofy_Golem Default (item · Item): 9449 -> **9629**
+- Caught Mob Diamond_Goofy_Golem Flaking (item · Item): 9450 -> **9630**
+- Caught Mob Diamond_Goofy_Golem Patchy (item · Item): 9451 -> **9631**
+- Caught Mob Diamond_Goofy_Golem Shedding (item · Item): 9452 -> **9632**
+- Caught Mob Diamond_Goofy_Golem Bare (item · Item): 9453 -> **9633**
+- Caught Mob Diamond_Goofy_Golem Stone (item · Item): 9454 -> **9634**
+- Caught Mob Moonstone_Goofy_Golem Default (item · Item): 9455 -> **9635**
+- Caught Mob Moonstone_Goofy_Golem Flaking (item · Item): 9456 -> **9636**
+- Caught Mob Moonstone_Goofy_Golem Patchy (item · Item): 9457 -> **9637**
+- Caught Mob Moonstone_Goofy_Golem Shedding (item · Item): 9458 -> **9638**
+- Caught Mob Moonstone_Goofy_Golem Bare (item · Item): 9459 -> **9639**
+- Caught Mob Moonstone_Goofy_Golem Stone (item · Item): 9460 -> **9640**
+- Caught Mob Deer Default (item · Item): 9461 -> **9641**
+- Caught Mob Slime Default (item · Item): 9462 -> **9642**
+- Caught Mob Wolf Default (item · Item): 9463 -> **9643**
+- Caught Mob Wolf White (item · Item): 9464 -> **9644**
+- Caught Mob Wolf Brown (item · Item): 9465 -> **9645**
+- Caught Mob Wolf Grey (item · Item): 9466 -> **9646**
+- Caught Mob Wolf Spectral (item · Item): 9467 -> **9647**
+- Caught Mob Wildcat Default (item · Item): 9468 -> **9648**
+- Caught Mob Wildcat Tabby (item · Item): 9469 -> **9649**
+- Caught Mob Wildcat Grey (item · Item): 9470 -> **9650**
+- Caught Mob Wildcat Black (item · Item): 9471 -> **9651**
+- Caught Mob Wildcat Calico (item · Item): 9472 -> **9652**
+- Caught Mob Wildcat Siamese (item · Item): 9473 -> **9653**
+- Caught Mob Wildcat Leopard (item · Item): 9474 -> **9654**
+- Caught Mob Spirit_Golem Default (item · Item): 9475 -> **9655**
+- Caught Mob Spirit_Wolf Default (item · Item): 9476 -> **9656**
+- Caught Mob Spirit_Bear Default (item · Item): 9477 -> **9657**
+- Caught Mob Spirit_Stag Default (item · Item): 9478 -> **9658**
+- Caught Mob Spirit_Gorilla Default (item · Item): 9479 -> **9659**
+- Caught Mob Bear Default (item · Item): 9480 -> **9660**
+- Caught Mob Stag Default (item · Item): 9481 -> **9661**
+- Caught Mob Gold_Watermelon_Stag Default (item · Item): 9482 -> **9662**
+- Caught Mob Gorilla Default (item · Item): 9483 -> **9663**
+- Caught Mob Cave_Golem Default (item · Item): 9484 -> **9664**
+- Caught Mob Cave_Golem Iron (item · Item): 9485 -> **9665**
+- Caught Mob Cave_Golem Corrupted (item · Item): 9486 -> **9666**
+- Caught Mob Draugr_Zombie Default (item · Item): 9487 -> **9667**
+- Caught Mob Draugr_Zombie Longhairchestplate (item · Item): 9488 -> **9668**
+- Caught Mob Draugr_Zombie Longhairclothed (item · Item): 9489 -> **9669**
+- Caught Mob Draugr_Zombie Shorthairclothed (item · Item): 9490 -> **9670**
+- Caught Mob Draugr_Zombie Flower (item · Item): 9491 -> **9671**
+- Caught Mob Draugr_Zombie Flower2 (item · Item): 9492 -> **9672**
+- Caught Mob Draugr_Zombie Mushroom (item · Item): 9493 -> **9673**
+- Caught Mob Draugr_Zombie Vine (item · Item): 9494 -> **9674**
+- Caught Mob Draugr_Zombie Vine2 (item · Item): 9495 -> **9675**
+- Caught Mob Draugr_Zombie Corrupted (item · Item): 9496 -> **9676**
+- Caught Mob Draugr_Zombie Corrupted2 (item · Item): 9497 -> **9677**
+- Caught Mob Draugr_Skeleton Default (item · Item): 9498 -> **9678**
+- Caught Mob Frost_Golem Default (item · Item): 9499 -> **9679**
+- Caught Mob Frost_Zombie Default (item · Item): 9500 -> **9680**
+- Caught Mob Frost_Zombie Longhairchestplate (item · Item): 9501 -> **9681**
+- Caught Mob Frost_Zombie Shorthairclothed (item · Item): 9502 -> **9682**
+- Caught Mob Frost_Skeleton Default (item · Item): 9503 -> **9683**
+- Caught Mob Draugr_Knight Default (item · Item): 9504 -> **9684**
+- Caught Mob Draugr_Huntress Default (item · Item): 9505 -> **9685**
+- Caught Mob Draugr_Huntress Chainmail (item · Item): 9506 -> **9686**
+- Caught Mob Magma_Golem Default (item · Item): 9507 -> **9687**
+- Caught Mob Draugr_Warper Default (item · Item): 9508 -> **9688**
+- Caught Mob Frost_Wraith Default (item · Item): 9509 -> **9689**
+- Caught Mob Frost_Wraith Tattered (item · Item): 9510 -> **9690**
+- Caught Mob Frost_Wraith Frostking (item · Item): 9511 -> **9691**
+- Caught Mob Frost_Wraith Accursed (item · Item): 9512 -> **9692**
+- Caught Mob Draugr_Reaver Default (item · Item): 9513 -> **9693**
+- Caught Mob Stalker Default (item · Item): 9514 -> **9694**
+- Caught Mob Stalker Crimson (item · Item): 9515 -> **9695**
+- Caught Mob Stalker Frost (item · Item): 9516 -> **9696**
+- Caught Mob Stalker Void (item · Item): 9517 -> **9697**
+- Caught Mob Crone Default (item · Item): 9518 -> **9698**
+- Caught Mob Iron_Guardian Default (item · Item): 9519 -> **9699**
+- Caught Mob Gold_Guardian Default (item · Item): 9520 -> **9700**
+- Caught Mob Diamond_Guardian Default (item · Item): 9521 -> **9701**
+- Caught Mob Moonstone_Guardian Default (item · Item): 9522 -> **9702**
+- Caught Mob Tiki_Terror Default (item · Item): 9523 -> **9703**
+- Caught Mob Tiki_Terror Titan (item · Item): 9524 -> **9704**
+- Caught Mob Tiki_Terror Tormentor (item · Item): 9525 -> **9705**
+- Caught Mob Tiki_Terror Tyrant (item · Item): 9526 -> **9706**
+- Caught Mob NPC Default (item · Item): 9527 -> **9707**
+- Caught Mob NPC Emma (item · Item): 9528 -> **9708**
+- Caught Mob NPC Leo (item · Item): 9529 -> **9709**
+- Caught Mob NPC Isabel (item · Item): 9530 -> **9710**
+- Caught Mob NPC Sanjay (item · Item): 9531 -> **9711**
+- Caught Mob NPC Imara (item · Item): 9532 -> **9712**
+- Caught Mob NPC Enoch (item · Item): 9533 -> **9713**
+- Caught Mob NPC Sara (item · Item): 9534 -> **9714**
+- Caught Mob NPC Carmen (item · Item): 9535 -> **9715**
+- Caught Mob NPC Chef (item · Item): 9536 -> **9716**
+- Caught Mob 67 Default (item · Item): 9537 -> **9717**
+- Caught Mob Bobino_Musculino Default (item · Item): 9538 -> **9718**
+- Caught Mob Capitano_Explovissimo Default (item · Item): 9539 -> **9719**
+- Caught Mob Desert_Fennec Default (item · Item): 9540 -> **9720**
+- Caught Mob Armour_Collector Default (item · Item): 9541 -> **9721**
+- Caught Mob Furnace_Knight Default (item · Item): 9542 -> **9722**
+- Caught Mob Lil_Knight Default (item · Item): 9543 -> **9723**
+- Caught Mob Glass_Gremlin Default (item · Item): 9544 -> **9724**
+- Caught Mob Glass_Bro Default (item · Item): 9545 -> **9725**
+- Caught Mob Lord_Vulcan Default (item · Item): 9546 -> **9726**
+- Caught Mob Zombie Default (item · Item): 9547 -> **9727**
+- Caught Mob Skeleton Default (item · Item): 9548 -> **9728**
+- Caught Mob Mummy Default (item · Item): 9549 -> **9729**
+- Caught Mob Scorpion Default (item · Item): 9550 -> **9730**
+- Caught Mob Vulcanite Default (item · Item): 9551 -> **9731**
+- Caught Mob Evil_Tome Default (item · Item): 9552 -> **9732**
+- Caught Mob Magma_Toad Default (item · Item): 9553 -> **9733**
+- Timed Spike Bomb (item · Chargeable): 9554 -> **9734**
+- Timed Spike Bomb|meta|charging2 (item · Chargeable) — display: Timed Spike Bomb: 9555 -> **9735**
+- Timed Spike Bomb|meta|charging3 (item · Chargeable) — display: Timed Spike Bomb: 9556 -> **9736**
+- Timed Spike Bomb|meta|charging4 (item · Chargeable) — display: Timed Spike Bomb: 9557 -> **9737**
+- Toxin Ball (item · Item): 9558 -> **9738**
+- Aura XP Fragment (item · Chargeable): 9559 -> **9739**
+- Aura XP Orb (item · Chargeable): 9560 -> **9740**
+- Aura XP Potion (item · Chargeable): 9561 -> **9741**
+- Aura XP Potion II (item · Chargeable): 9562 -> **9742**
+- Splash Aura XP Potion (item · Item): 9563 -> **9743**
+- Splash Aura XP Potion II (item · Item): 9564 -> **9744**
+- Arrow of Aura XP (item · Item): 9565 -> **9745**
+- Firecracker (item · Item): 9566 -> **9746**
+- Rainbow Firecracker (item · Item): 9567 -> **9747**
+- Yellow Firecracker (item · Item): 9568 -> **9748**
+- White Firecracker (item · Item): 9569 -> **9749**
+- Red Firecracker (item · Item): 9570 -> **9750**
+- Purple Firecracker (item · Item): 9571 -> **9751**
+- Pink Firecracker (item · Item): 9572 -> **9752**
+- Orange Firecracker (item · Item): 9573 -> **9753**
+- Magenta Firecracker (item · Item): 9574 -> **9754**
+- Lime Firecracker (item · Item): 9575 -> **9755**
+- Light Gray Firecracker (item · Item): 9576 -> **9756**
+- Light Blue Firecracker (item · Item): 9577 -> **9757**
+- Green Firecracker (item · Item): 9578 -> **9758**
+- Gray Firecracker (item · Item): 9579 -> **9759**
+- Cyan Firecracker (item · Item): 9580 -> **9760**
+- Brown Firecracker (item · Item): 9581 -> **9761**
+- Blue Firecracker (item · Item): 9582 -> **9762**
+- Black Firecracker (item · Item): 9583 -> **9763**
+- Firecracker Pebble (item · Item): 9584 -> **9764**
+- Rainbow Firecracker Pebble (item · Item): 9585 -> **9765**
+- Yellow Firecracker Pebble (item · Item): 9586 -> **9766**
+- White Firecracker Pebble (item · Item): 9587 -> **9767**
+- Red Firecracker Pebble (item · Item): 9588 -> **9768**
+- Purple Firecracker Pebble (item · Item): 9589 -> **9769**
+- Pink Firecracker Pebble (item · Item): 9590 -> **9770**
+- Orange Firecracker Pebble (item · Item): 9591 -> **9771**
+- Magenta Firecracker Pebble (item · Item): 9592 -> **9772**
+- Lime Firecracker Pebble (item · Item): 9593 -> **9773**
+- Light Gray Firecracker Pebble (item · Item): 9594 -> **9774**
+- Light Blue Firecracker Pebble (item · Item): 9595 -> **9775**
+- Green Firecracker Pebble (item · Item): 9596 -> **9776**
+- Gray Firecracker Pebble (item · Item): 9597 -> **9777**
+- Cyan Firecracker Pebble (item · Item): 9598 -> **9778**
+- Brown Firecracker Pebble (item · Item): 9599 -> **9779**
+- Blue Firecracker Pebble (item · Item): 9600 -> **9780**
+- Black Firecracker Pebble (item · Item): 9601 -> **9781**
+- WorldBuilder Wand (item · Item): 9602 -> **9782**
+- Red Strongfish (item · Item): 9603 -> **9783**
+- Green Strongfish (item · Item): 9604 -> **9784**
+- Moon Strongfish (item · Item): 9605 -> **9785**
+- Wheatfish (item · Chargeable): 9606 -> **9786**
+- Moonfish (item · Item): 9607 -> **9787**
+- Bombfish (item · Item): 9608 -> **9788**
+- Boomerang Fish (item · Item): 9609 -> **9789**
+- Root Flounder (item · Item) — display: Root Flounder Fish: 9610 -> **9790**
+- Abyss Carp (item · Item): 9611 -> **9791**
+- Boulder Bass (item · Item): 9612 -> **9792**
+- Barnaclejaw (item · Item): 9613 -> **9793**
+- Crystalized Wheatfish (item · Item): 9614 -> **9794**
+- Darter (item · Chargeable): 9615 -> **9795**
+- Shadow Darter (item · Item): 9616 -> **9796**
+- Electric Eel (item · Item): 9617 -> **9797**
+- Grass Snapper (item · Item): 9618 -> **9798**
+- Jungle Spinefish (item · Item): 9619 -> **9799**
+- Mangler Catfish (item · Item): 9620 -> **9800**
+- Mossback Arapaima (item · Item): 9621 -> **9801**
+- Sandbelly Piranha (item · Chargeable): 9622 -> **9802**
+- Shadeback Ray (item · Item): 9623 -> **9803**
+- Mudbelly Tilapia (item · Chargeable): 9624 -> **9804**
+- Mireback Carp (item · Item): 9625 -> **9805**
+- Rotslab Eel (item · Item): 9626 -> **9806**
+- Aether Minnow (item · Item): 9627 -> **9807**
+- Murkborne Ray (item · Item): 9628 -> **9808**
+- Eldertide Leviathan (item · Item): 9629 -> **9809**
+- Oarfish (item · Item): 9630 -> **9810**
+- Alpha Moon Strongfish (item · Item): 9631 -> **9811**
+- Bamboo Catfish (item · Item): 9632 -> **9812**
+- Blackwater Bream (item · Item): 9633 -> **9813**
+- Blackwater Leviathan (item · Item): 9634 -> **9814**
+- Boned Sturgeon (item · Item): 9635 -> **9815**
+- Bull Shark (item · Item): 9636 -> **9816**
+- Channel Sawfish (item · Item): 9637 -> **9817**
+- Coastal Mullet (item · Item): 9638 -> **9818**
+- Coelacanth (item · Item): 9639 -> **9819**
+- Driftwood Catfish (item · Item): 9640 -> **9820**
+- Eagle Ray (item · Item): 9641 -> **9821**
+- Giant Grouper (item · Item): 9642 -> **9822**
+- Giant Moray (item · Item): 9643 -> **9823**
+- Giant Stingray (item · Item): 9644 -> **9824**
+- Golden Mahseer (item · Item): 9645 -> **9825**
+- Greenfin Loach (item · Item): 9646 -> **9826**
+- Mangrove Herring (item · Item): 9647 -> **9827**
+- Moonlit Boomerang Fish (item · Item): 9648 -> **9828**
+- Moonstone Pupfish (item · Chargeable): 9649 -> **9829**
+- Mudline Perch (item · Item): 9650 -> **9830**
+- Murk Stingray (item · Item): 9651 -> **9831**
+- Needlefish (item · Item): 9652 -> **9832**
+- Nomai Moray (item · Item): 9653 -> **9833**
+- Pearlescent Moonfish (item · Item): 9654 -> **9834**
+- Rainbow Guppy (item · Item): 9655 -> **9835**
+- Red Snapper (item · Item): 9656 -> **9836**
+- Reedglass Minnow (item · Item): 9657 -> **9837**
+- Reef Sardine (item · Item): 9658 -> **9838**
+- Root Perch (item · Item): 9659 -> **9839**
+- Rust Scad (item · Item): 9660 -> **9840**
+- Seahorse (item · Item): 9661 -> **9841**
+- Snakehead (item · Item): 9662 -> **9842**
+- Spined Stickleback (item · Item): 9663 -> **9843**
+- Stone Grouper (item · Item): 9664 -> **9844**
+- Sumpback Carp (item · Item): 9665 -> **9845**
+- Sunset Minnow (item · Item): 9666 -> **9846**
+- Tarpon (item · Item): 9667 -> **9847**
+- Threadfin Bream (item · Item): 9668 -> **9848**
+- Tri-Pointed Needlefish (item · Item): 9669 -> **9849**
+- Game Dev Fish (item · Item): 9670 -> **9850**
+- Armoured Searobin (item · Item): 9671 -> **9851**
+- Ash Lionfish (item · Item): 9672 -> **9852**
+- Barefrost Toothfish (item · Item): 9673 -> **9853**
+- Blackfin Icefish (item · Item): 9674 -> **9854**
+- Basalt Pipefish (item · Item): 9675 -> **9855**
+- Brimstone Spikefish (item · Item): 9676 -> **9856**
+- Cinder Leviathan (item · Item): 9677 -> **9857**
+- Crowned Flame Angelfish (item · Item): 9678 -> **9858**
+- Deepwater Lanternfish (item · Item): 9679 -> **9859**
+- Driftice Capelin (item · Item): 9680 -> **9860**
+- Ember Chub (item · Item): 9681 -> **9861**
+- Embermark Wrasse (item · Item): 9682 -> **9862**
+- Eviota Vader (item · Item): 9683 -> **9863**
+- Frost Herring (item · Item): 9684 -> **9864**
+- Frost Wolf Eel (item · Item): 9685 -> **9865**
+- Frostpaint Notie (item · Item): 9686 -> **9866**
+- Frozen Grenadier (item · Item): 9687 -> **9867**
+- Giant Trevally (item · Item): 9688 -> **9868**
+- Glacial Lanternfish (item · Item): 9689 -> **9869**
+- Glacial Silverfish (item · Item): 9690 -> **9870**
+- Heatwarp Flounder (item · Item): 9691 -> **9871**
+- Hatchetfish (item · Item): 9692 -> **9872**
+- Ice Spined Notothenia (item · Item): 9693 -> **9873**
+- Iceshelf Skate (item · Item): 9694 -> **9874**
+- Icy Sculpin (item · Item): 9695 -> **9875**
+- Lavaflow Trout (item · Item): 9696 -> **9876**
+- Lavawake Slopefish (item · Item): 9697 -> **9877**
+- Magma Sardinella (item · Item): 9698 -> **9878**
+- Magma Trout (item · Item): 9699 -> **9879**
+- Marbled Moray Cod (item · Item): 9700 -> **9880**
+- Molten Lotella Cod (item · Item): 9701 -> **9881**
+- Northern Wolffish (item · Item): 9702 -> **9882**
+- Paleice Rockcod (item · Item): 9703 -> **9883**
+- Permafrost Halibut (item · Item): 9704 -> **9884**
+- Pithead (item · Item): 9705 -> **9885**
+- Polarflash Electron (item · Item): 9706 -> **9886**
+- Pyroclast Eel (item · Item): 9707 -> **9887**
+- Pyroscale Grouper (item · Item): 9708 -> **9888**
+- Red Pyreside (item · Item): 9709 -> **9889**
+- Rimesnouted Lancetfish (item · Item): 9710 -> **9890**
+- Scorched Sunfish (item · Item): 9711 -> **9891**
+- Scored Dace (item · Item): 9712 -> **9892**
+- Silver Dragonfish (item · Item): 9713 -> **9893**
+- Snow Haddock (item · Item): 9714 -> **9894**
+- Volcanic Catfish (item · Item): 9715 -> **9895**
+- Volcanic Semperi (item · Item): 9716 -> **9896**
+- Rusty Rod (item · Item): 9717 -> **9897**
+- Lucky Rod (item · Item): 9718 -> **9898**
+- Sturdy Rod (item · Item): 9719 -> **9899**
+- Jungle Rod (item · Item): 9720 -> **9900**
+- Draugr Rod (item · Item): 9721 -> **9901**
+- Cursed Rod (item · Item): 9722 -> **9902**
+- Tangle Resistant Rod (item · Item): 9723 -> **9903**
+- Speed Rod (item · Item): 9724 -> **9904**
+- Carbon Rod (item · Item): 9725 -> **9905**
+- Deep Sea Rod (item · Item): 9726 -> **9906**
+- Master Rod (item · Item): 9727 -> **9907**
+- Obsidian Rod (item · Item): 9728 -> **9908**
+- Molten Magma Rod (item · Item): 9729 -> **9909**
+- Frost Rod (item · Item): 9730 -> **9910**
+- Black Ice Rod (item · Item): 9731 -> **9911**
+- Mythic Rod (item · Item): 9732 -> **9912**
+- Acorn (item · Chargeable): 9733 -> **9913**
+- Acorn Jelly (item · Chargeable): 9734 -> **9914**
+- Cow's Milk (item · Chargeable): 9735 -> **9915**
+- Cheese (item · Chargeable): 9736 -> **9916**
+- Caught Fish (item · Chargeable): 9737 -> **9917**
+- Fish Fillet (item · Chargeable): 9738 -> **9918**
+- Meaty Bone (item · Chargeable): 9739 -> **9919**
+- Blinding Pebble (item · Item): 9740 -> **9920**
+- Sheep's Milk (item · Chargeable): 9741 -> **9921**
+- Yoghurt Pot (item · Chargeable): 9742 -> **9922**
+- Truffle (item · Chargeable): 9743 -> **9923**
+- Truffle Oil (item · Chargeable): 9744 -> **9924**
+- Oats (item · Chargeable): 9745 -> **9925**
+- Porridge (item · Chargeable): 9746 -> **9926**
+- Dates (item · Chargeable): 9747 -> **9927**
+- Date Pudding (item · Chargeable): 9748 -> **9928**
+- Poop (item · Item): 9749 -> **9929**
+- Fertiliser (item · Item): 9750 -> **9930**
+- Medkit (item · Item): 9751 -> **9931**
+- Wood Spear (item · Tool): 9752 -> **9932**
+- Stone Spear (item · Tool): 9753 -> **9933**
+- Iron Spear (item · Tool): 9754 -> **9934**
+- Gold Spear (item · Tool): 9755 -> **9935**
+- Diamond Spear (item · Tool): 9756 -> **9936**
+- Moonstone Spear (item · Tool): 9757 -> **9937**
+- Wood Dagger (item · Tool): 9758 -> **9938**
+- Stone Dagger (item · Tool): 9759 -> **9939**
+- Iron Dagger (item · Tool): 9760 -> **9940**
+- Gold Dagger (item · Tool): 9761 -> **9941**
+- Diamond Dagger (item · Tool): 9762 -> **9942**
+- Moonstone Dagger (item · Tool): 9763 -> **9943**
+- Wood Boomerang (item · Tool): 9764 -> **9944**
+- Stone Boomerang (item · Tool): 9765 -> **9945**
+- Iron Boomerang (item · Tool): 9766 -> **9946**
+- Gold Boomerang (item · Tool): 9767 -> **9947**
+- Diamond Boomerang (item · Tool): 9768 -> **9948**
+- Moonstone Boomerang (item · Tool): 9769 -> **9949**
+- Wood Club (item · Tool): 9770 -> **9950**
+- Stone Club (item · Tool): 9771 -> **9951**
+- Iron Club (item · Tool): 9772 -> **9952**
+- Gold Club (item · Tool): 9773 -> **9953**
+- Diamond Club (item · Tool): 9774 -> **9954**
+- Moonstone Club (item · Tool): 9775 -> **9955**
+- Wood Mace (item · Tool): 9776 -> **9956**
+- Stone Mace (item · Tool): 9777 -> **9957**
+- Iron Mace (item · Tool): 9778 -> **9958**
+- Gold Mace (item · Tool): 9779 -> **9959**
+- Diamond Mace (item · Tool): 9780 -> **9960**
+- Moonstone Mace (item · Tool): 9781 -> **9961**
+- Wood Whip (item · Tool): 9782 -> **9962**
+- Stone Whip (item · Tool): 9783 -> **9963**
+- Iron Whip (item · Tool): 9784 -> **9964**
+- Gold Whip (item · Tool): 9785 -> **9965**
+- Diamond Whip (item · Tool): 9786 -> **9966**
+- Moonstone Whip (item · Tool): 9787 -> **9967**
+- Beef Stew (item · Item): 9788 -> **9968**
+- Chicken (item · Item): 9789 -> **9969**
+- Coleslaw (item · Item): 9790 -> **9970**
+- Egg (item · Item): 9791 -> **9971**
+- Fish N Chips (item · Item): 9792 -> **9972**
+- Fried Rice (item · Item): 9793 -> **9973**
+- Lettuce (item · Item): 9794 -> **9974**
+- Omelette (item · Item): 9795 -> **9975**
+- Onion (item · Item): 9796 -> **9976**
+- Red Cabbage (item · Item): 9797 -> **9977**
+- Roast Dinner (item · Item): 9798 -> **9978**
+- Salad (item · Item): 9799 -> **9979**
+- Stuffed Pepper (item · Item): 9800 -> **9980**
+- Sushi (item · Item): 9801 -> **9981**
+- Tomato (item · Item): 9802 -> **9982**
+- Vegetable Soup (item · Item): 9803 -> **9983**
+- Common Lottery Ticket (item · Item): 9804 -> **9984**
+- Uncommon Lottery Ticket (item · Item): 9805 -> **9985**
+- Rare Lottery Ticket (item · Item): 9806 -> **9986**
+- Epic Lottery Ticket (item · Item): 9807 -> **9987**
+- Legendary Lottery Ticket (item · Item): 9808 -> **9988**
+- Wood Clock (item · Item): 9809 -> **9989**
+- Wood Clock|meta|midnight (item · Item) — display: Wood Clock: 9810 -> **9990**
+- Wood Clock|meta|late_night (item · Item) — display: Wood Clock: 9811 -> **9991**
+- Wood Clock|meta|sunrise (item · Item) — display: Wood Clock: 9812 -> **9992**
+- Wood Clock|meta|early_day (item · Item) — display: Wood Clock: 9813 -> **9993**
+- Wood Clock|meta|late_day (item · Item) — display: Wood Clock: 9814 -> **9994**
+- Wood Clock|meta|sunset (item · Item) — display: Wood Clock: 9815 -> **9995**
+- Wood Clock|meta|early_night (item · Item) — display: Wood Clock: 9816 -> **9996**
+- Gold Clock (item · Item): 9817 -> **9997**
+- Gold Clock|meta|midnight (item · Item) — display: Gold Clock: 9818 -> **9998**
+- Gold Clock|meta|late_night (item · Item) — display: Gold Clock: 9819 -> **9999**
+- Gold Clock|meta|sunrise (item · Item) — display: Gold Clock: 9820 -> **10000**
+- Gold Clock|meta|early_day (item · Item) — display: Gold Clock: 9821 -> **10001**
+- Gold Clock|meta|late_day (item · Item) — display: Gold Clock: 9822 -> **10002**
+- Gold Clock|meta|sunset (item · Item) — display: Gold Clock: 9823 -> **10003**
+- Gold Clock|meta|early_night (item · Item) — display: Gold Clock: 9824 -> **10004**
+- Lucky Sword Upgrade (item · Item) — display: Sword Upgrade: 9825 -> **10005**
+- Lucky Armour Upgrade (item · Item) — display: Armour Upgrade: 9826 -> **10006**
+- Lucky Tools Upgrade (item · Item) — display: Tools Upgrade: 9827 -> **10007**
+- Lucky Clover (item · Item) — display: Clovers: 9828 -> **10008**
+- Void Net (item · Item) — display: Void Wings: 9829 -> **10009**
+- Lucky Bomb (item · Item): 9830 -> **10010**
+- Unlucky Bomb (item · Item): 9831 -> **10011**
+- Swap Orb (item · Item): 9832 -> **10012**
+- Golden Lucky Clover (item · Item) — display: Golden Clover: 9833 -> **10013**
+- Demolition Sticky Bomb Launcher (item · Item) — display: Sticky Bomb Launcher: 9834 -> **10014**
+- Demolition Impact Grenade Launcher (item · Item) — display: Impact Grenade Launcher: 9835 -> **10015**
+- Demolition Sticky Charge Launcher (item · Item) — display: Sticky Charge Launcher: 9836 -> **10016**
+- Demolition Cluster Bomb Launcher (item · Item) — display: Cluster Bomb Launcher: 9837 -> **10017**
+- Demolition Rocket Launcher (item · Item) — display: Rocket Launcher: 9838 -> **10018**
+- Still Water Bucket (item · Item): 9839 -> **10019**
+- Still Lava Bucket (item · Item): 9840 -> **10020**
+- Amethite (item · Item): 9841 -> **10021**
+- Amethite Fragment (item · Item): 9842 -> **10022**
+- Amethite Pickaxe (item · Tool): 9843 -> **10023**
+- Amethite Axe (item · Tool): 9844 -> **10024**
+- Amethite Spade (item · Tool): 9845 -> **10025**
+- Amethite Sword (item · Tool): 9846 -> **10026**
+- Amethite Hoe (item · Tool): 9847 -> **10027**
+- Amethite Helmet (item · Armour): 9848 -> **10028**
+- Amethite Chestplate (item · Armour): 9849 -> **10029**
+- Amethite Leggings (item · Armour): 9850 -> **10030**
+- Amethite Boots (item · Armour): 9851 -> **10031**
+- Amethite Gauntlets (item · Armour): 9852 -> **10032**
+- Amethite Bow (item · Chargeable): 9853 -> **10033**
+- Amethite Bow|meta|charging2 (item · Chargeable) — display: Amethite Bow: 9854 -> **10034**
+- Amethite Bow|meta|charging3 (item · Chargeable) — display: Amethite Bow: 9855 -> **10035**
+- Amethite Bow|meta|charging4 (item · Chargeable) — display: Amethite Bow: 9856 -> **10036**
+- Amethite Crossbow (item · Chargeable): 9857 -> **10037**
+- Amethite Crossbow|meta|charging2 (item · Chargeable) — display: Amethite Crossbow: 9858 -> **10038**
+- Amethite Crossbow|meta|charging3 (item · Chargeable) — display: Amethite Crossbow: 9859 -> **10039**
+- Amethite Crossbow|meta|charging4 (item · Chargeable) — display: Amethite Crossbow: 9860 -> **10040**
+- Amethite Crossbow Charged (item · Chargeable): 9861 -> **10041**
+- Amethite Spear (item · Tool): 9862 -> **10042**
+- Amethite Dagger (item · Tool): 9863 -> **10043**
+- Amethite Boomerang (item · Tool): 9864 -> **10044**
+- Amethite Club (item · Tool): 9865 -> **10045**
+- Amethite Mace (item · Tool): 9866 -> **10046**
+- Amethite Whip (item · Tool): 9867 -> **10047**
+- Magmasteel (item · Item): 9868 -> **10048**
+- Magmasteel Fragment (item · Item): 9869 -> **10049**
+- Magmasteel Pickaxe (item · Tool): 9870 -> **10050**
+- Magmasteel Axe (item · Tool): 9871 -> **10051**
+- Magmasteel Spade (item · Tool): 9872 -> **10052**
+- Magmasteel Sword (item · Tool): 9873 -> **10053**
+- Magmasteel Hoe (item · Tool): 9874 -> **10054**
+- Magmasteel Helmet (item · Armour): 9875 -> **10055**
+- Magmasteel Chestplate (item · Armour): 9876 -> **10056**
+- Magmasteel Leggings (item · Armour): 9877 -> **10057**
+- Magmasteel Boots (item · Armour): 9878 -> **10058**
+- Magmasteel Gauntlets (item · Armour): 9879 -> **10059**
+- Magmasteel Bow (item · Chargeable): 9880 -> **10060**
+- Magmasteel Bow|meta|charging2 (item · Chargeable) — display: Magmasteel Bow: 9881 -> **10061**
+- Magmasteel Bow|meta|charging3 (item · Chargeable) — display: Magmasteel Bow: 9882 -> **10062**
+- Magmasteel Bow|meta|charging4 (item · Chargeable) — display: Magmasteel Bow: 9883 -> **10063**
+- Magmasteel Crossbow (item · Chargeable): 9884 -> **10064**
+- Magmasteel Crossbow|meta|charging2 (item · Chargeable) — display: Magmasteel Crossbow: 9885 -> **10065**
+- Magmasteel Crossbow|meta|charging3 (item · Chargeable) — display: Magmasteel Crossbow: 9886 -> **10066**
+- Magmasteel Crossbow|meta|charging4 (item · Chargeable) — display: Magmasteel Crossbow: 9887 -> **10067**
+- Magmasteel Crossbow Charged (item · Chargeable): 9888 -> **10068**
+- Magmasteel Spear (item · Tool): 9889 -> **10069**
+- Magmasteel Dagger (item · Tool): 9890 -> **10070**
+- Magmasteel Boomerang (item · Tool): 9891 -> **10071**
+- Magmasteel Club (item · Tool): 9892 -> **10072**
+- Magmasteel Mace (item · Tool): 9893 -> **10073**
+- Magmasteel Whip (item · Tool): 9894 -> **10074**
+- Rubellite (item · Item): 9895 -> **10075**
+- Rubellite Fragment (item · Item): 9896 -> **10076**
+- Rubellite Pickaxe (item · Tool): 9897 -> **10077**
+- Rubellite Axe (item · Tool): 9898 -> **10078**
+- Rubellite Spade (item · Tool): 9899 -> **10079**
+- Rubellite Sword (item · Tool): 9900 -> **10080**
+- Rubellite Hoe (item · Tool): 9901 -> **10081**
+- Rubellite Helmet (item · Armour): 9902 -> **10082**
+- Rubellite Chestplate (item · Armour): 9903 -> **10083**
+- Rubellite Leggings (item · Armour): 9904 -> **10084**
+- Rubellite Boots (item · Armour): 9905 -> **10085**
+- Rubellite Gauntlets (item · Armour): 9906 -> **10086**
+- Rubellite Bow (item · Chargeable): 9907 -> **10087**
+- Rubellite Bow|meta|charging2 (item · Chargeable) — display: Rubellite Bow: 9908 -> **10088**
+- Rubellite Bow|meta|charging3 (item · Chargeable) — display: Rubellite Bow: 9909 -> **10089**
+- Rubellite Bow|meta|charging4 (item · Chargeable) — display: Rubellite Bow: 9910 -> **10090**
+- Rubellite Crossbow (item · Chargeable): 9911 -> **10091**
+- Rubellite Crossbow|meta|charging2 (item · Chargeable) — display: Rubellite Crossbow: 9912 -> **10092**
+- Rubellite Crossbow|meta|charging3 (item · Chargeable) — display: Rubellite Crossbow: 9913 -> **10093**
+- Rubellite Crossbow|meta|charging4 (item · Chargeable) — display: Rubellite Crossbow: 9914 -> **10094**
+- Rubellite Crossbow Charged (item · Chargeable): 9915 -> **10095**
+- Rubellite Spear (item · Tool): 9916 -> **10096**
+- Rubellite Dagger (item · Tool): 9917 -> **10097**
+- Rubellite Boomerang (item · Tool): 9918 -> **10098**
+- Rubellite Club (item · Tool): 9919 -> **10099**
+- Rubellite Mace (item · Tool): 9920 -> **10100**
+- Rubellite Whip (item · Tool): 9921 -> **10101**
+- Serpentite (item · Item): 9922 -> **10102**
+- Serpentite Fragment (item · Item): 9923 -> **10103**
+- Serpentite Pickaxe (item · Tool): 9924 -> **10104**
+- Serpentite Axe (item · Tool): 9925 -> **10105**
+- Serpentite Spade (item · Tool): 9926 -> **10106**
+- Serpentite Sword (item · Tool): 9927 -> **10107**
+- Serpentite Hoe (item · Tool): 9928 -> **10108**
+- Serpentite Helmet (item · Armour): 9929 -> **10109**
+- Serpentite Chestplate (item · Armour): 9930 -> **10110**
+- Serpentite Leggings (item · Armour): 9931 -> **10111**
+- Serpentite Boots (item · Armour): 9932 -> **10112**
+- Serpentite Gauntlets (item · Armour): 9933 -> **10113**
+- Serpentite Bow (item · Chargeable): 9934 -> **10114**
+- Serpentite Bow|meta|charging2 (item · Chargeable) — display: Serpentite Bow: 9935 -> **10115**
+- Serpentite Bow|meta|charging3 (item · Chargeable) — display: Serpentite Bow: 9936 -> **10116**
+- Serpentite Bow|meta|charging4 (item · Chargeable) — display: Serpentite Bow: 9937 -> **10117**
+- Serpentite Crossbow (item · Chargeable): 9938 -> **10118**
+- Serpentite Crossbow|meta|charging2 (item · Chargeable) — display: Serpentite Crossbow: 9939 -> **10119**
+- Serpentite Crossbow|meta|charging3 (item · Chargeable) — display: Serpentite Crossbow: 9940 -> **10120**
+- Serpentite Crossbow|meta|charging4 (item · Chargeable) — display: Serpentite Crossbow: 9941 -> **10121**
+- Serpentite Crossbow Charged (item · Chargeable): 9942 -> **10122**
+- Serpentite Spear (item · Tool): 9943 -> **10123**
+- Serpentite Dagger (item · Tool): 9944 -> **10124**
+- Serpentite Boomerang (item · Tool): 9945 -> **10125**
+- Serpentite Club (item · Tool): 9946 -> **10126**
+- Serpentite Mace (item · Tool): 9947 -> **10127**
+- Serpentite Whip (item · Tool): 9948 -> **10128**
+- Cursemetal Helmet (item · Armour): 9949 -> **10129**
+- Cursemetal Chestplate (item · Armour): 9950 -> **10130**
+- Cursemetal Gauntlets (item · Armour): 9951 -> **10131**
+- Cursemetal Leggings (item · Armour): 9952 -> **10132**
+- Cursemetal Boots (item · Armour): 9953 -> **10133**
+- Kingly Amethite Helmet (item · Armour): 9954 -> **10134**
+- Kingly Amethite Chestplate (item · Armour): 9955 -> **10135**
+- Kingly Amethite Gauntlets (item · Armour): 9956 -> **10136**
+- Kingly Amethite Leggings (item · Armour): 9957 -> **10137**
+- Kingly Amethite Boots (item · Armour): 9958 -> **10138**
+- Kingly Diamond Helmet (item · Armour): 9959 -> **10139**
+- Kingly Diamond Chestplate (item · Armour): 9960 -> **10140**
+- Kingly Diamond Gauntlets (item · Armour): 9961 -> **10141**
+- Kingly Diamond Leggings (item · Armour): 9962 -> **10142**
+- Kingly Diamond Boots (item · Armour): 9963 -> **10143**
+- Sanguine Shard (item · Item): 9964 -> **10144**
+- Sanguine Sword (item · Tool): 9965 -> **10145**
+- Sanguine Bow (item · Chargeable): 9966 -> **10146**
+- Sanguine Bow|meta|charging2 (item · Chargeable) — display: Sanguine Bow: 9967 -> **10147**
+- Sanguine Bow|meta|charging3 (item · Chargeable) — display: Sanguine Bow: 9968 -> **10148**
+- Sanguine Bow|meta|charging4 (item · Chargeable) — display: Sanguine Bow: 9969 -> **10149**
+- Sanguine Crossbow (item · Chargeable): 9970 -> **10150**
+- Sanguine Crossbow|meta|charging2 (item · Chargeable) — display: Sanguine Crossbow: 9971 -> **10151**
+- Sanguine Crossbow|meta|charging3 (item · Chargeable) — display: Sanguine Crossbow: 9972 -> **10152**
+- Sanguine Crossbow|meta|charging4 (item · Chargeable) — display: Sanguine Crossbow: 9973 -> **10153**
+- Sanguine Crossbow Charged (item · Chargeable): 9974 -> **10154**
+- Sanguine Spear (item · Tool): 9975 -> **10155**
+- Sanguine Dagger (item · Tool): 9976 -> **10156**
+- Sanguine Club (item · Tool): 9977 -> **10157**
+- Sanguine Mace (item · Tool): 9978 -> **10158**
+- Sanguine Whip (item · Tool): 9979 -> **10159**
+- Sanguine Staff (item · Tool): 9980 -> **10160**
+- Sanguine Helmet (item · Armour): 9981 -> **10161**
+- Sanguine Chestplate (item · Armour): 9982 -> **10162**
+- Sanguine Gauntlets (item · Armour): 9983 -> **10163**
+- Sanguine Leggings (item · Armour): 9984 -> **10164**
+- Sanguine Boots (item · Armour): 9985 -> **10165**
+- Spectral Shard (item · Item): 9986 -> **10166**
+- Spectral Sword (item · Tool): 9987 -> **10167**
+- Spectral Bow (item · Chargeable): 9988 -> **10168**
+- Spectral Bow|meta|charging2 (item · Chargeable) — display: Spectral Bow: 9989 -> **10169**
+- Spectral Bow|meta|charging3 (item · Chargeable) — display: Spectral Bow: 9990 -> **10170**
+- Spectral Bow|meta|charging4 (item · Chargeable) — display: Spectral Bow: 9991 -> **10171**
+- Spectral Crossbow (item · Chargeable): 9992 -> **10172**
+- Spectral Crossbow|meta|charging2 (item · Chargeable) — display: Spectral Crossbow: 9993 -> **10173**
+- Spectral Crossbow|meta|charging3 (item · Chargeable) — display: Spectral Crossbow: 9994 -> **10174**
+- Spectral Crossbow|meta|charging4 (item · Chargeable) — display: Spectral Crossbow: 9995 -> **10175**
+- Spectral Crossbow Charged (item · Chargeable): 9996 -> **10176**
+- Spectral Spear (item · Tool): 9997 -> **10177**
+- Spectral Dagger (item · Tool): 9998 -> **10178**
+- Spectral Club (item · Tool): 9999 -> **10179**
+- Spectral Mace (item · Tool): 10000 -> **10180**
+- Spectral Whip (item · Tool): 10001 -> **10181**
+- Spectral Staff (item · Tool): 10002 -> **10182**
+- Spectral Helmet (item · Armour): 10003 -> **10183**
+- Spectral Chestplate (item · Armour): 10004 -> **10184**
+- Spectral Gauntlets (item · Armour): 10005 -> **10185**
+- Spectral Leggings (item · Armour): 10006 -> **10186**
+- Spectral Boots (item · Armour): 10007 -> **10187**
+- Geo Shard (item · Item): 10008 -> **10188**
+- Geo Sword (item · Tool): 10009 -> **10189**
+- Geo Bow (item · Chargeable): 10010 -> **10190**
+- Geo Bow|meta|charging2 (item · Chargeable) — display: Geo Bow: 10011 -> **10191**
+- Geo Bow|meta|charging3 (item · Chargeable) — display: Geo Bow: 10012 -> **10192**
+- Geo Bow|meta|charging4 (item · Chargeable) — display: Geo Bow: 10013 -> **10193**
+- Geo Crossbow (item · Chargeable): 10014 -> **10194**
+- Geo Crossbow|meta|charging2 (item · Chargeable) — display: Geo Crossbow: 10015 -> **10195**
+- Geo Crossbow|meta|charging3 (item · Chargeable) — display: Geo Crossbow: 10016 -> **10196**
+- Geo Crossbow|meta|charging4 (item · Chargeable) — display: Geo Crossbow: 10017 -> **10197**
+- Geo Crossbow Charged (item · Chargeable): 10018 -> **10198**
+- Geo Spear (item · Tool): 10019 -> **10199**
+- Geo Dagger (item · Tool): 10020 -> **10200**
+- Geo Club (item · Tool): 10021 -> **10201**
+- Geo Mace (item · Tool): 10022 -> **10202**
+- Geo Whip (item · Tool): 10023 -> **10203**
+- Geo Staff (item · Tool): 10024 -> **10204**
+- Geo Helmet (item · Armour): 10025 -> **10205**
+- Geo Chestplate (item · Armour): 10026 -> **10206**
+- Geo Gauntlets (item · Armour): 10027 -> **10207**
+- Geo Leggings (item · Armour): 10028 -> **10208**
+- Geo Boots (item · Armour): 10029 -> **10209**
+- Astral Shard (item · Item): 10030 -> **10210**
+- Astral Sword (item · Tool): 10031 -> **10211**
+- Astral Bow (item · Chargeable): 10032 -> **10212**
+- Astral Bow|meta|charging2 (item · Chargeable) — display: Astral Bow: 10033 -> **10213**
+- Astral Bow|meta|charging3 (item · Chargeable) — display: Astral Bow: 10034 -> **10214**
+- Astral Bow|meta|charging4 (item · Chargeable) — display: Astral Bow: 10035 -> **10215**
+- Astral Crossbow (item · Chargeable): 10036 -> **10216**
+- Astral Crossbow|meta|charging2 (item · Chargeable) — display: Astral Crossbow: 10037 -> **10217**
+- Astral Crossbow|meta|charging3 (item · Chargeable) — display: Astral Crossbow: 10038 -> **10218**
+- Astral Crossbow|meta|charging4 (item · Chargeable) — display: Astral Crossbow: 10039 -> **10219**
+- Astral Crossbow Charged (item · Chargeable): 10040 -> **10220**
+- Astral Spear (item · Tool): 10041 -> **10221**
+- Astral Dagger (item · Tool): 10042 -> **10222**
+- Astral Club (item · Tool): 10043 -> **10223**
+- Astral Mace (item · Tool): 10044 -> **10224**
+- Astral Whip (item · Tool): 10045 -> **10225**
+- Astral Staff (item · Tool): 10046 -> **10226**
+- Astral Helmet (item · Armour): 10047 -> **10227**
+- Astral Chestplate (item · Armour): 10048 -> **10228**
+- Astral Gauntlets (item · Armour): 10049 -> **10229**
+- Astral Leggings (item · Armour): 10050 -> **10230**
+- Astral Boots (item · Armour): 10051 -> **10231**
+- Wooden Key (item · Item): 10052 -> **10232**
+- Stone Key (item · Item): 10053 -> **10233**
+- Iron Key (item · Item): 10054 -> **10234**
+- Gold Key (item · Item): 10055 -> **10235**
+- Diamond Key (item · Item): 10056 -> **10236**
+- Cracked Rubellite Pickaxe (item · Tool): 10057 -> **10237**
+- Goldheart Engine (item · Item): 10058 -> **10238**
+- Deepbite Drill Tip (item · Item): 10059 -> **10239**
+- Empty Fuel Cell (item · Item): 10060 -> **10240**
+- Blackfire Fuel Cell (item · Item): 10061 -> **10241**
+- Doom Rivet (item · Item): 10062 -> **10242**
+- Doom Crest (item · Item): 10063 -> **10243**
+- Raw Copper (item · Item): 10064 -> **10244**
+- Copper Bar (item · Item): 10065 -> **10245**
+- Iron Grit (item · Item): 10066 -> **10246**
+- Gold Grit (item · Item): 10067 -> **10247**
+- Copper Grit (item · Item): 10068 -> **10248**
+- Charcoal (item · Item): 10069 -> **10249**
+- Recall Beacon (item · Item): 10070 -> **10250**
+- Iron Hammer (item · Tool): 10071 -> **10251**
+- Iron Plate (item · Item): 10072 -> **10252**
+- Copper Wire (item · Item): 10073 -> **10253**
+- Motor (item · Item): 10074 -> **10254**
+- Machine Parts (item · Item): 10075 -> **10255**
+- Relay Coil (item · Item): 10076 -> **10256**
+- Deposit Seed (Copper) (item · Item): 10077 -> **10257**
+- Deposit Seed (Gold) (item · Item): 10078 -> **10258**
+- Deposit Seed (Voltite) (item · Item): 10079 -> **10259**
+- Deposit Seed (Coal) (item · Item): 10080 -> **10260**
+- Deposit Seed (Iron) (item · Item): 10081 -> **10261**
+- Deposit Seed (Stone) (item · Item): 10082 -> **10262**
+- Steel Bar (item · Item): 10083 -> **10263**
+- Gold Plate (item · Item): 10084 -> **10264**
+- Logic Board (item · Item): 10085 -> **10265**
+- Machine Hull (item · Item): 10086 -> **10266**
+- Raw Voltite (item · Item): 10087 -> **10267**
+- Power Coupler (item · Item): 10088 -> **10268**
+- Ore Lens (item · Item): 10089 -> **10269**
+- Homing Beacon (item · Item): 10090 -> **10270**
+- Pull Charm (item · Item): 10091 -> **10271**
+- Vein Breaker (item · Tool): 10092 -> **10272**
+- Voltite Dust (item · Item): 10093 -> **10273**
+- Voltite Cell (item · Item): 10094 -> **10274**
+- Sky Pack (item · Item): 10095 -> **10275**
+- Dusk Moss (item · Item): 10096 -> **10276**
+- Star Alloy (item · Item): 10097 -> **10277**
+- Moonstone Dust (item · Item): 10098 -> **10278**
+- Comet Shard (item · Item): 10099 -> **10279**
+- Comet Core (item · Item): 10100 -> **10280**
+- Starbore Drill (item · Tool): 10101 -> **10281**
+- Core Tier 2 (item · Item): 10102 -> **10282**
+- Core Tier 3 (item · Item): 10103 -> **10283**
+- Core Tier 4 (item · Item): 10104 -> **10284**
+- Core Tier 5 (item · Item): 10105 -> **10285**
+- Core Tier 6 (item · Item) — display: Starwright Stage 1: 10106 -> **10286**
+- Core Tier 7 (item · Item) — display: Starwright Stage 2: 10107 -> **10287**
+- Core Tier 8 (item · Item) — display: Starwright Stage 3: 10108 -> **10288**
+- Core Tier 9 (item · Item) — display: Starwright Stage 4: 10109 -> **10289**
+- Core Tier 10 (item · Item) — display: Starwright Stage 5: 10110 -> **10290**
+- Arc Caster (item · Item): 10111 -> **10291**
+- Voltplate Helmet (item · Armour): 10112 -> **10292**
+- Voltplate Chestplate (item · Armour): 10113 -> **10293**
+- Voltplate Gauntlets (item · Armour): 10114 -> **10294**
+- Voltplate Leggings (item · Armour): 10115 -> **10295**
+- Voltplate Boots (item · Armour): 10116 -> **10296**
+- Wood Blade (item · Item): 10117 -> **10297**
+- Wood Guard (item · Item): 10118 -> **10298**
+- Wood Handle (item · Item): 10119 -> **10299**
+- Stone Blade (item · Item): 10120 -> **10300**
+- Stone Guard (item · Item): 10121 -> **10301**
+- Stone Handle (item · Item): 10122 -> **10302**
+- Iron Blade (item · Item): 10123 -> **10303**
+- Iron Guard (item · Item): 10124 -> **10304**
+- Iron Handle (item · Item): 10125 -> **10305**
+- Gold Blade (item · Item): 10126 -> **10306**
+- Gold Guard (item · Item): 10127 -> **10307**
+- Gold Handle (item · Item): 10128 -> **10308**
+- Diamond Blade (item · Item): 10129 -> **10309**
+- Diamond Guard (item · Item): 10130 -> **10310**
+- Diamond Handle (item · Item): 10131 -> **10311**
+- Moonstone Blade (item · Item): 10132 -> **10312**
+- Moonstone Guard (item · Item): 10133 -> **10313**
+- Moonstone Handle (item · Item): 10134 -> **10314**
+- Magmasteel Blade (item · Item): 10135 -> **10315**
+- Magmasteel Guard (item · Item): 10136 -> **10316**
+- Magmasteel Handle (item · Item): 10137 -> **10317**
+- Sanguine Blade (item · Item): 10138 -> **10318**
+- Sanguine Guard (item · Item): 10139 -> **10319**
+- Sanguine Handle (item · Item): 10140 -> **10320**
+- Astral Blade (item · Item): 10141 -> **10321**
+- Astral Guard (item · Item): 10142 -> **10322**
+- Astral Handle (item · Item): 10143 -> **10323**
+- Moonstone Sword (item · Tool): 10144 -> **10324**
+- Magmaward Fuel (item · Item): 10145 -> **10325**
+- Raw Uranium (item · Item): 10146 -> **10326**
+- Uranium Grit (item · Item): 10147 -> **10327**
+- Uranium Pellet (item · Item): 10148 -> **10328**
+- Plutonium Pellet (item · Item): 10149 -> **10329**
+- Spent Pellet (item · Item): 10150 -> **10330**
+- Glow Dust (item · Item): 10151 -> **10331**
+- Biomass (item · Item): 10152 -> **10332**
+- Graphite (item · Item): 10153 -> **10333**
+- Containment Plate (item · Item): 10154 -> **10334**
+- Heat Exchanger (item · Item): 10155 -> **10335**
+- Focus Lens (item · Item): 10156 -> **10336**
+- Nova Matter (item · Item): 10157 -> **10337**
+- Deposit Seed (Uranium) (item · Item): 10158 -> **10338**
+- Reactor Blueprint (item · Item): 10159 -> **10339**
+- Wrench (item · Item): 10160 -> **10340**
+- Advanced Coupler (item · Item): 10161 -> **10341**
+- Nova Coupler (item · Item): 10162 -> **10342**
+- Core Tier 11 (item · Item) — display: Atomic 1: 10163 -> **10343**
+- Core Tier 12 (item · Item) — display: Atomic 2: 10164 -> **10344**
+- Core Tier 13 (item · Item) — display: Atomic 3: 10165 -> **10345**
+- Core Tier 14 (item · Item) — display: Atomic 4: 10166 -> **10346**
+- Core Tier 15 (item · Item) — display: Atomic 5: 10167 -> **10347**
+- Jet Chestplate (item · Armour) — display: Jetpack: 10168 -> **10348**
+- Nova Jet Chestplate (item · Armour) — display: Nova Jetpack: 10169 -> **10349**
+- Nova Helmet (item · Armour): 10170 -> **10350**
+- Nova Chestplate (item · Armour): 10171 -> **10351**
+- Nova Gauntlets (item · Armour): 10172 -> **10352**
+- Nova Leggings (item · Armour): 10173 -> **10353**
+- Nova Boots (item · Armour): 10174 -> **10354**
+- Nova Blade (item · Tool): 10175 -> **10355**
+- Mob Cage (item · Item): 10176 -> **10356**
+- Caged Pig (item · Item): 10177 -> **10357**
+- Caged Cow (item · Item): 10178 -> **10358**
+- Caged Sheep (item · Item): 10179 -> **10359**
+- Caged Deer (item · Item): 10180 -> **10360**
+- Caged Stag (item · Item): 10181 -> **10361**
+- Nova Multitool (item · Tool): 10182 -> **10362**
+- Pocket Terminal (item · Item): 10183 -> **10363**
+- Comet Beacon (item · Item): 10184 -> **10364**
+- Nova Wrench (item · Item): 10185 -> **10365**
+- INTERNAL_MESH_Dash Off Roader Silhouette (item · Item): 10186 -> **10366**
+- INTERNAL_MESH_Dash Hovercraft Silhouette (item · Item): 10187 -> **10367**
+- INTERNAL_MESH_Dash Armored Car Silhouette (item · Item): 10188 -> **10368**
+- INTERNAL_MESH_Dash Motorcycle Silhouette (item · Item): 10189 -> **10369**
+- INTERNAL_MESH_Dash Muscle Car Silhouette (item · Item): 10190 -> **10370**
+- INTERNAL_MESH_Dash Truck Silhouette (item · Item): 10191 -> **10371**
+- INTERNAL_MESH_Dash Monster Truck Silhouette (item · Item): 10192 -> **10372**
+- INTERNAL_MESH_Dash F1 Racer Silhouette (item · Item): 10193 -> **10373**
+- INTERNAL_MESH_Dash Police Interceptor Silhouette (item · Item): 10194 -> **10374**
+- INTERNAL_MESH_Dash Amphibious Buggy Silhouette (item · Item): 10195 -> **10375**
+- INTERNAL_MESH_Dash City Mini Silhouette (item · Item): 10196 -> **10376**
+- INTERNAL_MESH_Dash Driver 0 (item · Item): 10197 -> **10377**
+- INTERNAL_MESH_Dash Driver 1 (item · Item): 10198 -> **10378**
+- INTERNAL_MESH_Dash Driver 2 (item · Item): 10199 -> **10379**
+- INTERNAL_MESH_Dash Driver 3 (item · Item): 10200 -> **10380**
+- INTERNAL_MESH_Dash Driver 4 (item · Item): 10201 -> **10381**
+- City Mini (item · Item): 10202 -> **10382**
+- INTERNAL_MESH_City Mini (item · Item): 10203 -> **10383**
+- Muscle Car (item · Item): 10204 -> **10384**
+- INTERNAL_MESH_Muscle Car (item · Item): 10205 -> **10385**
+- Police Car (item · Item): 10206 -> **10386**
+- INTERNAL_MESH_Police Car (item · Item): 10207 -> **10387**
+- F1 Racer (item · Item): 10208 -> **10388**
+- INTERNAL_MESH_F1 Racer (item · Item): 10209 -> **10389**
+- Truck (item · Item): 10210 -> **10390**
+- INTERNAL_MESH_Truck (item · Item): 10211 -> **10391**
+- Monster Truck (item · Item): 10212 -> **10392**
+- INTERNAL_MESH_Monster Truck (item · Item): 10213 -> **10393**
+- Amphibious Buggy (item · Item): 10214 -> **10394**
+- INTERNAL_MESH_Amphibious Buggy (item · Item): 10215 -> **10395**
+- Motorcycle (item · Item): 10216 -> **10396**
+- INTERNAL_MESH_Motorcycle (item · Item): 10217 -> **10397**
+
+</details>
+
+---
+
 - Run at: 2026-12-08T06:59:21.984Z
 - Bundle: https://bloxd.io/static/js/0b7cto.main.2022fe5f.js
 - Entries: 10201 -> 10218
