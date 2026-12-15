@@ -1,0 +1,15 @@
+{
+  "id": 9619,
+  "name": "Caught Mob Horse Brown",
+  "kind": "item",
+  "type": "Item",
+  "textureInfo": "caught_horse_brown",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false,
+  "meta": {
+    "rootName": "Caught Mob Horse Brown",
+    "rootId": 9619,
+    "caughtMobType": "Horse"
+  }
+}

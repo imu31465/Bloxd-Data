@@ -1,0 +1,21 @@
+{
+  "id": 8828,
+  "name": "River Water|Flow1",
+  "kind": "block",
+  "textureInfo": [
+    0.5,
+    0.5,
+    0.8,
+    0.9
+  ],
+  "vK": true,
+  "drops": null,
+  "harvestType": "rock",
+  "canBePlacedOver": true,
+  "stackable": true,
+  "meta": {
+    "rootName": "River Water",
+    "rootId": 8827,
+    "metaStr": "Flow1"
+  }
+}

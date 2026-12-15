@@ -1,0 +1,19 @@
+{
+  "id": 8827,
+  "name": "River Water",
+  "kind": "block",
+  "displayName": {
+    "key": "item:cJ",
+    "unresolved": true
+  },
+  "textureInfo": [
+    0.5,
+    0.5,
+    0.8,
+    0.9
+  ],
+  "vK": true,
+  "drops": null,
+  "harvestType": "rock",
+  "stackable": true
+}
