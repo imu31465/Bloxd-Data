@@ -1,7 +1,9 @@
 # Extraction Change Log
 
-- Latest checked build: [`kq0h7.main.48001e13.js`](https://bloxd.io/static/js/kq0h7.main.48001e13.js) — checked at 2026-12-17T16:20:12.592Z; entries unchanged since the last update below.
-- 2 entry files changed (property values only; names and IDs untouched).
+- Latest checked build: [`a7xjci.main.ad8fa6df.js`](https://bloxd.io/static/js/a7xjci.main.ad8fa6df.js) — checked at 2026-12-17T19:27:42.011Z; entries unchanged since the last update below.
+- 1 entry file changed (property values only; names and IDs untouched).
+- Assets: media 3627 (+11/-11) · models 1642 · sounds 977 · site 1629 (+0) · translations 19 (+19)
+
 - Assets: media 3627 (+12/-11) · models 1642 · sounds 977 · site 1629 (+2) · translations 19 (+19)
 
 - Assets: media 3626 · models 1642 · sounds 977 · site 1627 (+0) · translations 19 (+19)
