@@ -12,14 +12,14 @@
     "added": 0,
     "removed": 0,
     "idChanged": 0,
-    "entryFilesChanged": 1
+    "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-12-17T19:27:23.208Z",
+  "lastRunAt": "2026-12-17T21:59:30.862Z",
   "assetsPending": true,
   "assetFailures": [
     {
       "category": "site",
-      "error": "failed"
+      "error": "asset category site: 73/709 downloads failed (textures/charSkins/pfp_components/pfp_body_49_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_47_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_55_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_53_preview.png: HTTP 429; textures/charSkins/pfp_components/pfp_body_45_preview.png: HTTP 429)"
     }
   ]
 }
