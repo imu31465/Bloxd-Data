@@ -8,7 +8,7 @@
   },
   "description": {
     "key": "item:relayCoilDescription",
-    "text": "Your Core needs 2 to reach tier 3. Get them by putting Machine Parts in a Recycler. Until tier 3, at least every second Machine Part gives one."
+    "text": "Your Core needs 2 to reach tier 3. Get them by putting Machine Parts in a Recycler: until tier 3, it finds them from at least every second Machine Part."
   },
   "type": "Item",
   "textureInfo": "relay_coil",

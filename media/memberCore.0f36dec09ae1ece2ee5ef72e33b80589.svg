@@ -1,0 +1,15 @@
+<svg width="500" height="555" viewBox="0 0 500 555" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<!-- For WebKit: clip paths, not masks (it rasterises masks at 1x), and invisible rects sizing each blur's box to its filter region (it crops a filter to its content) -->
+<filter id="memberCore-blur20" x="15" y="42" width="470" height="470" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="memberCore-blur30" x="24" y="44" width="452" height="452" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="30"/></filter>
+<path id="memberCore-frame" d="M250 250L257.55 235.296L7.55049 106.918L0 121.622L-7.55049 136.325L242.45 264.704L250 250ZM250 554.054H266.529V250H250H233.471V554.054H250ZM250 250L257.392 264.784L507.392 139.784L500 125L492.608 110.216L242.608 235.216L250 250ZM0 121.622L-14.4617 91.8949L-33.0578 100.942V121.622H0ZM0 432.432H-33.0578V453.112L-14.4617 462.159L0 432.432ZM250 554.054L235.538 583.781L250 590.816L264.462 583.781L250 554.054ZM500 125H533.058V104.569L514.784 95.4322L500 125ZM500 432.432L514.462 462.159L533.058 453.112V432.432H500ZM250 0L264.784 -29.5678L250.2 -36.8596L235.538 -29.7268L250 0ZM0 121.622H-33.0578V432.432H0H33.0578V121.622H0ZM0 432.432L-14.4617 462.159L235.538 583.781L250 554.054L264.462 524.327L14.4617 402.706L0 432.432ZM500 125H466.942V432.432H500H533.058V125H500ZM500 432.432L485.538 402.706L235.538 524.327L250 554.054L264.462 583.781L514.462 462.159L500 432.432ZM500 125L514.784 95.4322L264.784 -29.5678L250 0L235.216 29.5678L485.216 154.568L500 125ZM250 0L235.538 -29.7268L-14.4617 91.8949L0 121.622L14.4617 151.348L264.462 29.7268L250 0Z"/>
+<clipPath id="memberCore-hex"><path d="M0 432.432V121.622L250 0L500 125V432.432L250 554.054L0 432.432Z"/></clipPath>
+<clipPath id="memberCore-frameClip"><use xlink:href="#memberCore-frame"/></clipPath>
+<clipPath id="memberCore-spokes"><path d="M242.45 318.758L492.45 447.136L507.55 417.728L257.55 289.35ZM242.45 289.35L-7.55 417.728L7.55 447.136L257.55 318.758ZM266.529 304.054V6.757H233.471V304.054Z"/></clipPath>
+</defs>
+<path d="M250 304.054L31.25 416.385M250 304.054L470.041 416.385M250 304.054V25.3379" stroke-width="33.0578" stroke="#5100FF"/>
+<g clip-path="url(#memberCore-spokes)"><g filter="url(#memberCore-blur20)"><circle cx="250" cy="277" r="175" fill="#00E5FF"/><rect x="15" y="42" width="470" height="470"/></g></g>
+<path d="M102 370.122V183.878L250 111L398 185.902V370.122L250 443L102 370.122Z" fill="#00E6FF"/>
+<g clip-path="url(#memberCore-hex)"><use xlink:href="#memberCore-frame" fill="#5100FF"/><g clip-path="url(#memberCore-frameClip)"><g filter="url(#memberCore-blur30)"><circle cx="250" cy="270" r="136" fill="#00E5FF"/><rect x="24" y="44" width="452" height="452"/></g></g></g>
+</svg>
