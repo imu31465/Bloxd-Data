@@ -81,7 +81,7 @@
     "eyes": "Gözler",
     "tryAgain": "Tekrar Dene",
     "hat": "Şapka",
-    "playerReported": "{{playername}} Hakkında bildiriminizi aldık. Teşekkür ederiz. Kanıtları inceleyeceğiz ve Bloxd kurallarına uygun olarak gerekli işlemleri yapacağız.",
+    "playerReported": "{{playerName}} Hakkında bildiriminizi aldık. Teşekkür ederiz. Bildirimler, Bloxd kurallarını çiğneyenleri bulmamıza yardımcı olur.",
     "reportToBloxd": "{{playerName}} bloxd.io'ya bildir",
     "report": "Bildir",
     "stealingNotAgainstRules": "Çalmak/dolandırmak/Yapı bozmak kurallara aykırı değildir. Oyunculara güvenmiyorsanız, eşya veya basenize erişim vermeyiniz. Basenizi/sandığınızı Koruma Bloğu kullanarak istenmeyen ziyaretçilerden koruyabilirsiniz.",
