@@ -1081,7 +1081,11 @@ function createExtractor(mainSrc, modules, chunkSrcs = []) {
   // Item module: items occupy the ID space after all block IDs.
   // A module can contain multiple registry-like exports (item-only + unified), so
   // the one with the largest minimum numeric ID is treated as the item registry.
-  function loadItemRegistries(blockMaxId, blockModuleId) {
+  // 2026-12 (6mv4m): the item-only registry disappeared; only the unified
+  // block+item registry remains (ids 1..10408, blocks 1..8836). In that case the
+  // item registry is derived as the id > blockMaxId slice of the unified one,
+  // after verifying the block range agrees with the block registry.
+  function loadItemRegistries(blockMaxId, blockModuleId, blockRegistry) {
     const needles = ['AK-47', 'AWP', 'woodPickaxe', 'Grenade', 'stonePickaxe', 'Crossbow'];
     const tried = new Set();
     for (const needle of needles) {
@@ -1096,9 +1100,30 @@ function createExtractor(mainSrc, modules, chunkSrcs = []) {
           if (!cands.length) continue;
           const sorted = cands.slice().sort((a, b) => registryMinId(b.obj) - registryMinId(a.obj));
           const itemReg = sorted[0].obj;
-          if (registryMinId(itemReg) <= blockMaxId) continue; // not the item registry
-          const unifiedCand = sorted.slice(1).find((c) => registryMaxId(c.obj) >= blockMaxId) || null;
-          return { id, exports: exp, itemRegistry: itemReg, unified: unifiedCand ? unifiedCand.obj : null };
+          if (registryMinId(itemReg) > blockMaxId) {
+            const unifiedCand = sorted.slice(1).find((c) => registryMaxId(c.obj) >= blockMaxId) || null;
+            return { id, exports: exp, itemRegistry: itemReg, unified: unifiedCand ? unifiedCand.obj : null };
+          }
+          // Unified-only shape: one registry spanning blocks and items. Accept it
+          // only if it extends past the block range and its block-range entries
+          // agree with the block registry (sampled at both ends and the middle),
+          // so a stray registry-like export cannot be mistaken for it.
+          for (const cand of sorted) {
+            const reg = cand.obj;
+            if (registryMaxId(reg) <= blockMaxId) continue;
+            if (blockRegistry) {
+              const probes = [1, Math.floor(blockMaxId / 2), blockMaxId];
+              const agree = probes.every((pid) => reg[pid] && blockRegistry[pid] && reg[pid].name === blockRegistry[pid].name);
+              if (!agree) continue;
+            } else if (!reg.Unloaded || reg.Unloaded.id !== 1) continue;
+            const itemSlice = {};
+            for (const k of Object.keys(reg)) {
+              const inst = reg[k];
+              if (inst && typeof inst === 'object' && typeof inst.id === 'number' && inst.id > blockMaxId) itemSlice[k] = inst;
+            }
+            if (!looksLikeRegistry(itemSlice)) continue;
+            return { id, exports: exp, itemRegistry: itemSlice, unified: reg };
+          }
         } catch (_) { /* continue */ }
       }
     }
@@ -2466,7 +2491,7 @@ Files updated: entries.json / entries/ / textures/ / media/ / models/ / sounds/ 
   const block = extractor.loadBlockRegistry();
   const blockRegistry = block.registry;
   const maxBlockId = extractor.registryMaxId(blockRegistry);
-  const item = extractor.loadItemRegistries(maxBlockId, block.id);
+  const item = extractor.loadItemRegistries(maxBlockId, block.id, blockRegistry);
   logSub(`Blocks: module #${block.id} (max ID ${maxBlockId}) / Items: module #${item.id}`);
 
   const blockInstances = [];
