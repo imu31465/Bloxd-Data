@@ -1,0 +1,37 @@
+{
+  "id": 8834,
+  "name": "Furnace|meta|rot2|Lit",
+  "kind": "block",
+  "displayName": {
+    "key": "item:furnace",
+    "text": "Furnace"
+  },
+  "description": {
+    "key": "item:furnaceDescription",
+    "text": "Turn ores into crafting items"
+  },
+  "ttb": 4200,
+  "harvestType": "rock",
+  "model": "rotatable",
+  "modelScale": 8,
+  "blockModel": "Furnace",
+  "blockModelItem": true,
+  "heldItemScale": 4,
+  "itemTexture": "furnace",
+  "customModelInfo": {
+    "yOffset": -0.5,
+    "yRotOffset": 3.141592653589793
+  },
+  "KJ": [
+    8,
+    5,
+    2
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Furnace",
+    "rootId": 164,
+    "metaStr": "meta|rot2|Lit",
+    "rot": 2
+  }
+}

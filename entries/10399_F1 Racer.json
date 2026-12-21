@@ -1,0 +1,15 @@
+{
+  "id": 10399,
+  "name": "F1 Racer",
+  "kind": "item",
+  "displayName": {
+    "key": "item:f1Racer",
+    "text": "F1 Racer"
+  },
+  "type": "Item",
+  "textureInfo": "f1_racer",
+  "heldItemGlb": "F1 Racer Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

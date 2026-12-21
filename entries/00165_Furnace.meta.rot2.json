@@ -12,11 +12,6 @@
   },
   "ttb": 4200,
   "harvestType": "rock",
-  "KJ": [
-    8,
-    5,
-    2
-  ],
   "model": "rotatable",
   "modelScale": 8,
   "blockModel": "Furnace",

@@ -12,12 +12,6 @@
   },
   "ttb": 4200,
   "harvestType": "rock",
-  "rootMetaDesc": "Furnace|meta|rot1",
-  "KJ": [
-    8,
-    5,
-    2
-  ],
   "model": "rotatable",
   "modelScale": 8,
   "blockModel": "Furnace",
@@ -28,6 +22,7 @@
     "yOffset": -0.5,
     "yRotOffset": 3.141592653589793
   },
+  "rootMetaDesc": "Furnace|meta|rot1",
   "stackable": true,
   "meta": {
     "rootName": "Furnace",

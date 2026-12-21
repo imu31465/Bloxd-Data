@@ -1,7 +1,7 @@
 # Bloxd Data
 
-Entries source: bloxd.io main bundle (/static/js/dgk76.main.0ac415f8.js)
-Extracted: 2026-12-21T14:59:51.313Z
+Entries source: bloxd.io main bundle (/static/js/6mv4m.main.1f885a5a.js)
+Extracted: 2026-12-21T17:06:20.914Z
 
 Block/item data is extracted by executing the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses, so IDs and properties match the live game (verified against the hardcoded ID table in the bundle).
 On top of the entries, this repository archives every resource the client loads outside the webpack bundles (see Assets).
@@ -54,7 +54,7 @@ Per-game wood-armour model variants (`/models/<game>/<piece>.glb`) are driven by
 ## ID Scheme
 
 - 0 = Air (special value). 1 = Unloaded (unloaded chunk).
-- Blocks: 0..8832 / Items: 8833..10404
+- Blocks: 0..8836 / Items: 8837..10408
 - Blocks and items share one contiguous ID space (items start at the highest block ID + 1).
 
 ## Common Fields (all entries)
