@@ -1,0 +1,24 @@
+{
+  "id": 9488,
+  "name": "Magenta Glass|meta|conn|pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:magentaGlass",
+    "text": "Magenta Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_magenta",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Magenta Glass",
+    "rootId": 116,
+    "metaStr": "meta|conn|pz"
+  },
+  "atlasIdx": 631
+}

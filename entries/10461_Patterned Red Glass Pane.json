@@ -1,0 +1,30 @@
+{
+  "id": 10461,
+  "name": "Patterned Red Glass Pane",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedRedGlassPane",
+    "text": "Patterned Red Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_red",
+  "itemTexture": "patterned_glass_red_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "atlasIdx": 881
+}

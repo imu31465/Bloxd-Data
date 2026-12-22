@@ -1,0 +1,30 @@
+{
+  "id": 10457,
+  "name": "Patterned Pink Glass Pane",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedPinkGlassPane",
+    "text": "Patterned Pink Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_pink",
+  "itemTexture": "patterned_glass_pink_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "atlasIdx": 879
+}

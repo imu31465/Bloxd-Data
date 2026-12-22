@@ -1,0 +1,24 @@
+{
+  "id": 9077,
+  "name": "Brown Glass|meta|conn|nx_px_ny_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:brownGlass",
+    "text": "Brown Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_brown",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Brown Glass",
+    "rootId": 109,
+    "metaStr": "meta|conn|nx_px_ny_nz_pz"
+  },
+  "atlasIdx": 624
+}

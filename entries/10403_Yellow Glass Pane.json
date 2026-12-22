@@ -1,0 +1,30 @@
+{
+  "id": 10403,
+  "name": "Yellow Glass Pane",
+  "kind": "block",
+  "displayName": {
+    "key": "item:yellowGlassPane",
+    "text": "Yellow Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_yellow",
+  "itemTexture": "glass_yellow_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "atlasIdx": 637
+}

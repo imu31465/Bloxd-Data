@@ -1,0 +1,35 @@
+{
+  "id": 10456,
+  "name": "Patterned Orange Glass Pane|meta|x",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedOrangeGlassPane",
+    "text": "Patterned Orange Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_orange",
+  "itemTexture": "patterned_glass_orange_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Patterned Orange Glass Pane",
+    "rootId": 10455,
+    "metaStr": "meta|x"
+  },
+  "atlasIdx": 878
+}

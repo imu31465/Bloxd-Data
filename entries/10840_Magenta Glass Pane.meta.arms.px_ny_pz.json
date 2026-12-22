@@ -1,0 +1,41 @@
+{
+  "id": 10840,
+  "name": "Magenta Glass Pane|meta|arms|px_ny_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:magentaGlassPane",
+    "text": "Magenta Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_magenta",
+  "itemTexture": "glass_magenta_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Magenta Glass Pane",
+    "rootId": 10211,
+    "metaStr": "meta|arms|px_ny_pz"
+  },
+  "atlasIdx": 631
+}

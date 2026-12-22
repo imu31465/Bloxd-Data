@@ -1,0 +1,41 @@
+{
+  "id": 11167,
+  "name": "Patterned Magenta Glass Pane|meta|arms|px_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedMagentaGlassPane",
+    "text": "Patterned Magenta Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_magenta",
+  "itemTexture": "patterned_glass_magenta_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Patterned Magenta Glass Pane",
+    "rootId": 10453,
+    "metaStr": "meta|arms|px_nz_pz"
+  },
+  "atlasIdx": 877
+}

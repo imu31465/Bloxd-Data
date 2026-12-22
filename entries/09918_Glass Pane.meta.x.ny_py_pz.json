@@ -1,0 +1,35 @@
+{
+  "id": 9918,
+  "name": "Glass Pane|meta|x|ny_py_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:glassPane",
+    "text": "Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass",
+  "itemTexture": "glass_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Glass Pane",
+    "rootId": 9891,
+    "metaStr": "meta|x|ny_py_pz"
+  },
+  "atlasIdx": 621
+}

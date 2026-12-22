@@ -1,0 +1,24 @@
+{
+  "id": 8848,
+  "name": "Glass|meta|conn|ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:glass",
+    "text": "Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Glass",
+    "rootId": 106,
+    "metaStr": "meta|conn|ny_py"
+  },
+  "atlasIdx": 621
+}

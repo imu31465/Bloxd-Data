@@ -1,0 +1,35 @@
+{
+  "id": 10387,
+  "name": "White Glass Pane|meta|x|none",
+  "kind": "block",
+  "displayName": {
+    "key": "item:whiteGlassPane",
+    "text": "White Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_white",
+  "itemTexture": "glass_white_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "White Glass Pane",
+    "rootId": 10371,
+    "metaStr": "meta|x|none"
+  },
+  "atlasIdx": 636
+}

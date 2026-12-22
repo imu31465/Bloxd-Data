@@ -1,0 +1,35 @@
+{
+  "id": 10033,
+  "name": "Cyan Glass Pane|meta|z|nx_ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:cyanGlassPane",
+    "text": "Cyan Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_cyan",
+  "itemTexture": "glass_cyan_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Cyan Glass Pane",
+    "rootId": 10019,
+    "metaStr": "meta|z|nx_ny_py"
+  },
+  "atlasIdx": 625
+}

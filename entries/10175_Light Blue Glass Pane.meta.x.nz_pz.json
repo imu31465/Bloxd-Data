@@ -1,0 +1,35 @@
+{
+  "id": 10175,
+  "name": "Light Blue Glass Pane|meta|x|nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightBlueGlassPane",
+    "text": "Light Blue Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_light_blue",
+  "itemTexture": "glass_light_blue_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Blue Glass Pane",
+    "rootId": 10147,
+    "metaStr": "meta|x|nz_pz"
+  },
+  "atlasIdx": 629
+}

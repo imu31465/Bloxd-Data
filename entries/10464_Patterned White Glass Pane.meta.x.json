@@ -1,0 +1,35 @@
+{
+  "id": 10464,
+  "name": "Patterned White Glass Pane|meta|x",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedWhiteGlassPane",
+    "text": "Patterned White Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_white",
+  "itemTexture": "patterned_glass_white_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Patterned White Glass Pane",
+    "rootId": 10463,
+    "metaStr": "meta|x"
+  },
+  "atlasIdx": 882
+}

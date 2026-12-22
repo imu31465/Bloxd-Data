@@ -1,0 +1,41 @@
+{
+  "id": 11106,
+  "name": "Patterned Cyan Glass Pane|meta|arms|nx_nz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedCyanGlassPane",
+    "text": "Patterned Cyan Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_cyan",
+  "itemTexture": "patterned_glass_cyan_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Patterned Cyan Glass Pane",
+    "rootId": 10441,
+    "metaStr": "meta|arms|nx_nz"
+  },
+  "atlasIdx": 871
+}

@@ -1,0 +1,35 @@
+{
+  "id": 10343,
+  "name": "Red Glass Pane|meta|z|nx_px",
+  "kind": "block",
+  "displayName": {
+    "key": "item:redGlassPane",
+    "text": "Red Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_red",
+  "itemTexture": "glass_red_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Red Glass Pane",
+    "rootId": 10339,
+    "metaStr": "meta|z|nx_px"
+  },
+  "atlasIdx": 635
+}

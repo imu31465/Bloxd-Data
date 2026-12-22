@@ -1,0 +1,24 @@
+{
+  "id": 8957,
+  "name": "Black Glass|meta|conn|nx_px_py_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blackGlass",
+    "text": "Black Glass"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_black",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "stackable": true,
+  "meta": {
+    "rootName": "Black Glass",
+    "rootId": 107,
+    "metaStr": "meta|conn|nx_px_py_nz_pz"
+  },
+  "atlasIdx": 622
+}

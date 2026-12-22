@@ -1,0 +1,35 @@
+{
+  "id": 10192,
+  "name": "Lime Glass Pane|meta|z|ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:limeGlassPane",
+    "text": "Lime Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_lime",
+  "itemTexture": "glass_lime_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Lime Glass Pane",
+    "rootId": 10179,
+    "metaStr": "meta|z|ny_py"
+  },
+  "atlasIdx": 630
+}

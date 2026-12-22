@@ -1,0 +1,30 @@
+{
+  "id": 10443,
+  "name": "Patterned Gray Glass Pane",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedGrayGlassPane",
+    "text": "Patterned Gray Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_gray",
+  "itemTexture": "patterned_glass_gray_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "atlasIdx": 872
+}

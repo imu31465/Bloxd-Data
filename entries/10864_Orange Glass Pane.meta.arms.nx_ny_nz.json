@@ -1,0 +1,41 @@
+{
+  "id": 10864,
+  "name": "Orange Glass Pane|meta|arms|nx_ny_nz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:orangeGlassPane",
+    "text": "Orange Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_orange",
+  "itemTexture": "glass_orange_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Orange Glass Pane",
+    "rootId": 10243,
+    "metaStr": "meta|arms|nx_ny_nz"
+  },
+  "atlasIdx": 632
+}

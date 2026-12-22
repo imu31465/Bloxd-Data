@@ -1,0 +1,35 @@
+{
+  "id": 9933,
+  "name": "Black Glass Pane|meta|z|nx_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blackGlassPane",
+    "text": "Black Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_black",
+  "itemTexture": "glass_black_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Black Glass Pane",
+    "rootId": 9923,
+    "metaStr": "meta|z|nx_py"
+  },
+  "atlasIdx": 622
+}

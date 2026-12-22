@@ -1,0 +1,41 @@
+{
+  "id": 10508,
+  "name": "Black Glass Pane|meta|arms|nx_ny_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blackGlassPane",
+    "text": "Black Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_black",
+  "itemTexture": "glass_black_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Black Glass Pane",
+    "rootId": 9923,
+    "metaStr": "meta|arms|nx_ny_pz"
+  },
+  "atlasIdx": 622
+}

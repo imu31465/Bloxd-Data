@@ -1,0 +1,35 @@
+{
+  "id": 10001,
+  "name": "Brown Glass Pane|meta|z|nx_ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:brownGlassPane",
+    "text": "Brown Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_brown",
+  "itemTexture": "glass_brown_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Brown Glass Pane",
+    "rootId": 9987,
+    "metaStr": "meta|z|nx_ny_py"
+  },
+  "atlasIdx": 624
+}

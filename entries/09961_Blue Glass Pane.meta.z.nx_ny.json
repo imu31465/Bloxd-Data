@@ -1,0 +1,35 @@
+{
+  "id": 9961,
+  "name": "Blue Glass Pane|meta|z|nx_ny",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blueGlassPane",
+    "text": "Blue Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_blue",
+  "itemTexture": "glass_blue_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Blue Glass Pane",
+    "rootId": 9955,
+    "metaStr": "meta|z|nx_ny"
+  },
+  "atlasIdx": 623
+}

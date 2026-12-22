@@ -1,0 +1,41 @@
+{
+  "id": 10745,
+  "name": "Green Glass Pane|meta|arms|nx_py_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:greenGlassPane",
+    "text": "Green Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_green",
+  "itemTexture": "glass_green_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Green Glass Pane",
+    "rootId": 10115,
+    "metaStr": "meta|arms|nx_py_nz_pz"
+  },
+  "atlasIdx": 628
+}

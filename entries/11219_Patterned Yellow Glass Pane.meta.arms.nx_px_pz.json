@@ -1,0 +1,41 @@
+{
+  "id": 11219,
+  "name": "Patterned Yellow Glass Pane|meta|arms|nx_px_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:patternedYellowGlassPane",
+    "text": "Patterned Yellow Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "patterned_glass_yellow",
+  "itemTexture": "patterned_glass_yellow_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Patterned Yellow Glass Pane",
+    "rootId": 10465,
+    "metaStr": "meta|arms|nx_px_pz"
+  },
+  "atlasIdx": 883
+}

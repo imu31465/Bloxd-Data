@@ -1,0 +1,15 @@
+{
+  "id": 12779,
+  "name": "City Mini",
+  "kind": "item",
+  "displayName": {
+    "key": "item:cityMini",
+    "text": "City Mini"
+  },
+  "type": "Item",
+  "textureInfo": "city_mini",
+  "heldItemGlb": "City Mini Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}
