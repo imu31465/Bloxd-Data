@@ -1,0 +1,41 @@
+{
+  "id": 12959,
+  "name": "Light Gray Glass Pane|meta|arms|px_pz|x",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightGrayGlassPane",
+    "text": "Light Gray Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_light_gray",
+  "itemTexture": "glass_light_gray_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0.4375,
+    0.5625,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Gray Glass Pane",
+    "rootId": 10083,
+    "metaStr": "meta|arms|px_pz|x"
+  },
+  "atlasIdx": 627
+}

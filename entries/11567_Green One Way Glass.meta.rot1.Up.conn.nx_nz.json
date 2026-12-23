@@ -1,0 +1,48 @@
+{
+  "id": 11567,
+  "name": "Green One Way Glass|meta|rot1|Up|conn|nx_nz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:greenOneWayGlass",
+    "text": "Green One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_green",
+    "one_way_glass_green"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Green One Way Glass",
+    "rootId": 11225,
+    "metaStr": "meta|rot1|Up|conn|nx_nz",
+    "rot": 1
+  },
+  "atlasIdx": [
+    628,
+    1652
+  ]
+}

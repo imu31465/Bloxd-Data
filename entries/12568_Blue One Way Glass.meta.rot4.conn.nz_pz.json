@@ -1,0 +1,48 @@
+{
+  "id": 12568,
+  "name": "Blue One Way Glass|meta|rot4|conn|nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blueOneWayGlass",
+    "text": "Blue One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_blue",
+    "one_way_glass_blue"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Blue One Way Glass",
+    "rootId": 11297,
+    "metaStr": "meta|rot4|conn|nz_pz",
+    "rot": 4
+  },
+  "atlasIdx": [
+    623,
+    1664
+  ]
+}

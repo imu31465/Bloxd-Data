@@ -1,0 +1,48 @@
+{
+  "id": 12363,
+  "name": "Cyan One Way Glass|meta|rot2|conn|ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:cyanOneWayGlass",
+    "text": "Cyan One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_cyan",
+    "one_way_glass_cyan"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Cyan One Way Glass",
+    "rootId": 11285,
+    "metaStr": "meta|rot2|conn|ny_py",
+    "rot": 2
+  },
+  "atlasIdx": [
+    625,
+    1662
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 12827,
+  "name": "Pink One Way Glass|meta|rot1|Up|conn|nx_nz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:pinkOneWayGlass",
+    "text": "Pink One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_pink",
+    "one_way_glass_pink"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Pink One Way Glass",
+    "rootId": 11315,
+    "metaStr": "meta|rot1|Up|conn|nx_nz",
+    "rot": 1
+  },
+  "atlasIdx": [
+    633,
+    1667
+  ]
+}

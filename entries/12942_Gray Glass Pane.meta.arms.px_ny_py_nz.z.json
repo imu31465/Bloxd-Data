@@ -1,0 +1,41 @@
+{
+  "id": 12942,
+  "name": "Gray Glass Pane|meta|arms|px_ny_py_nz|z",
+  "kind": "block",
+  "displayName": {
+    "key": "item:grayGlassPane",
+    "text": "Gray Glass Pane"
+  },
+  "ttb": 450,
+  "textureInfo": "glass_gray",
+  "itemTexture": "glass_gray_pane",
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "twoDBlockItem": true,
+  "heldItemScale": 0.5,
+  "ib": [
+    0.4375,
+    0,
+    0.4375,
+    1,
+    1,
+    0.5625,
+    0.4375,
+    0,
+    0,
+    0.5625,
+    1,
+    0.5625
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Gray Glass Pane",
+    "rootId": 10051,
+    "metaStr": "meta|arms|px_ny_py_nz|z"
+  },
+  "atlasIdx": 626
+}

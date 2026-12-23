@@ -1,0 +1,48 @@
+{
+  "id": 12038,
+  "name": "Red One Way Glass|meta|rot2|conn|py_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:redOneWayGlass",
+    "text": "Red One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_red",
+    "one_way_glass_red"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Red One Way Glass",
+    "rootId": 11261,
+    "metaStr": "meta|rot2|conn|py_nz_pz",
+    "rot": 2
+  },
+  "atlasIdx": [
+    635,
+    1658
+  ]
+}

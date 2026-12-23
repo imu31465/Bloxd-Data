@@ -1,0 +1,44 @@
+{
+  "id": 11395,
+  "name": "Light Blue One Way Glass|meta|rot3|single",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightBlueOneWayGlass",
+    "text": "Light Blue One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_light_blue",
+    "one_way_glass_light_blue"
+  ],
+  "transTex": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "materialOwner": "Light Blue One Way Glass|meta|rot1|single",
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Blue One Way Glass",
+    "rootId": 11291,
+    "metaStr": "meta|rot3|single",
+    "rot": 3
+  },
+  "atlasIdx": [
+    629,
+    1663
+  ]
+}

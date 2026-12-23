@@ -1,0 +1,20 @@
+{
+  "id": 14726,
+  "name": "River Water Bucket",
+  "kind": "item",
+  "displayName": {
+    "key": "item:riverWaterBucket",
+    "text": "River Water Bucket"
+  },
+  "description": {
+    "key": "item:riverWaterBucketDescription",
+    "text": "Water that flows only a short way."
+  },
+  "showInCreativeInven": false,
+  "type": "Item",
+  "textureInfo": "river_water_bucket",
+  "heldItemGlb": "Water Bucket",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}

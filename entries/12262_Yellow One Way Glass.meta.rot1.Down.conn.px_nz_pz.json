@@ -1,0 +1,48 @@
+{
+  "id": 12262,
+  "name": "Yellow One Way Glass|meta|rot1|Down|conn|px_nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:yellowOneWayGlass",
+    "text": "Yellow One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_yellow",
+    "one_way_glass_yellow"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Yellow One Way Glass",
+    "rootId": 11273,
+    "metaStr": "meta|rot1|Down|conn|px_nz_pz",
+    "rot": 1
+  },
+  "atlasIdx": [
+    637,
+    1660
+  ]
+}

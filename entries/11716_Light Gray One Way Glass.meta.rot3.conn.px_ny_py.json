@@ -1,0 +1,48 @@
+{
+  "id": 11716,
+  "name": "Light Gray One Way Glass|meta|rot3|conn|px_ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:lightGrayOneWayGlass",
+    "text": "Light Gray One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_light_gray",
+    "one_way_glass_light_gray"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Light Gray One Way Glass",
+    "rootId": 11237,
+    "metaStr": "meta|rot3|conn|px_ny_py",
+    "rot": 3
+  },
+  "atlasIdx": [
+    627,
+    1654
+  ]
+}

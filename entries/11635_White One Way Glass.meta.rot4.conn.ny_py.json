@@ -1,0 +1,48 @@
+{
+  "id": 11635,
+  "name": "White One Way Glass|meta|rot4|conn|ny_py",
+  "kind": "block",
+  "displayName": {
+    "key": "item:whiteOneWayGlass",
+    "text": "White One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_white",
+    "one_way_glass_white"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "White One Way Glass",
+    "rootId": 11231,
+    "metaStr": "meta|rot4|conn|ny_py",
+    "rot": 4
+  },
+  "atlasIdx": [
+    636,
+    1653
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 11896,
+  "name": "Black One Way Glass|meta|rot4|conn|nz_pz",
+  "kind": "block",
+  "displayName": {
+    "key": "item:blackOneWayGlass",
+    "text": "Black One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_black",
+    "one_way_glass_black"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Black One Way Glass",
+    "rootId": 11249,
+    "metaStr": "meta|rot4|conn|nz_pz",
+    "rot": 4
+  },
+  "atlasIdx": [
+    622,
+    1656
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 12263,
+  "name": "Lime One Way Glass|meta|rot1|conn|nx",
+  "kind": "block",
+  "displayName": {
+    "key": "item:limeOneWayGlass",
+    "text": "Lime One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_lime",
+    "one_way_glass_lime"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Lime One Way Glass",
+    "rootId": 11279,
+    "metaStr": "meta|rot1|conn|nx",
+    "rot": 1
+  },
+  "atlasIdx": [
+    630,
+    1661
+  ]
+}

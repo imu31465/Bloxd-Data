@@ -1,0 +1,48 @@
+{
+  "id": 11451,
+  "name": "One Way Glass|meta|rot3|conn|nx",
+  "kind": "block",
+  "displayName": {
+    "key": "item:oneWayGlass",
+    "text": "One-Way Glass"
+  },
+  "description": {
+    "key": "item:oneWayGlassDescription",
+    "text": "See-through from the side you place it from. Grey from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "one_way_glass_clear",
+    "one_way_glass"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "One Way Glass",
+    "rootId": 8823,
+    "metaStr": "meta|rot3|conn|nx",
+    "rot": 3
+  },
+  "atlasIdx": [
+    1650,
+    1651
+  ]
+}

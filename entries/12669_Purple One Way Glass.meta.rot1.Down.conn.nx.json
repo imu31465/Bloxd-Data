@@ -1,0 +1,48 @@
+{
+  "id": 12669,
+  "name": "Purple One Way Glass|meta|rot1|Down|conn|nx",
+  "kind": "block",
+  "displayName": {
+    "key": "item:purpleOneWayGlass",
+    "text": "Purple One-Way Glass"
+  },
+  "description": {
+    "key": "item:colouredOneWayGlassDescription",
+    "text": "See-through from the side you place it from. Coloured from every other side."
+  },
+  "ttb": 450,
+  "textureInfo": [
+    "glass_purple",
+    "one_way_glass_purple"
+  ],
+  "transTex": true,
+  "connectedTexture": true,
+  "unjoinedTextures": [
+    1
+  ],
+  "rotationsShareMaterials": true,
+  "harvestType": "wood",
+  "soundType": {
+    "break": "glass",
+    "place": "stone"
+  },
+  "texturePerSide": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "stackable": true,
+  "meta": {
+    "rootName": "Purple One Way Glass",
+    "rootId": 11303,
+    "metaStr": "meta|rot1|Down|conn|nx",
+    "rot": 1
+  },
+  "atlasIdx": [
+    634,
+    1665
+  ]
+}

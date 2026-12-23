@@ -1,0 +1,15 @@
+{
+  "id": 14745,
+  "name": "Muscle Car",
+  "kind": "item",
+  "displayName": {
+    "key": "item:muscleCar",
+    "text": "Muscle Car"
+  },
+  "type": "Item",
+  "textureInfo": "muscle_car",
+  "heldItemGlb": "Muscle Car Item",
+  "weight": 1,
+  "heldItemScale": 1,
+  "stackable": false
+}
