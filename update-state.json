@@ -1,9 +1,9 @@
 {
   "assetsVersion": 1,
   "lastBundle": {
-    "file": "/static/js/teh2lt.main.de3f7299.js",
-    "url": "https://bloxd.io/static/js/teh2lt.main.de3f7299.js",
-    "sha256": "faa637b35c559f962ffdb008765929931d1341cde61c89189dd97b59dde58011"
+    "file": "/static/js/4rici8.main.5a649d89.js",
+    "url": "https://bloxd.io/static/js/4rici8.main.5a649d89.js",
+    "sha256": "de338ced750c5311b14d6725eeff0da3c1ec2460010912b3c0c730a49624d521"
   },
   "lastDiff": {
     "firstRun": false,
@@ -12,7 +12,14 @@
     "added": 0,
     "removed": 0,
     "idChanged": 0,
-    "entryFilesChanged": 0
+    "entryFilesChanged": 1
   },
-  "lastRunAt": "2026-12-24T05:57:01.452Z"
+  "lastRunAt": "2026-12-24T14:29:47.962Z",
+  "assetsPending": true,
+  "assetFailures": [
+    {
+      "category": "site",
+      "error": "failed"
+    }
+  ]
 }
