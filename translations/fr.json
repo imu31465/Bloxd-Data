@@ -3398,7 +3398,7 @@
     "enterItem": "Placer l’Objet",
     "damageDescription": "Augmente les dégâts infligés",
     "attackSpeedDescription": "Les ennemis touchés subissent des dégâts plus fréquemment",
-    "criticalDamageDescription": "Augmente les dégâts infligés avec des coups critiques (quand tu tapes en tombant)",
+    "criticalDamageDescription": "Augmente les dégâts infligés avec des coups critiques (quand tu tapes un joueur qui a sauté, alors que toi non)",
     "protectionDescription": "Réduit le nombre de dégâts subis",
     "healthDescription": "Augmente la vie maximale",
     "healthRegenDescription": "Régénère la vie après un court délai, même en combat",

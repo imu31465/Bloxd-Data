@@ -3090,7 +3090,7 @@
     "enterItem": "Вставте Предмет",
     "damageDescription": "Збільшує урон",
     "attackSpeedDescription": "Уражені вороги частіше отримують шкоду",
-    "criticalDamageDescription": "Збільшує критичну шкоду (при ударі під час падіння)",
+    "criticalDamageDescription": "Збільшує критичну шкоду (при ударі по гравцю, який стрибнув, коли ви не стрибали)",
     "protectionDescription": "Зменшує отриманий урон",
     "healthDescription": "Збільшує обсяг здоров'я",
     "healthRegenDescription": "Відновлює здоров'я з часом, у тому числі під час бою",

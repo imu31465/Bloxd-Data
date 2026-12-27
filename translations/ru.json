@@ -2981,7 +2981,7 @@
     "enterItem": "Вставьте Предмет",
     "damageDescription": "Увеличивает нанесённый урон",
     "attackSpeedDescription": "Враги будут чаще получать урон",
-    "criticalDamageDescription": "Увеличивает урон при крите (в падении)",
+    "criticalDamageDescription": "Увеличивает урон при крите (удар по игроку, который прыгнул, когда вы не прыгали)",
     "protectionDescription": "Уменьшает полученный урон",
     "healthDescription": "Увеличивает ваше максимальное здоровье",
     "healthRegenDescription": "Регенерирует здоровье со временем, даже во время сражения",

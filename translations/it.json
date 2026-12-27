@@ -2730,7 +2730,7 @@
     "enterItem": "Inserisci Oggetto",
     "damageDescription": "Aumenta il danno inflitto",
     "attackSpeedDescription": "I nemici colpiti subiscono danni più frequentemente",
-    "criticalDamageDescription": "Aumenta il danno dei colpi critici (colpendo mentre cadi)",
+    "criticalDamageDescription": "Aumenta il danno dei colpi critici (colpendo un giocatore che ha saltato, quando tu non l'hai fatto)",
     "protectionDescription": "Riduce i danni subiti",
     "healthDescription": "Aumenta la tua salute massima",
     "healthRegenDescription": "Rigenera la salute nel tempo, anche durante il combattimento",

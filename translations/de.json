@@ -3810,7 +3810,7 @@
     "enterItem": "Gegenstand auswählen",
     "damageDescription": "Erhöht verursachten Schaden",
     "attackSpeedDescription": "Geschlagene Feinde bekommen regelmäßiger Schaden",
-    "criticalDamageDescription": "Erhoht die Schadensquote bei kritischen Treffern (Treffern beim Fallen)",
+    "criticalDamageDescription": "Erhöht den Schaden bei kritischen Treffern (wenn du einen Spieler triffst, der gesprungen ist, du selbst aber nicht)",
     "protectionDescription": "Reduziert erlittenen Schaden",
     "healthDescription": "Erhöht deine maximale Gesundheit",
     "healthRegenDescription": "Regeneriert Leben mit der Zeit, inkusive während dem Kämpfen",

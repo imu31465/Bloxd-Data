@@ -3777,7 +3777,7 @@
     "enterItem": "放置物品",
     "damageDescription": "提升傷害",
     "attackSpeedDescription": "提升攻擊生物時的頻率",
-    "criticalDamageDescription": "提升爆擊傷害(跳下時攻擊)",
+    "criticalDamageDescription": "提升爆擊傷害(自己沒有跳起時攻擊跳起的玩家)",
     "protectionDescription": "減少傷害接受",
     "healthDescription": "提升生命值最高上限",
     "healthRegenDescription": "隨著時間恢復生命值, 包括受到攻擊時",

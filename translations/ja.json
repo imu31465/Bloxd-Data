@@ -3899,7 +3899,7 @@
     "enterItem": "アイテムを置こう",
     "damageDescription": "攻撃力が増加する。",
     "attackSpeedDescription": "攻撃速度が増加する。",
-    "criticalDamageDescription": "落下中に攻撃すると発生するクリティカルヒットのダメージを増加させる",
+    "criticalDamageDescription": "クリティカルヒット（自分がジャンプしていないときに、ジャンプしたプレイヤーを攻撃すると発生）のダメージを増加させる",
     "protectionDescription": "防御率が増加する。",
     "healthDescription": "最大体力が増加する。",
     "healthRegenDescription": "戦闘中を含め、体力が自然回復する。",

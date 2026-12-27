@@ -2996,7 +2996,7 @@
     "enterItem": "Eşya Koy",
     "damageDescription": "Verilen hasarı artırır",
     "attackSpeedDescription": "Vurulan düşmanlar daha sık hasar alır",
-    "criticalDamageDescription": "Kritik vuruşlarda verilen hasarı artırır (düşerken vurma)",
+    "criticalDamageDescription": "Kritik vuruşlarda verilen hasarı artırır (sen zıplamamışken, zıplamış bir oyuncuya vurma)",
     "protectionDescription": "Alınan hasarı azaltır",
     "healthDescription": "Maksimum sağlığı artırır",
     "healthRegenDescription": "Zamanla sağlığı iyileştirir (savaş sırası dahil)",
