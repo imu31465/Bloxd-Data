@@ -1,7 +1,7 @@
 # Bloxd Data
 
 Entries source: bloxd.io main bundle (/static/js/vulf6.main.a745cd61.js)
-Extracted: 2026-12-27T22:09:53.051Z
+Extracted: 2026-12-28T06:11:21.531Z
 
 Block/item data is extracted by executing the registry-building code inside the bundle on the same JavaScript engine (V8) the game uses, so IDs and properties match the live game (verified against the hardcoded ID table in the bundle).
 On top of the entries, this repository archives every resource the client loads outside the webpack bundles (see Assets).
