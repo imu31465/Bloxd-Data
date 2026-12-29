@@ -246,7 +246,6 @@
     "sendGiftInstead": "Invia invece un regalo",
     "superRank": "Super Rank",
     "logInToGetSuperRank": "Accedi per ottenere Super Rank",
-    "rotateScreen": "Ruota Schermo",
     "scrollScreen": "Scorri Schermo",
     "enterBloxd": "Entra in Bloxd",
     "customLobbies": "Lobby personalizzate",
@@ -1894,7 +1893,7 @@
     "maniacDescription": "Ottieni {{number}} secondo(i) di danno aumentato dopo le uccisioni",
     "bridgerDescription": "{{number}}% di probabilità di recuperare i blocchi posizionati",
     "arrowheadDescription": "{{number}}% di possibilità di recuperare immediatamente le frecce scoccate",
-    "leechDescription": "Guadagna {{number}} di salute dopo ogni uccision",
+    "leechDescription": "Guadagna {{healAmount}} di salute e {{maxHealth}} di salute massima dopo ogni uccisione",
     "resistanceDescription": "Guadagna {{number}} secondi di riduzione danno quando il gioco inizia",
     "rusherDescription": "Guadagna {{number}} secondi di velocità quando il gioco inizia",
     "luckyPickDescription": "{{number}}% di possibilità di ottenere un minerale extra quando minando",
@@ -1969,7 +1968,7 @@
   "plotsGame": {
     "addPlayerToPlot": "Aggiungi giocatore al grafico {{number}}",
     "addPlayerToPlotDescription": "Concedi a un giocatore l’accesso al tuo terreno",
-    "playerCanNowAccessPlot": "{{namw}} ora può accedere al tuo terreno",
+    "playerCanNowAccessPlot": "{{name}} ora può accedere al tuo terreno",
     "removePlayerFromPlot": "Rimuovi il giocatore dal tuo terreno {{number}}",
     "removePlayerFromPlotDescription": "Revoca l’accesso di un giocatore al tuo terreno",
     "playerCanNoLongerAccessPlot": "{{name}} non può più accedere al tuo terreno",
@@ -2063,7 +2062,7 @@
     "skills": "Competenze",
     "islandConfig": "Configurazione dell'isola",
     "playerIslands": "Isole dei giocatori",
-    "minSkill": "Raggiungi livello 10 Per sbloccare abilità",
+    "minSkill": "Raggiungi livello {{minSkillLevel}} per sbloccare abilità",
     "miningSkillName": "Super Estrazione",
     "miningSkillDescription": "Frange ter celerius et cape teria praemia",
     "duration": "Durata",
@@ -2822,5 +2821,16 @@
     "law": "legge",
     "personalInfo": "informazioni personali",
     "jailbreaking": "tentativi di aggirare le regole"
+  },
+  "nps": {
+    "toastTitle": "Come ti sembra Bloxd?",
+    "toastAction": "Diccelo",
+    "question": "Quanto è probabile che tu consigli Bloxd a un amico?",
+    "lowest": "0: poco probabile",
+    "highest": "10: molto probabile",
+    "thanks": "Grazie!",
+    "suggestions": "Hai suggerimenti? {{link}}",
+    "suggestionsLink": "Scrivili qui",
+    "done": "Fatto"
   }
 }

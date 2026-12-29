@@ -10,5 +10,31 @@
   "altActionable": true,
   "blockModel": "rocket_southeast_5",
   "drops": null,
-  "stackable": true
+  "stackable": true,
+  "meta": {
+    "rootName": "_Rocket Ship Southeast L5",
+    "rootId": 3127,
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
+  }
 }

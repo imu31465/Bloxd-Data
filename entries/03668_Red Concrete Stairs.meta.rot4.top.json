@@ -29,8 +29,28 @@
     "rootName": "Red Concrete Stairs",
     "rootId": 3661,
     "metaStr": "meta|rot4|top",
-    "rot": 4,
-    "halfblockPlacement": 1
+    "variant": {
+      "rot": 4,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 610
 }

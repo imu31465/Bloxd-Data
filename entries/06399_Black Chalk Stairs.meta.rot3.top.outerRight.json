@@ -39,9 +39,28 @@
     "rootName": "Black Chalk Stairs",
     "rootId": 3893,
     "metaStr": "meta|rot3|top|outerRight",
-    "rot": 3,
-    "halfblockPlacement": 1,
-    "stairsCorner": "outerRight"
+    "variant": {
+      "rot": 3,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "outerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 1175
 }

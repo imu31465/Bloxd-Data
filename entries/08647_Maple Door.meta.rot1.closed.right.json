@@ -12,8 +12,28 @@
     "rootName": "Maple Door",
     "rootId": 173,
     "metaStr": "meta|rot1|closed|right",
-    "rot": 1,
-    "open": false
+    "variant": {
+      "rot": 1,
+      "open": false,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "ib": [
     0,

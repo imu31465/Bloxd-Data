@@ -25,8 +25,28 @@
     "rootName": "Cherry Fence Gate",
     "rootId": 7783,
     "metaStr": "meta|rot2|closed",
-    "rot": 2,
-    "open": false
+    "variant": {
+      "rot": 2,
+      "open": false,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 904
 }

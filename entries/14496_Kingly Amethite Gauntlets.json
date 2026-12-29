@@ -12,5 +12,31 @@
   "heldItemScale": 1,
   "stackable": false,
   "armourReduction": 0.11,
-  "heldItemGlb": "kingly_amethite_gauntlets"
+  "heldItemGlb": "kingly_amethite_gauntlets",
+  "meta": {
+    "rootName": "Kingly Amethite Gauntlets",
+    "rootId": 14496,
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
+  }
 }

@@ -11,8 +11,28 @@
     "rootName": "Cherry Log",
     "rootId": 1222,
     "metaStr": "TreeBase|Cherry",
-    "treeBase": true,
-    "woodType": "Cherry"
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": true,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": "Cherry",
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 902
 }

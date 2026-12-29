@@ -29,9 +29,28 @@
     "rootName": "White Concrete Stairs",
     "rootId": 3653,
     "metaStr": "meta|rot2|bot|outerRight",
-    "rot": 2,
-    "halfblockPlacement": 0,
-    "stairsCorner": "outerRight"
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "outerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 611
 }

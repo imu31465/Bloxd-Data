@@ -18,7 +18,29 @@
   "meta": {
     "rootName": "Purple Glass",
     "rootId": 119,
-    "metaStr": "meta|conn|px_ny_nz"
+    "metaStr": "meta|conn|px_ny_nz",
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 634
 }

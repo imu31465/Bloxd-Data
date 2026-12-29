@@ -19,6 +19,27 @@
     "rootName": "Compass",
     "rootId": 13484,
     "metaStr": "meta|dir11",
-    "direction": 1
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": 1,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   }
 }

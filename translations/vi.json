@@ -323,7 +323,6 @@
     "sendGiftInstead": "Hoặc gửi một phần quà",
     "superRank": "Super Rank",
     "logInToGetSuperRank": "¡Đăng Nhập để nhận Super Rank!",
-    "rotateScreen": "Xoay Màn Hình",
     "scrollScreen": "Lướt Màn Hình",
     "enterBloxd": "Vào Bloxd",
     "customLobbies": "Lobby Tự Tạo",
@@ -2395,7 +2394,7 @@
     "maniacDescription": "Nhận {{number}} giây tăng sát thương sau khi mỗi lần hạ gục",
     "bridgerDescription": "{{number}}% cơ hội để hồi phục khối đã đặt",
     "arrowheadDescription": "{{number}}% cơ hội để ngay lặp tức phục hồi mũi tên đã được bắn",
-    "leechDescription": "Hút {{number}} máu mỗi lần hạ gục",
+    "leechDescription": "Hút {{healAmount}} máu và tăng {{maxHealth}} máu tối đa mỗi lần hạ gục",
     "resistanceDescription": "Nhận được {{number}} giây giảm sát thương khi trò chơi bắt đầu",
     "rusherDescription": "Nhận được {{number}} giây với tốc độ nhanh khi trò chơi bắt đầu",
     "luckyPickDescription": "{{number}}% cơ hội có thêm một quặng khi đào",
@@ -2581,7 +2580,7 @@
     "skills": "Các Kĩ Năng",
     "islandConfig": "Cài Đặt Đảo",
     "playerIslands": "Đảo Của Các Người Chơi",
-    "minSkill": "Đạt cấp độ 10 để mở khóa Kĩ Năng",
+    "minSkill": "Đạt cấp độ {{minSkillLevel}} để mở khóa Kĩ Năng",
     "miningSkillName": "Đào Đá Siêu Tốc",
     "miningSkillDescription": "Đào 3x nhanh hơn và nhận được 3x đồ",
     "duration": "Thời Gian",
@@ -2935,7 +2934,7 @@
     "spleefEliminatedPlayer": "Bạn đã loại bỏ người chơi {{player}}! Nhận được {{goldEarned}} vàng",
     "spleefEliminations": "Sổ người bạn loại bỏ",
     "spleefWins": "Số lần thắng",
-    "spleefGameStartCounter": "Trò chơi bắt đầu trong {{second}}",
+    "spleefGameStartCounter": "Trò chơi bắt đầu trong {{seconds}}",
     "townSquare": "Quảng Trường Thị Trấn",
     "arena": "Đấu Trường",
     "fastTravelDescription": "Đi tới {{location}}",
@@ -4426,5 +4425,16 @@
     "law": "pháp luật",
     "personalInfo": "thông tin cá nhân",
     "jailbreaking": "cố lách quy tắc"
+  },
+  "nps": {
+    "toastTitle": "Bạn thấy Bloxd thế nào?",
+    "toastAction": "Cho chúng tôi biết",
+    "question": "Khả năng bạn giới thiệu Bloxd cho một người bạn là bao nhiêu?",
+    "lowest": "0: ít khả năng",
+    "highest": "10: rất có khả năng",
+    "thanks": "Cảm ơn!",
+    "suggestions": "Bạn có góp ý gì không? {{link}}",
+    "suggestionsLink": "Gửi cho chúng tôi tại đây",
+    "done": "Xong"
   }
 }

@@ -284,7 +284,6 @@
     "sendGiftInstead": "Надіслати подарунок",
     "superRank": "Привілегія",
     "logInToGetSuperRank": "Увійдіть задля Привілегії",
-    "rotateScreen": "Перегорнути екран",
     "scrollScreen": "Гортання Екрану",
     "enterBloxd": "Зайти у гру",
     "customLobbies": "Користувацькі лобі",
@@ -458,7 +457,7 @@
     "disbandTribe": "Розпустити плем'я",
     "disbandTribeDescription": "Розпустити плем'я. Плем'я перестане існувати.",
     "tribeHasBeenDisbandedByPlayer": "Плем'я {{tribe}} було розформовано {{player}}",
-    "tribeHasBeenDisbanded": "Плем'я {{плем'я}} було розпущено"
+    "tribeHasBeenDisbanded": "Плем'я {{tribe}} було розпущено"
   },
   "item": {
     "woodPickaxe": "Дерев'яна кирка",
@@ -2139,7 +2138,7 @@
     "maniacDescription": "Дістань {{number}} секунд збільшеного нанесення пошкоджень після вбивста",
     "bridgerDescription": "{{number}}% шанс відновитися побудований блок",
     "arrowheadDescription": "{{number}}% щанс моментально повернути вистрілену стрілу",
-    "leechDescription": "Дістань {{number}} здоров'я після вбивства",
+    "leechDescription": "Дістань {{healAmount}} здоров'я та {{maxHealth}} максимального здоров'я після вбивства",
     "resistanceDescription": "Дістань  {{number}} секунд захисту коли гра починаєтся ",
     "rusherDescription": "Дістань {{number}} секунди швидкість коли гра починається",
     "luckyPickDescription": "{{number}}% шанс отримати додаткову руду під час видобутку",
@@ -2322,7 +2321,7 @@
     "skills": "Скіли",
     "islandConfig": "Налаштування острову",
     "playerIslands": "Острови гравців",
-    "minSkill": "Дійди до 10 рівня щоб відкрити скіл",
+    "minSkill": "Дійди до {{minSkillLevel}} рівня щоб відкрити скіл",
     "miningSkillName": "Супер добування",
     "miningSkillDescription": "Ламай в 3 раза швидше та діставай в 3 раза більше речей",
     "duration": "Час дійсності",
@@ -2647,7 +2646,7 @@
     "artilleryBeaconDescription": "Постав для запиту артилерійського удару!",
     "winMessage": "{{team}} КОМАНДА ВИГРАЛА!",
     "goldOnWinMessage": "ТИ ОТРИМАВ {{gold}} ЗОЛОТА!!!",
-    "goldOnFinalKillMessage": "+{{gold}} золота за те що ви вбили {{playName}}",
+    "goldOnFinalKillMessage": "+{{gold}} золота за те що ви вбили {{playerName}}",
     "cowardsCurseMessage": "Повертайся до бою або загини, боягуз...",
     "raftersSeaSicknessMessage": "Вийти на сушу або втопитися!",
     "spawnsLeft": "Залишилося {{spawnCount}} точок появлення",
@@ -2727,7 +2726,7 @@
     "killDetectiveAsMurderer": "Ви вбили детектива! +{{goldEarned}} золота!",
     "saidGG": "Ви сказали gg! +{{goldEarned}} золота",
     "murdererGettingWeapon": "Вбивця отримає свою зброю за",
-    "youNeedMoonstone": "Вам потрібно {{amout}} {{moonstone}} щоб зробити це!",
+    "youNeedMoonstone": "Вам потрібно {{amount}} {{moonstone}} щоб зробити це!",
     "dailyQuestComplete": "Ти виконав сьогоднішнє завдання \"{{questName}}\"!",
     "weeklyQuestComplete": "Ти виконав завдання на тиждень \"{{questName}}\"!",
     "givingGun": "Ви отримаєте пістолет за {{seconds}} секунд!",
@@ -2779,7 +2778,7 @@
     "dropped": "Випав",
     "alive": "Живий",
     "mapChanged": "Карту змінено на {{mapName}}",
-    "pickUpToObtainGun": "Отримай {{matAmout}} {{mat}} щоб отримати пістолет",
+    "pickUpToObtainGun": "Отримай {{matAmount}} {{mat}} щоб отримати пістолет",
     "playersCaps": "ГРАВЦІ",
     "murdererCaps": "ВБИВЦЯ",
     "poisonedWater": "Вода є отруєнна! Ти будеш пошкоджений",
@@ -3418,5 +3417,16 @@
     "law": "закон",
     "personalInfo": "особисті дані",
     "jailbreaking": "спроба обійти правила"
+  },
+  "nps": {
+    "toastTitle": "Як тобі Bloxd?",
+    "toastAction": "Розповісти",
+    "question": "Наскільки ймовірно, що ти порекомендуєш Bloxd другу?",
+    "lowest": "0: малоймовірно",
+    "highest": "10: дуже ймовірно",
+    "thanks": "Дякуємо!",
+    "suggestions": "Маєш пропозиції? {{link}}",
+    "suggestionsLink": "Напиши нам тут",
+    "done": "Готово"
   }
 }

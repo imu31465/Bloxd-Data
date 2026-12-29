@@ -126,7 +126,7 @@
     "enterNewBinding": "नई बाइंडिंग दर्ज करें",
     "keyIsReserved": "आपके द्वारा दर्ज की गई कुंजी आरक्षित है",
     "clickToEnterNewBinding": "नया बाइंडिंग दर्ज करने के लिए क्लिक करें",
-    "hotBarSlotNumber": "हॉटबार स्लॉट {{संख्या}}",
+    "hotBarSlotNumber": "हॉटबार स्लॉट {{number}}",
     "openEmoteWheel": "इमोट व्हील खोलें"
   },
   "homePage": {
@@ -1144,7 +1144,7 @@
     "maniacDescription": "हत्या के बाद {{number}} सेकंड(s) की बढ़ी हुई क्षति प्राप्त करें",
     "bridgerDescription": "{{number}}% स्थान ब्लॉकों को पुनः प्राप्त करने की संभावना",
     "arrowheadDescription": "चलाए गए तीरों को तुरंत ठीक करने की {{number}}% संभावना",
-    "leechDescription": "प्रत्येक हत्या के बाद {{number}} स्वास्थ्य प्राप्त करें",
+    "leechDescription": "प्रत्येक हत्या के बाद {{healAmount}} स्वास्थ्य और {{maxHealth}} अधिकतम स्वास्थ्य प्राप्त करें",
     "resistanceDescription": "खेल शुरू होने पर {{number}} सेकंड की डेमेज रिडक्टशन प्राप्त करें",
     "rusherDescription": "खेल शुरू होने पर {{number}} सेकंड की गति प्राप्त करें",
     "luckyPickDescription": "खनन करते समय अतिरिक्त अयस्क मिलने की {{number}}% संभावना",
@@ -1158,7 +1158,7 @@
     "compassMessage": "सभी जीवित लोगों को कम्पास दिया गया।",
     "selectPerkMessage": "आपने {{name}} विशेषाधिकार का चयन किया है!",
     "cantSelectPerkMessage": "आप खेल के दौरान भत्ते नहीं बदल सकते!",
-    "goldForKill": "{{नाम}} को मारने के लिए +{{संख्या}} सोना",
+    "goldForKill": "{{name}} को मारने के लिए +{{number}} सोना",
     "killedText": "आपको {{name}} ने मार दिया :(",
     "chestsReplenished": "चेस्ट फिर से भर दिए गए हैं।",
     "compassDisplayName": "निकटतम जीवित खिलाड़ी",
@@ -1291,7 +1291,7 @@
     "locked": "बंद",
     "skills": "कलाकारी",
     "playerIslands": "खिलाडियों के द्वीप",
-    "minSkill": "आपका इस कौशल को इस्तेमाल करने के लिए दशवे स्तर उप होना आवश्यक है",
+    "minSkill": "आपका इस कौशल को इस्तेमाल करने के लिए स्तर {{minSkillLevel}} पर होना आवश्यक है",
     "duration": " ",
     "rightClickToActivate": "सक्रिय करने के लिए राइट-क्लिक करें",
     "renameIsland": "द्वीप का नाम बदलिए",
@@ -1519,5 +1519,16 @@
     "law": "कानून",
     "personalInfo": "निजी जानकारी",
     "jailbreaking": "नियमों से बचने की कोशिश"
+  },
+  "nps": {
+    "toastTitle": "आपको Bloxd कैसा लग रहा है?",
+    "toastAction": "हमें बताएँ",
+    "question": "इसकी कितनी संभावना है कि आप किसी दोस्त को Bloxd खेलने की सलाह देंगे?",
+    "lowest": "0: कम संभावना",
+    "highest": "10: बहुत ज़्यादा संभावना",
+    "thanks": "धन्यवाद!",
+    "suggestions": "कोई सुझाव है? {{link}}",
+    "suggestionsLink": "हमें यहाँ बताएँ",
+    "done": "हो गया"
   }
 }

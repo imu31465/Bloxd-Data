@@ -35,9 +35,28 @@
     "rootName": "Granite Stairs",
     "rootId": 3517,
     "metaStr": "meta|rot1|top|innerRight",
-    "rot": 1,
-    "halfblockPlacement": 1,
-    "stairsCorner": "innerRight"
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "innerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 550
 }

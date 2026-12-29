@@ -26,8 +26,28 @@
     "rootName": "Bookshelf",
     "rootId": 1056,
     "metaStr": "meta|rot2|books2",
-    "rot": 2,
-    "books": 2
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": 2,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": [
     887,

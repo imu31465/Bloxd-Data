@@ -15,5 +15,31 @@
   "type": "Item",
   "weight": 1,
   "heldItemScale": 1,
-  "stackable": true
+  "stackable": true,
+  "meta": {
+    "rootName": "Black Balloon",
+    "rootId": 13701,
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
+  }
 }

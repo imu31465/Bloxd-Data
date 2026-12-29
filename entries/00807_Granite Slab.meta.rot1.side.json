@@ -35,8 +35,28 @@
     "rootName": "Granite Slab",
     "rootId": 805,
     "metaStr": "meta|rot1|side",
-    "rot": 1,
-    "halfblockPlacement": 2
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": 2,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": [
     823,

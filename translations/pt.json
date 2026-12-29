@@ -1322,7 +1322,7 @@
     "maniacDescription": "Ganha {{number}} segundo(s) de bónus de dano depois de matar um jogador",
     "bridgerDescription": "Probabilidade de {{number}}% de recuperar blocos colocados anteriormente",
     "arrowheadDescription": "Probabilidade de {{number}}% de recuperar imediatamente flechas disparadas",
-    "leechDescription": "Ganha {{number}} de vida depois de matar um jogador",
+    "leechDescription": "Ganha {{healAmount}} de vida e {{maxHealth}} de vida máxima depois de matar um jogador",
     "resistanceDescription": "Ganha {{number}} segundos de redução de dano quando o jogo começa",
     "rusherDescription": "Ganha {{number}} segundos de bónus de velocidade quando o jogo começa",
     "luckyPickDescription": "Probabilidade de {{number}}% de obter um minério extra ao quebrar um minério",
@@ -1490,7 +1490,7 @@
     "skills": "Habilidades",
     "islandConfig": "Configuração da Ilha",
     "playerIslands": "Ilhas dos Jogadores",
-    "minSkill": "Chega ao nível 10 para desbloquar a Habilidade",
+    "minSkill": "Chega ao nível {{minSkillLevel}} para desbloquear a Habilidade",
     "miningSkillName": "Super Mineração",
     "miningSkillDescription": "Quebra 3x mais rápido e recebe 3x mais blocos",
     "duration": "Duração",
@@ -1872,7 +1872,7 @@
     "playersCaps": "JOGADORES",
     "murdererCaps": "ASSASSINO",
     "poisonedWater": "A água está envenenada! Provoca dano aos jogadores",
-    "enteredRing": "Entraste num anel! +{{ammount}} de {{matName}}",
+    "enteredRing": "Entraste num anel! +{{amount}} de {{matName}}",
     "dinoReveal": "O dinossauro está satisfeito e revela o nome do detetive: {{playerName}}",
     "dinoRevealDead": "O dinossauro está satisfeito e revela que o detetive está morto.",
     "dinoRevealMurderer": "O dinossauro está satisfeito e revela o assassino: {{playerName}}",
@@ -2052,5 +2052,16 @@
     "law": "lei",
     "personalInfo": "informações pessoais",
     "jailbreaking": "tentar contornar as regras"
+  },
+  "nps": {
+    "toastTitle": "O que estás a achar do Bloxd?",
+    "toastAction": "Diz-nos",
+    "question": "Qual é a probabilidade de recomendares o Bloxd a um amigo?",
+    "lowest": "0: pouco provável",
+    "highest": "10: muito provável",
+    "thanks": "Obrigado!",
+    "suggestions": "Tens sugestões? {{link}}",
+    "suggestionsLink": "Escreve-as aqui",
+    "done": "Concluído"
   }
 }

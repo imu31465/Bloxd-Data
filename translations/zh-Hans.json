@@ -334,7 +334,6 @@
     "sendGiftInstead": "作为礼物赠送",
     "superRank": "超级账号",
     "logInToGetSuperRank": "登录以购买超级账号",
-    "rotateScreen": "旋转屏幕",
     "scrollScreen": "滑动屏幕",
     "enterBloxd": "进入Bloxd",
     "customLobbies": "自定义房间",
@@ -2580,7 +2579,7 @@
     "maniacDescription": "击杀后伤害增加 {{number}} 秒",
     "bridgerDescription": "{{number}}% 几率恢复已放置的方块",
     "arrowheadDescription": "{{number}}% 有机会立即恢复发射的箭",
-    "leechDescription": "每次击杀后获得 {{number}} 生命值",
+    "leechDescription": "每次击杀后获得 {{healAmount}} 生命值和 {{maxHealth}} 最大生命值",
     "resistanceDescription": "游戏开始时获得 {{number}} 秒伤害减免",
     "rusherDescription": "游戏开始时速度提高 {{number}} 秒",
     "luckyPickDescription": "采矿时获得额外矿石的几率为 {{number}}%",
@@ -2766,7 +2765,7 @@
     "skills": "技能",
     "islandConfig": "岛屿设置",
     "playerIslands": "玩家岛屿",
-    "minSkill": "达到10级以解锁技能",
+    "minSkill": "达到{{minSkillLevel}}级以解锁技能",
     "miningSkillName": "超级采矿",
     "miningSkillDescription": "采矿速度×3，掉落物×3",
     "duration": "冷却",
@@ -4891,7 +4890,7 @@
     "questFishingSecondDescription": "再给我带 8 条小麦鱼来，伙计。稳住你的钓线。更坚固的钓竿在等着。",
     "questFishingSecondDelivery": "再给 Blubberbeard 带 8 条小麦鱼",
     "questFishingCompleted": "谢谢你，伙计。钓得不错。这根坚固钓竿归你了。愿它带给你许多好渔获。",
-    "subquestReady": "返回你的大师处",
+    "subquestReady": "返回 {{npc}} 处",
     "subquestLocked": "完成上一步",
     "subquestSkipped": "已跳过",
     "subquestCompletedPrefix": "步骤完成：",
@@ -4955,7 +4954,7 @@
     "bankItem_withdrawHalf": "取出一半",
     "bankItemDesc_withdrawHalf": "取出一半的银行存款。",
     "bankItem_withdrawCustom": "取出一个数值",
-    "skillLevelUp": "升级辣！{{from}} → {{to}}"
+    "skillLevelUp": "升到 {{to}} 级辣！"
   },
   "aiHelperRefusal": {
     "questionFlagged": "我无法帮你处理这个请求，因为它因以下原因被标记：{{categories}}。",
@@ -4976,5 +4975,16 @@
     "law": "法律",
     "personalInfo": "个人信息",
     "jailbreaking": "试图绕过规则"
+  },
+  "nps": {
+    "toastTitle": "你觉得 Bloxd 怎么样？",
+    "toastAction": "告诉我们",
+    "question": "你有多大可能向朋友推荐 Bloxd？",
+    "lowest": "0：不太可能",
+    "highest": "10：非常可能",
+    "thanks": "谢谢！",
+    "suggestions": "有建议吗？{{link}}",
+    "suggestionsLink": "在这里告诉我们",
+    "done": "完成"
   }
 }

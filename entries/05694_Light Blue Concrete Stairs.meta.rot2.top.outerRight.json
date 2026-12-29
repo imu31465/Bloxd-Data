@@ -29,9 +29,28 @@
     "rootName": "Light Blue Concrete Stairs",
     "rootId": 3717,
     "metaStr": "meta|rot2|top|outerRight",
-    "rot": 2,
-    "halfblockPlacement": 1,
-    "stairsCorner": "outerRight"
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "outerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 604
 }

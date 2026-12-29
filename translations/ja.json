@@ -335,7 +335,6 @@
     "sendGiftInstead": "もしくはプレゼントする",
     "superRank": "スーパーランク",
     "logInToGetSuperRank": "ログインしてスーパーランクを購入！",
-    "rotateScreen": "画面を回転",
     "scrollScreen": "画面をスクロール",
     "enterBloxd": "Bloxdを開始",
     "customLobbies": "カスタムロビー",
@@ -2625,7 +2624,7 @@
     "maniacDescription": "キルした直後に力の効果が{{number}}秒間付与される。",
     "bridgerDescription": "{{number}}%の確率で設置した分のブロックが補充される。",
     "arrowheadDescription": "{{number}}%の確率で撃った分の矢が補充される。",
-    "leechDescription": "キルした直後に体力が{{number}}回復する。",
+    "leechDescription": "キルした直後に体力が{{healAmount}}回復し、最大体力が{{maxHealth}}増加する。",
     "resistanceDescription": "ゲーム開始時に耐性の効果が{{number}}秒間付与される。",
     "rusherDescription": "ゲーム開始時に俊敏の効果が{{number}}秒間付与される。",
     "luckyPickDescription": "鉱石を採掘した時に{{number}}%の確率で追加の鉱石を入手できる。",
@@ -3966,7 +3965,7 @@
     "doublePoopTitle": "うんち2倍",
     "doublePoopDescription": "通常のドロップが2倍になります。",
     "specialDropsTitle": "特別なドロップ",
-    "specialDropsDescription": "餌を与えると {{foodName}} をドロップします。",
+    "specialDropsDescription": "餌を与えるとドロップします。",
     "thornsTitle": "とげ",
     "thornsDescription": "攻撃を受けると反動ダメージを与えます。",
     "rainbowWoolTitle": "レインボーウール",
@@ -5069,5 +5068,20 @@
     "law": "法律",
     "personalInfo": "個人情報",
     "jailbreaking": "ルールの回避"
+  },
+  "nps": {
+    "toastTitle": "Bloxdはどうですか？",
+    "toastAction": "答える",
+    "question": "Bloxdを友達にすすめる可能性はどのくらいですか？",
+    "lowest": "0: 低い",
+    "highest": "10: とても高い",
+    "thanks": "ありがとう！",
+    "suggestions": "ご意見・ご要望はありますか？{{link}}",
+    "suggestionsLink": "こちらから送ってください",
+    "done": "完了"
+  },
+  "storeDiscount": {
+    "percentOff": "{{percent}}%オフ",
+    "unavailable": "この割引は利用できないため、通常価格になります。"
   }
 }

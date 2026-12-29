@@ -25,7 +25,28 @@
     "rootName": "Noticeboard",
     "rootId": 7522,
     "metaStr": "meta|rot1|u",
-    "rot": 1
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "ib": [
     0,

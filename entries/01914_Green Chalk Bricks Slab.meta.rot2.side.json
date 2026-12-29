@@ -45,8 +45,28 @@
     "rootName": "Green Chalk Bricks Slab",
     "rootId": 1911,
     "metaStr": "meta|rot2|side",
-    "rot": 2,
-    "halfblockPlacement": 2
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": 2,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": [
     1202,

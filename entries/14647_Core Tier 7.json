@@ -15,5 +15,31 @@
   "weight": 1,
   "heldItemScale": 1,
   "stackable": true,
-  "showInCreativeInven": false
+  "showInCreativeInven": false,
+  "meta": {
+    "rootName": "Core Tier 7",
+    "rootId": 14647,
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
+  }
 }

@@ -11,7 +11,8 @@
     "text": "Make tasty potions!"
   },
   "ttb": 1200,
-  "harvestType": "wood",
+  "harvestType": "rock",
+  "harvestLevel": 0,
   "model": "rotatable",
   "modelScale": 8,
   "blockModel": "Potion Table",
@@ -31,6 +32,27 @@
     "rootName": "Potion Table",
     "rootId": 1008,
     "metaStr": "meta|rot2",
-    "rot": 2
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   }
 }

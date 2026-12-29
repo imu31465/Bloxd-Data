@@ -39,7 +39,28 @@
     "rootName": "Orange One Way Glass",
     "rootId": 11267,
     "metaStr": "meta|rot4|conn|pz",
-    "rot": 4
+    "variant": {
+      "rot": 4,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": [
     632,

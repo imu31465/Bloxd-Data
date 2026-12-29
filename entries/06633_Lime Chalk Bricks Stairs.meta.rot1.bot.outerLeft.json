@@ -39,9 +39,28 @@
     "rootName": "Lime Chalk Bricks Stairs",
     "rootId": 3957,
     "metaStr": "meta|rot1|bot|outerLeft",
-    "rot": 1,
-    "halfblockPlacement": 0,
-    "stairsCorner": "outerLeft"
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "outerLeft",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 1183
 }

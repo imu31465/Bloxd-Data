@@ -34,8 +34,28 @@
     "rootName": "Lantern",
     "rootId": 3263,
     "metaStr": "meta|rot1|bot",
-    "rot": 1,
-    "halfblockPlacement": 0
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "ib": [
     0.125,

@@ -45,9 +45,28 @@
     "rootName": "Light Gray Chalk Stairs",
     "rootId": 3837,
     "metaStr": "meta|rot3|top|innerRight",
-    "rot": 3,
-    "halfblockPlacement": 1,
-    "stairsCorner": "innerRight"
+    "variant": {
+      "rot": 3,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "innerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 1168
 }

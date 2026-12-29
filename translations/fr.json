@@ -302,7 +302,6 @@
     "sendGiftInstead": "Envoie un cadeau à la place",
     "superRank": "Super Rang",
     "logInToGetSuperRank": "Connectez-vous pour obtenir Super Rang",
-    "rotateScreen": "Tournez votre écran",
     "scrollScreen": "Faites glisser votre écran vers le le haut",
     "enterBloxd": "Rejoindre Bloxd",
     "customLobbies": "Lobbies personnalisés",
@@ -1632,7 +1631,7 @@
     "arrowOfAuraXp": "Flèche d’aura XP ",
     "chalk": "Craie",
     "chalkDescription": "Un bloc décoratif trouvé sur les lits de rivière",
-    "colouredChalk": "{{couleur}} Craie",
+    "colouredChalk": "{{colour}} Craie",
     "colouredChalkDescription": "Un bloc décoratif de {{colour}} pastel",
     "colouredChalkBricks": "Briques de Craie {{colour}}",
     "colouredChalkBricksDescription": "Un bloc décoratif de {{colour}} pastel",
@@ -2266,7 +2265,7 @@
     "maniacDescription": "Gagne {{number}} seconde(s) de Force après chaque kill",
     "bridgerDescription": "{{number}}% de chance de récupérer les blocs posés",
     "arrowheadDescription": "{{number}}% de chance de récupérer immédiatement les flèches tirées",
-    "leechDescription": "Gagnez {{number}} points de santé après chaque élimination",
+    "leechDescription": "Gagnez {{healAmount}} points de santé et {{maxHealth}} de santé maximale après chaque élimination",
     "resistanceDescription": "Obtenez {{number}} secondes de réduction des dégâts lorsque le jeu commence",
     "rusherDescription": "Obtenez {{number}} secondes de vitesse lorsque le jeu commence",
     "luckyPickDescription": "{{number}}% de chance d'obtenir un minerai supplémentaire lors de l'exploitation minière",
@@ -2452,7 +2451,7 @@
     "skills": "Talents",
     "islandConfig": "Configuration de l'île",
     "playerIslands": "Îles des Joueurs",
-    "minSkill": "Atteins le niveau 10 pour débloquer cette compétence",
+    "minSkill": "Atteins le niveau {{minSkillLevel}} pour débloquer cette compétence",
     "miningSkillName": "Super Minage",
     "miningSkillDescription": "Casse 3x plus vite et obtient 3x les objets",
     "duration": "Durée",
@@ -4127,5 +4126,16 @@
     "law": "droit",
     "personalInfo": "informations personnelles",
     "jailbreaking": "tentative de contourner les règles"
+  },
+  "nps": {
+    "toastTitle": "Que pensez-vous de Bloxd ?",
+    "toastAction": "Dites-le-nous",
+    "question": "Quelle est la probabilité que vous recommandiez Bloxd à un ami ?",
+    "lowest": "0 : peu probable",
+    "highest": "10 : très probable",
+    "thanks": "Merci !",
+    "suggestions": "Des suggestions ? {{link}}",
+    "suggestionsLink": "Envoyez-les-nous ici",
+    "done": "Terminé"
   }
 }

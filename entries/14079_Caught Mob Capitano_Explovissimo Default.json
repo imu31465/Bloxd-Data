@@ -10,6 +10,27 @@
   "meta": {
     "rootName": "Caught Mob Capitano_Explovissimo Default",
     "rootId": 14079,
-    "caughtMobType": "Capitano Explovissimo"
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": "Capitano Explovissimo"
+    }
   }
 }

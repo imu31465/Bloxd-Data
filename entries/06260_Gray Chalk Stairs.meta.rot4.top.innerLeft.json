@@ -45,9 +45,28 @@
     "rootName": "Gray Chalk Stairs",
     "rootId": 3861,
     "metaStr": "meta|rot4|top|innerLeft",
-    "rot": 4,
-    "halfblockPlacement": 1,
-    "stairsCorner": "innerLeft"
+    "variant": {
+      "rot": 4,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "innerLeft",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 1171
 }

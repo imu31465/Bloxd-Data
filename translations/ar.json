@@ -1305,10 +1305,10 @@
     "inferno": "جحيم",
     "greenThumb": "بستاني ماهر",
     "greenThumbDescription": "زراعة البذور والشتلات بسرعة",
-    "maniacDescription": "اكتساب {{number}} ثانية (s} من زيادة الضرر بعد القتل",
+    "maniacDescription": "اكتساب {{number}} ثانية من زيادة الضرر بعد القتل",
     "bridgerDescription": "{{number}}% فرصة استعادة البلوكات الموضوعة",
     "arrowheadDescription": "{{number}}% فرصة استعادة السهام المطلقة فورا",
-    "leechDescription": "اكتساب {{number}} الصحة بعد كل عملية قتل",
+    "leechDescription": "اكتساب {{healAmount}} من الصحة و{{maxHealth}} من الصحة القصوى بعد كل عملية قتل",
     "resistanceDescription": "اكتساب {{number}} ثوانٍ من تقليل الضرر عند بدء اللعبة",
     "rusherDescription": "اكتساب {{number}} ثوانٍ من السرعة عند بدء اللعبة",
     "luckyPickDescription": "{{number}}% فرصة الحصول على خام إضافي عند التنقيب",
@@ -1473,7 +1473,7 @@
     "skills": "المهارات",
     "islandConfig": "تهيئة الجزيرة",
     "playerIslands": "جزر اللاعبين",
-    "minSkill": "الوصول إلى المستوى 10 لفتح المهارة",
+    "minSkill": "الوصول إلى المستوى {{minSkillLevel}} لفتح المهارة",
     "miningSkillName": "التنقيب الفائق",
     "miningSkillDescription": "كسر اسرع 3 مرات و احصل على 3 اضعاف دروب",
     "duration": "المدّة",
@@ -2022,5 +2022,16 @@
     "law": "القانون",
     "personalInfo": "معلومات شخصية",
     "jailbreaking": "محاولة التحايل على القواعد"
+  },
+  "nps": {
+    "toastTitle": "ما رأيك في Bloxd؟",
+    "toastAction": "أخبرنا",
+    "question": "ما مدى احتمال أن توصي صديقًا بلعبة Bloxd؟",
+    "lowest": "0: غير محتمل",
+    "highest": "10: محتمل جدًا",
+    "thanks": "شكرًا!",
+    "suggestions": "هل لديك اقتراحات؟ {{link}}",
+    "suggestionsLink": "اكتبها لنا هنا",
+    "done": "تم"
   }
 }

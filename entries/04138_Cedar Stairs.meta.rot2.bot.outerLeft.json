@@ -29,9 +29,28 @@
     "rootName": "Cedar Stairs",
     "rootId": 3333,
     "metaStr": "meta|rot2|bot|outerLeft",
-    "rot": 2,
-    "halfblockPlacement": 0,
-    "stairsCorner": "outerLeft"
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "outerLeft",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 536
 }

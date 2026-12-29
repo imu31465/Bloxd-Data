@@ -268,7 +268,6 @@
     "sendGiftInstead": "Вместо этого отправь подарок",
     "superRank": "\nСупер ранг",
     "logInToGetSuperRank": "Войдите, чтобы получить Супер Ранг",
-    "rotateScreen": "Повернуть экран",
     "scrollScreen": "Прокрутить экран",
     "enterBloxd": "входить в Bloxd",
     "customLobbies": "Кастомные Лобби",
@@ -437,9 +436,9 @@
     "tribeProtector": "Защитник племени",
     "protectYourTribe": "Защити свое племя!",
     "disbandTribe": "Расформировать племя",
-    "disbandTribeDescription": "Племя {{tribe}} расформировано.",
-    "tribeHasBeenDisbandedByPlayer": "Распустить племя. Племя перестанет существовать.",
-    "tribeHasBeenDisbanded": "Племя {{tribe}} было расформировано пользователем {{player}}."
+    "disbandTribeDescription": "Распустить племя. Племя перестанет существовать.",
+    "tribeHasBeenDisbandedByPlayer": "Племя {{tribe}} было расформировано пользователем {{player}}.",
+    "tribeHasBeenDisbanded": "Племя {{tribe}} расформировано."
   },
   "item": {
     "woodPickaxe": "Деревянная кирка",
@@ -2075,7 +2074,7 @@
     "maniacDescription": "Получи {{number}} убийств в секунду от увеличенного урона после убийств",
     "bridgerDescription": "{{number}}% шанс на восстановление поставленных блоков",
     "arrowheadDescription": "{{number}}% шанс сразу вернуть горящие стрелы",
-    "leechDescription": "получите {{number}} здоровья после каждого убийства",
+    "leechDescription": "получите {{healAmount}} здоровья и {{maxHealth}} максимального здоровья после каждого убийства",
     "resistanceDescription": "Получите {{number}} секунд уменьшения урона когда игра начинается",
     "rusherDescription": "Получите {{number}} секунд ускорения в начале игры",
     "luckyPickDescription": "{{number}}% шанс получения дополнительной руды при добыче",
@@ -2258,7 +2257,7 @@
     "skills": "Навыки",
     "islandConfig": "Конфигурация острова",
     "playerIslands": "Острова игроков",
-    "minSkill": "Достигните 10-го уровня, чтобы разблокировать навык.",
+    "minSkill": "Достигните {{minSkillLevel}}-го уровня, чтобы разблокировать навык.",
     "miningSkillName": "Супер Майнинг",
     "miningSkillDescription": "Разбейте в 3 раза быстрее и получите в 3 раза больше дропов",
     "duration": "Продолжительность",
@@ -2354,7 +2353,7 @@
     "flowerPackDescription": "Дает два случайных набора из трех цветов.",
     "woolPackDescription": "Дает два случайных набора из пяти блоков шерсти.",
     "arenaWelcomeMesage": "Добро пожаловать на Арену! Сражайтесь с другими игроками здесь",
-    "arenaRewardMessage": "Устранен {{opoption}}! У вас есть исключения: {{eliminationCount}}. Получено {{goldReward}} золота.",
+    "arenaRewardMessage": "Устранен {{opponent}}! Устранений: {{eliminationCount}}. Получено {{goldReward}} золота.",
     "demolitionWelcomeMessage": "Добро пожаловать в снос! Помогите уничтожить блоки и заработать деньги. У вас есть усилитель, позволяющий прыгать больше, попробуйте!",
     "demolitionPowerBoost": "ПОВЫШЕНИЕ МОЩНОСТИ!",
     "rewardMessage": "Отличная работа, заработано {{goldEarned}} золота!",
@@ -2553,7 +2552,7 @@
     "playersLeft": "Игроков осталось: {{playerCount}}",
     "playerLeft": "{{playerCount}} Игрок слева",
     "cowardCannotHealMessage": "Трус не может исцелить...",
-    "compassDisplayNameNearestPlayer": "Ближайший игрок — {{targetName}}",
+    "compassDisplayNameNearestPlayer": "Ближайший игрок — {{targetName}} ({{targetTeam}})",
     "compassDisplayNameNearestSpawn": "Ближайший спавн ({{targetTeam}})",
     "defeat": "Поражение!",
     "victory": "Победа!",
@@ -2913,7 +2912,7 @@
     "listedOptions": "Опции Отображения Мира",
     "mapType": "Тип Карты",
     "selectWorldSchematic": "Выберите схематику, которая будет использована при создании вашего Мира.",
-    "selectCustomLobbySchematics": "Выберите до {{schematiclimit}} схематик. они будут использованы вместо карт по умолчанию.",
+    "selectCustomLobbySchematics": "Выберите до {{schematicLimit}} схематик. они будут использованы вместо карт по умолчанию.",
     "addToFavourites": "Добавить кастомное лобби в понравившиеся",
     "removeFromFavourites": "Убирает кастомное лобби из любимых"
   },
@@ -3210,5 +3209,16 @@
     "law": "закон",
     "personalInfo": "личные данные",
     "jailbreaking": "попытка обойти правила"
+  },
+  "nps": {
+    "toastTitle": "Как тебе Bloxd?",
+    "toastAction": "Рассказать",
+    "question": "Насколько вероятно, что ты порекомендуешь Bloxd другу?",
+    "lowest": "0: маловероятно",
+    "highest": "10: очень вероятно",
+    "thanks": "Спасибо!",
+    "suggestions": "Есть предложения? {{link}}",
+    "suggestionsLink": "Напиши нам здесь",
+    "done": "Готово"
   }
 }

@@ -35,9 +35,28 @@
     "rootName": "Green Concrete Stairs",
     "rootId": 3725,
     "metaStr": "meta|rot1|bot|innerRight",
-    "rot": 1,
-    "halfblockPlacement": 0,
-    "stairsCorner": "innerRight"
+    "variant": {
+      "rot": 1,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": "innerRight",
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 612
 }

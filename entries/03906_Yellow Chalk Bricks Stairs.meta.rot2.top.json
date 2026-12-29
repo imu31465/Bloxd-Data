@@ -39,8 +39,28 @@
     "rootName": "Yellow Chalk Bricks Stairs",
     "rootId": 3901,
     "metaStr": "meta|rot2|top",
-    "rot": 2,
-    "halfblockPlacement": 1
+    "variant": {
+      "rot": 2,
+      "open": null,
+      "halfblockPlacement": 1,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 1176
 }

@@ -18,5 +18,31 @@
   "stackable": false,
   "harvests": "rock",
   "multiplier": 3.5,
-  "level": 2
+  "level": 2,
+  "meta": {
+    "rootName": "Stone Pickaxe",
+    "rootId": 13188,
+    "variant": {
+      "rot": null,
+      "open": null,
+      "halfblockPlacement": null,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
+  }
 }

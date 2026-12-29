@@ -29,8 +29,28 @@
     "rootName": "Marked Sandstone Stairs",
     "rootId": 3573,
     "metaStr": "meta|rot3|bot",
-    "rot": 3,
-    "halfblockPlacement": 0
+    "variant": {
+      "rot": 3,
+      "open": null,
+      "halfblockPlacement": 0,
+      "Bh": null,
+      "treeBase": null,
+      "treeCanopy": null,
+      "books": null,
+      "freshlyGrown": null,
+      "roots": null,
+      "lava": null,
+      "top": null,
+      "grassRoots": null,
+      "breaking": null,
+      "flashing": null,
+      "stairsCorner": null,
+      "charging": null,
+      "direction": null,
+      "requiresAmmo": null,
+      "woodType": null,
+      "caughtMobType": null
+    }
   },
   "atlasIdx": 773
 }
