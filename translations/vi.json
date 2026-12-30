@@ -2400,7 +2400,7 @@
     "luckyPickDescription": "{{number}}% cơ hội có thêm một quặng khi đào",
     "bakerDescription": "{{number}}% cơ hội có được bánh mì sau mỗi lần hạ gục",
     "robberyDescription": "{{number}}% cơ hội khiến người chơi đánh rơi vật đang cầm khi bạn đánh họ bằng tay",
-    "frostDescription": "{{number}}% cơ hội làm chậm người chơi khi bạn bắn mũi tên vào họ",
+    "frostDescription": "Làm chậm người chơi trong {{number}} giây khi bạn bắn mũi tên vào họ",
     "infernoDescription": "{{number}}% cơ hội rớt quả cầu lửa sau mỗi lần hạ gục",
     "winMessage": "BẠN THẮNG!!! +20 VÀNG!!",
     "otherPlayerWinMessage": "{{name}} THẮNG!!!",

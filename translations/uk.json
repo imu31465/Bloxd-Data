@@ -91,7 +91,10 @@
     "event": "Подія",
     "hasEnded": "завершено",
     "reward": "нагорода!",
+    "report": "Скарга",
     "cosmeticShop": "Косметичний магазин",
+    "view": "Перегляд",
+    "back": "Назад",
     "cosmeticPackSuperRankPromo": "Обмежений час: придбайте будь-який набір і отримайте 30 днів Привілегії!",
     "backCosmetic": "Спина",
     "gift": "Подарунок",
@@ -283,6 +286,7 @@
     "buyForYourself": "Придбати для себе",
     "sendGiftInstead": "Надіслати подарунок",
     "superRank": "Привілегія",
+    "logInToGetHyperRank": "Увійдіть, щоб отримати HyperRank",
     "logInToGetSuperRank": "Увійдіть задля Привілегії",
     "scrollScreen": "Гортання Екрану",
     "enterBloxd": "Зайти у гру",
@@ -328,6 +332,12 @@
     "unlink": "Відв'язати",
     "legacyLoginOptions": "Затарілий Логін",
     "legacyLoginOptionsInfo": "Існують старі способи логіну які лише існують через то що bloxd був в CrazyGames перед доступом до їхньої систему логіну."
+  },
+  "purchaseProtection": {
+    "title": "Збережіть ваше придбання на акаунті Bloxd",
+    "titlePlural": "Збережіть ваші придбання на акаунті Bloxd",
+    "decline": "Я все ще не бажаю входити",
+    "titleRecovered": "З поверненням, {{name}}!"
   },
   "loadingPage": {
     "findingLobby": "Знаходження лоббі",
@@ -415,7 +425,8 @@
     "firstBasePlacedGivenProtector": "Вам дали протектор, щоб захистити вашу базу від інших гравців",
     "useFirecrackersAsGliderFuel": "Якщо ви тицьнете Дельтапланом з Феєрверками у інвентарі, ви злетите у небо.",
     "chunksResetOverTimeTip": "Чанки, яких давно не бачили, будуть скидуватися",
-    "watchAdToGetRestedPerk": "Подивіться Рекламу Щоб Відпочинути"
+    "watchAdToGetRestedPerk": "Подивіться Рекламу Щоб Відпочинути",
+    "dayNight": "День і ніч"
   },
   "homeCommand": {
     "teleportToAHome": "Телепорт додому",
@@ -1980,7 +1991,11 @@
     "saladDescription": "Корисний свіжий салат",
     "sushi": "Суші",
     "vegetableSoup": "Суп з овочів",
-    "vegetableSoupDescription": "Тепла миска овочевого супу"
+    "vegetableSoupDescription": "Тепла миска овочевого супу",
+    "policeCar": "Поліцейське авто",
+    "truck": "Вантажівка",
+    "monsterTruck": "Монстр-трак",
+    "motorcycle": "Мотоцикл"
   },
   "game": {
     "survival": "Виживання",
@@ -2061,7 +2076,11 @@
     "bridgeFight": "Битва Мостів",
     "bedFight": "Ліжкова битва",
     "bedwars4v4": "4на4",
-    "bedwars4v4Description": "Рейтингова PvP-гра у форматі Bedwars, де команди з чотирьох гравців б'ються на летючих островах. Обороняйте ліжко, та знищте ліжка суперників задля перемоги."
+    "bedwars4v4Description": "Рейтингова PvP-гра у форматі Bedwars, де команди з чотирьох гравців б'ються на летючих островах. Обороняйте ліжко, та знищте ліжка суперників задля перемоги.",
+    "frontline": "Фронт",
+    "secretSanta": "Таємний Санта",
+    "secretSantaDescription": "Загубіться у натовпі Різдвяного ярмарку. Всі замаскувалися: знайдіть серед натовпу отримувача вашого подарунка, та передайте їм його до того, як вас знайде ваш Таємний Санта ! 🎁",
+    "ninetyNineNightsEscapeTheForest": "Втеча з лісу"
   },
   "skywarsGame": {
     "archer": "Стрілець",
@@ -2144,7 +2163,7 @@
     "luckyPickDescription": "{{number}}% шанс отримати додаткову руду під час видобутку",
     "bakerDescription": "{{number}}% шанс отримати хліб після кожного вбивства",
     "robberyDescription": "{{number}}% шанс змусити гравця впустити предмет, який він тримає, коли ви вдарите його кулаком",
-    "frostDescription": "{{number}}% шанс сповільнити гравця, коли ви влучите в нього стрілою",
+    "frostDescription": "Сповільнює гравця на {{number}} секунди, коли ви влучите в нього стрілою",
     "infernoDescription": "{{number}}% шанс отримати вогняну кулю після кожного вбивства",
     "winMessage": "Ви виграли!!! +20 ЗОЛОТА!!",
     "otherPlayerWinMessage": "{{name}} вигравав!!!",
@@ -2314,6 +2333,8 @@
     "phasePlenty": "Багато",
     "phaseDesolation": "Десоляція",
     "phaseMoon": "Місяць",
+    "phaseCanyon": "Каньйон",
+    "phaseAbyss": "Безодня",
     "cannotChangePhase": "Неможна змінити фазу перед тим як ви відкриєте всі фази",
     "changedPhase": "Змінити фазу!",
     "locked": "Заблоковано",
@@ -2427,6 +2448,12 @@
     "inventoryFullPurchase": "Інвентар повний, не можна купити! Монети повернуті",
     "newPhaseHostileMobs": "Ця фаза містить агресивних мобів, увімкни їх у магазині!",
     "islandSettings": "Налаштування острова",
+    "role_visitor": "Відвідувач",
+    "role_miner": "Шахтар",
+    "role_builder": "Будівельник",
+    "addMiner": "Додати шахтаря",
+    "addBuilder": "Додати будівельника",
+    "removeRole": "Прибрати роль",
     "ftueStage6Heading": "МОБИ",
     "quest_defeatHostileMobs": "Вбивай ворожих моби",
     "spencerDialogue3_1_1": "Я всюда кольори бачу.",
@@ -2769,7 +2796,7 @@
     "winsAsMurderer": "Перемог за вбивцю",
     "needMoreThanOnePlayer": "Треба більше ніж одного гравця щоб почати гру",
     "startingGame": "Гра починається",
-    "killedMurdererText": "{{murderName}} був вбивцею!\n({{murderKills}} вбивств)\n{{murderKiller}} вбив вбивцю!",
+    "killedMurdererText": "{{murdererName}} був вбивцею!\n({{murdererKills}} вбивств)\n{{murdererKiller}} вбив вбивцю!",
     "gunHasBeenPickedUp": "Хтось підібрав пістолет",
     "weaponGivenToMurderer": "Зброю отримано! Вбий всіз невинних!",
     "weaponGivenToDetective": "Пістолет отриманий! В нього є перезарядка 5 секунд. Вистріли вбивцю щоб виграти, але помри якщо вб'єш невинного.",
@@ -3005,7 +3032,8 @@
     "disableSpawnProtection": "Вимкнути захист спавну",
     "disableSpawnProtectionDescription": "Вимикає захист спавну у світі, дозволюючи гравцям будувати та битися навколо спавну.",
     "enableChunkResetting": "Ввімкнути скидування чанків",
-    "enableChunkResettingDescription": "Чанки, яких давно не бачили, будуть скинуті назад до натуральної генерації світу"
+    "enableChunkResettingDescription": "Чанки, яких давно не бачили, будуть скинуті назад до натуральної генерації світу",
+    "hideLobbyCode": "Сховати код"
   },
   "customLobby": {
     "visibility": "Видимість",
@@ -3021,7 +3049,8 @@
     "selectWorldSchematic": "Виберіть схему для використування в створені вашого Світу.",
     "selectCustomLobbySchematics": "Виберіть до {{schematicLimit}} схем. Вони будуть використані замість мап за замовчуванням.",
     "addToFavourites": "Додати користувацьке лобі до улюблених",
-    "removeFromFavourites": "Видалити користувацьке лобі з улюблених"
+    "removeFromFavourites": "Видалити користувацьке лобі з улюблених",
+    "reportLobby": "Поскаржитися на кор. лобі"
   },
   "customLobbyBlock": {
     "classicLobbySpawn": "Лобі спавн",
@@ -3217,7 +3246,8 @@
     "restedHasteDescription": "+30% до швидкості ламання блоків на {{time}} хвилин",
     "restedSpeedDescription": "+15% до швидкості на {{time}} хвилин",
     "restedFarmingYieldDescription": "15% шанс отримати +1 до врожайності {{time}} хвилин",
-    "restedAuraDescription": "+30% до кількості заробленного Досвіду на {{time}} хвилин"
+    "restedAuraDescription": "+30% до кількості заробленного Досвіду на {{time}} хвилин",
+    "combo": "Комбо"
   },
   "ironChest": {
     "thievesCannotOpen": "Грабіжники не можуть відкривати залізні скрині!",
@@ -3352,22 +3382,64 @@
     "youSurvivedNights": "Ви вижили {{numNightsSurvived}} ночей",
     "newHighScore": "{{emoji}}Новий рекорд!{{emoji}}",
     "previousHighScore": "Старий Рекорд:",
+    "playerIsDown": "{{playerName}} поранено",
+    "playerIsDownAndRequestingHelp": "{{playerName}} поранено, потребує допомоги",
+    "throwYourRevivePotion": "Киньте у нього зілля відродження!",
     "playerDied": "{{playerName}} вмер",
+    "playerDiedButBeingRespawned": "{{playerName}} помер, але відроджується завдяки капсулі відродження!",
+    "youAreDown": "Вас поранено",
+    "anAllyCanReviveYou": "Союзник може вас відродити",
+    "fireplaceLevel": "Рівень {{level}}",
+    "crafting": "{{emoji}}Майстрування",
+    "fuel": "Паливо",
+    "nameTagNightsSurvivedPlural": "{{emoji}}{{highScore}} Ночей пережито",
     "findTheLostKids": "Шукай загубленій дітей",
+    "questComplete": "Квест виконано!",
+    "newRecipes": "{{emoji}}НОВІ РЕЦЕПТИ{{emoji}}",
+    "final": "(Фінал)",
+    "fireplace": "{{emoji}}Вогнище",
+    "newCraftingRecipes": "{{emoji}}Нові рецепти для крафту",
+    "unlockedFireplace": "{{emoji}}Відкрито вогнище",
+    "pickUpReward": "Заберіть винагороду",
+    "takeToFireplace": "Віднесіть до {{emoji}}",
     "youSurvivedTheNight": "Ти пережив ніч",
     "youSurvived99Nights": "{{emoji}} Ти пережив 99 ночей... {{emoji}}",
     "howMuchLongerCanYouSurvive": "Як довго ще можна вижити?",
+    "playerBeatPreviousHighScore": "{{playerName}} щойно подолав свій попередній рекорд!",
+    "hordeWillAttackTonight": "{{emoji}} Орда нападе цієї ночі {{emoji}}",
     "monsterHasWokenUp": "Монстр прокинувся",
+    "itWillAttackTonight": "Воно нападе цієї ночі",
+    "nightApproaches": "{{emoji}} Ніч наступає {{emoji}}",
+    "surviveTheNight": "Переживіть ніч",
+    "youAreBeingHunted": "За вами полюють",
+    "surviveTheHordeAttack": "Переживіть атаку орди",
+    "found": "Знайдено",
     "lost": "Загублений",
+    "saved": "Врятовано",
+    "kidHasBeenFound": "{{kidName}} було знайдено!",
+    "kidHasBeenSentHome": "{{kidName}} було відправлено додому!",
+    "kidFound": "{{kidName}} знайдено!",
     "day": "День {{day}}",
+    "infernoMode": "{{emoji}} РЕЖИМ ІНФЕРНО",
     "infernoStartsIn": "ПОЧИНАЄТЬСЯ В {{time}}",
+    "traverArrives": "ТОРГОВЕЦЬ ПРИБУВАЄ",
+    "waitForArrival": "Очікуйте прибуття:",
+    "trader": "ТОРГОВЕЦЬ",
+    "quests": "КВЕСТИ",
     "theyHaveGift": "{{emoji}} Вони для тебе мають подорунок",
     "wizardAppeared": "{{emoji}} Чаклун Меврік з'явився! {{emoji}}",
+    "heHasQuest": "Він має для вас квест",
+    "enemiesRemaining": "ВОРОГІВ ЗАЛИШИЛОСЯ",
     "radarSearching": "Шукає!",
     "wizardDialogue1a": "Вітання, друже.",
+    "wizardDialogue1g": "Я відмітив для тебе локацію.",
     "wizardDialogue3a": "Швідко!",
+    "repaired": "Полагоджено! +{{num}}",
     "campTile": "Табір",
+    "fortressTile": "Фортеця",
     "graveyardTile": "Цвинтар",
+    "largeMineTile": "Велика шахта",
+    "smallMineTile": "Мала шахта",
     "surviveNights": "Виживіть {{numNightsToSurvive}} ночей",
     "inventoryFull": "Інвентар повний",
     "bringMe": "Принеси мені {{amount}}",
@@ -3392,11 +3464,34 @@
   "smpGame": {
     "marketErrorListingMaxQuantity1": "Не можна продати ",
     "marketSuccessfullyListed2": " за ",
+    "sellCategoryTitle": "Миттєвий продаж",
+    "ordersCategoryTitle": "Замовлення",
+    "ordersMyOrdersCategoryTitle": "Мої замовлення",
     "ordersErrorInsufficientFunds1": "Тобі потрібно ",
+    "ordersSuccessfullyCollected": "Зібрано ",
     "ordersSuccessfullyCancelled2": " золото"
   },
   "codeEditor": {
     "moreInfo": "Більше інформації"
+  },
+  "customTexturePack": {
+    "checkFailed": "Текстур пак гри не вдалося завантажити."
+  },
+  "studio": {
+    "backToStudio": "Назад до студії"
+  },
+  "notifications": {
+    "rankTimePurchasedStatus": "{{days}} днів додано"
+  },
+  "frontlineRoundEnd": {
+    "victory": "Перемога",
+    "defeat": "Поразка",
+    "draw": "Нічия",
+    "comeback": "Камбек",
+    "second": "2-й",
+    "third": "3-й",
+    "nextFront": "Наступний фронт: {{map}} за {{seconds}}",
+    "damage": "{{name}} надав {{count}} шкоди цього раунду!"
   },
   "aiHelperRefusal": {
     "questionFlagged": "Я не можу з цим допомогти, бо це позначено як: {{categories}}.",

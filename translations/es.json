@@ -2167,7 +2167,8 @@
     "clutchDescription": "Escoge tus armas, compra mejoras, y supera a tus oponentes en combate acelerado de tiro.",
     "survivalGuns": "Supervivencia con Armas",
     "survivalFactory": "Construir una Fábrica",
-    "survivalFactoryPersistentVariation": "Persistente"
+    "survivalFactoryPersistentVariation": "Persistente",
+    "ninetyNineNightsEscapeTheForest": "Fuga del Bosque"
   },
   "skywarsGame": {
     "archer": "Arquero",
@@ -2250,7 +2251,7 @@
     "luckyPickDescription": "{{number}}% de probabilidad de obtener un mineral extra al minar",
     "bakerDescription": "{{number}}% de probabilidad de obtener pan después de cada baja",
     "robberyDescription": "{{number}}% de probabilidad de hacer que un jugador suelte su objeto cuando le golpeas con el puño",
-    "frostDescription": "{{number}}% de probabilidad de ralentizar a un jugador cuando lo golpeas con una flecha",
+    "frostDescription": "Ralentiza a un jugador durante {{number}} segundos cuando lo golpeas con una flecha",
     "infernoDescription": "{{number}}% de probabilidad de obtener una bola de fuego después de cada baja",
     "winMessage": "¡¡¡HAS GANADO!!! ¡¡+20 DE ORO!!",
     "otherPlayerWinMessage": "¡¡¡{{name}} GANO!!!",
@@ -3011,7 +3012,7 @@
     "winsAsMurderer": "Ganaste como Asesino",
     "needMoreThanOnePlayer": "Nesesitas más de un jugador para comenzar el juego",
     "startingGame": "Comenzando...",
-    "killedMurdererText": "¡{{murdererName}} fue el asesino! ({{murdererKills}} asesinatos)\n{{murderer¡Killer}} mató al asesino!",
+    "killedMurdererText": "¡{{murdererName}} fue el asesino! ({{murdererKills}} asesinatos)\n¡{{murdererKiller}} mató al asesino!",
     "gunHasBeenPickedUp": "¡El arma fue recojida!",
     "weaponGivenToMurderer": "¡Ya tienes el arma! ¡Mata a Todos los jugadores!",
     "weaponGivenToDetective": "¡Ya tienes el arma! Tienes 5 segundos de recarga despues de cada tiro.\nDispara al asesino para ganar, pero mueres si matas a un inocente.",

@@ -2086,9 +2086,14 @@
     "pipeDescription": "Permet de transporter des objets entre les machines et les coffres. Utilisez les Tuyaux d'Extraction pour récupérer le contenu des coffres.",
     "extractorPipe": "Tuyau d'Extraction",
     "extractorPipeDescription": "Placez-le à côté d'un coffre pour faire passer les items dans les tuyaux connectés.",
+    "splitterPipe": "Tuyau de séparation",
+    "filterPipe": "Tuyau de Filtrage",
+    "filterPipeDescription": "Hub avec un bras d'entrée et cinq bras de sortie codés par couleur. Clique droit pour choisir quel objet sort de chaque sortie.",
     "solarPanel": "Panneau Solaire",
+    "solarPanelDescription": "Un panneau photovoltaïque 2x2. Branche des fils sur ses côtés pour alimenter des machines.",
     "wire": "Fil",
     "wireDescription": "Permet de relier des panneaux solaires à des Auto Mineurs pour transporter l'énergie.",
+    "mergerPipe": "Tuyau de fusion",
     "autoHarvester": "Récolteuse Automatique",
     "autoHarvesterDescription": "Récolte et replante automatiquement les cultures dans un rayon de 2 blocs. Fonctionne au charbon, ou gratuitement grâce à un Panneau Solaire connecté à un câble. Clic droit pour déposer du charbon. Les récoltes sont évacuées par un tuyau.",
     "redKart": "Kart Rouge",
@@ -2188,7 +2193,8 @@
     "survivalFactory": "Construis une Usine",
     "survivalFactoryDescription": "Automatisez votre usine 🏭 pour construire une fusée le plus rapidement possible ! 🚀",
     "survivalDayNight": "Survie Jour et Nuit",
-    "survivalDayNightDescription": "Battez vous pour votre survie au rythme du cycle jour-nuit. Utilisez des torches pour protéger votre base des monstres qui rôdent la nuit."
+    "survivalDayNightDescription": "Battez vous pour votre survie au rythme du cycle jour-nuit. Utilisez des torches pour protéger votre base des monstres qui rôdent la nuit.",
+    "survivalFactoryPersistentVariation": "persistant"
   },
   "skywarsGame": {
     "archer": "Archer",
@@ -2271,7 +2277,7 @@
     "luckyPickDescription": "{{number}}% de chance d'obtenir un minerai supplémentaire lors de l'exploitation minière",
     "bakerDescription": "{{number}}% de chance d'obtenir du pain après chaque élimination",
     "robberyDescription": "{{number}}% de chance de faire lâcher à un joueur l'objet qu'il tient lorsqu'on le frappe avec son poing",
-    "frostDescription": "{{number}}% de chance de ralentir un joueur lorsque vous le frappez avec une flèche",
+    "frostDescription": "Ralentit un joueur pendant {{number}} secondes lorsque vous le frappez avec une flèche",
     "infernoDescription": "{{number}}% de chance d'obtenir une boule de feu après chaque élimination",
     "winMessage": "VOUS AVEZ GAGNÉ !!! +20 OR !!",
     "otherPlayerWinMessage": "{{name}} A GAGNÉ !!!",
@@ -3271,7 +3277,8 @@
     "mustContainSpawnBlock": "Le schéma doit contenir un bloc d'apparition pour être publié en tant que jeu",
     "fileTooBig": "Fichier trop volumineux (Max {{maxSizeKb}}Ko)",
     "upload": "Charger",
-    "editSourceWorld": "Modifier le Monde Source"
+    "editSourceWorld": "Modifier le Monde Source",
+    "pluginsSection": "Plugins"
   },
   "classic": {
     "defaultGamemode": "Mode de Jeu Défaut",
@@ -3308,7 +3315,18 @@
     "enableSurvivalGuns": "Activer Survie Armes à Feu",
     "enableSurvivalGunsDescription": "Permet de fabriquer et d'utiliser des armes à feu. Les mobs et les animaux de compagnie seront également équipés d'armes à feu.",
     "enableSpawnProtection": "Activer la Protection de la Zone de Réapparition",
-    "enableSpawnProtectionDescription": "Empêche la construction et les combats PvP dans la zone d'apparition, assurant la sécurité des nouveaux joueurs."
+    "enableSpawnProtectionDescription": "Empêche la construction et les combats PvP dans la zone d'apparition, assurant la sécurité des nouveaux joueurs.",
+    "enableDayNight": "Activer Jour & Nuit",
+    "enableFallDamage": "Activer les dégâts de chute",
+    "enableFallDamageDescription": "Les joueurs subissent des dégâts lorsqu'ils tombent de grandes hauteurs.",
+    "dayNightPauseCycle": "Pause du cycle",
+    "dayNightPauseCycleDescription": "Gèle le cycle jour/nuit à l'heure actuelle jusqu'à ce qu'il reprenne.",
+    "dayNightResumeCycle": "Reprendre le cycle",
+    "dayNightResumeCycleDescription": "Reprends le cycle jour/nuit à partir du temps gelé actuel.",
+    "dayNightSetTime": "Régler l'heure",
+    "dayNightSetTimeDescription": "Passer le cycle jour/nuit à un moment de la journée.",
+    "dayNightLeaderboard": "Classement des jours",
+    "dayNightTimeDisplay": "Affichage de l'heure"
   },
   "customLobby": {
     "visibility": "Visibilité",
@@ -4099,13 +4117,27 @@
     "ftueCraftExtractor": "Fabriquez un Tuyau d'Extraction",
     "ftueCraftCrafter": "Fabriquez un Auto Constructeur",
     "ftueChestToCrafter": "Connectez un coffre à un Auto Constructeur via un Tuyau d'Extraction",
-    "leaderboardRocketsLaunched": "Fusées lancées"
+    "howToWinPersistent": "Lance des fusées pour monter dans le classement !",
+    "leaderboardRocketsLaunched": "Fusées lancées",
+    "congratsTitlePersistent": "Fusée terminée ! 🚀",
+    "launchBroadcastPersistent": "{{name}} a terminé une fusée ! 🚀",
+    "moonShopEscapeHint": "Pas de fusée ? Ouvre le magasin pour rentrer chez toi."
   },
   "customTexturePack": {
+    "customTexturePack": "Custom Pack de Texture",
+    "downloadTitle": "Téléchargez un Pack de Texture Custom",
+    "authorWarning": "Ce pack de texture peut potentiellement contenir du contenu inapproprié. Attention.",
+    "existingPackSaved": "Votre pack de textures existant sera sauvegardé.",
+    "applyAndReload": "Appliquer et recharger",
     "skip": "Passer",
     "downloading": "Téléchargement...",
     "errorTitle": "Quelque chose s'est mal passé",
     "refreshPage": "Actualiser la Page"
+  },
+  "mobilePushNotifications": {
+    "optInTitle": "Activez les notifications ?",
+    "optInConfirm": "Oui, notifiez moi",
+    "optInCancel": "Pas maintenant"
   },
   "aiHelperRefusal": {
     "questionFlagged": "Je ne peux pas vous aider avec ça, car cela a été signalé pour : {{categories}}.",

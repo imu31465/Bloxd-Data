@@ -1328,7 +1328,7 @@
     "luckyPickDescription": "Probabilidade de {{number}}% de obter um minério extra ao quebrar um minério",
     "bakerDescription": "Probabilidade de {{number}}% de receber pão ao matar um jogador",
     "robberyDescription": "Probabilidade de {{number}}% de ao bater num jogador com os punhos roubar o item que ele tem na mão no momento",
-    "frostDescription": "Probabilidade de {{number}}% de um jogador ganhar lentidão quando atingido por uma flecha disparada por ti",
+    "frostDescription": "Deixa um jogador lento durante {{number}} segundos quando atingido por uma flecha disparada por ti",
     "infernoDescription": "Probabilidade de {{number}}% de obter uma bola de fogo ao matar um jogador",
     "winMessage": "VOCÊ VENCEU!!! +20 OURO!!",
     "otherPlayerWinMessage": "{{name}} VENCEU!!!",

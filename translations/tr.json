@@ -87,7 +87,8 @@
     "stealingNotAgainstRules": "Çalmak/dolandırmak/Yapı bozmak kurallara aykırı değildir. Oyunculara güvenmiyorsanız, eşya veya basenize erişim vermeyiniz. Basenizi/sandığınızı Koruma Bloğu kullanarak istenmeyen ziyaretçilerden koruyabilirsiniz.",
     "reportUsingChat": "Oyuncunun sohbetle ilgili ihlallerini bildirmek için lütfen sohbetteki ihlal içeren mesaja tıklayın ve bu şekilde bildirin.",
     "describeSituationHere": "İhlal ile ilgili bildiriminizi buradan açıklayınız...",
-    "rewardedCountdownTitle": "Ödül ... saniye içinde alınacak"
+    "rewardedCountdownTitle": "Ödül ... saniye içinde alınacak",
+    "back": "Geri"
   },
   "settingsMenu": {
     "language": "Dil",
@@ -2121,7 +2122,7 @@
     "luckyPickDescription": "{{number}}% madencilik yaparken fazladan cevher alma şansı",
     "bakerDescription": "{{number}}% her öldürmeden sonra ekmek alma şansı",
     "robberyDescription": "{{number}}% bir oyuncunun elinde tuttuğu eşyayı yumruğunuzla vurduğunuzda düşürme şansı",
-    "frostDescription": "{{number}}% bir oyuncuyu okla vurduğunuzda yavaşlatma şansı",
+    "frostDescription": "Bir oyuncuyu okla vurduğunuzda onu {{number}} saniye yavaşlatır",
     "infernoDescription": "{{number}}% her öldürmeden sonra ateş topu alma şansı",
     "winMessage": "KAZANDIN!!! +20 Altın!!",
     "otherPlayerWinMessage": "{{name}} KAZANDI!!!",
