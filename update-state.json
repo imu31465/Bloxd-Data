@@ -1,9 +1,9 @@
 {
   "assetsVersion": 1,
   "lastBundle": {
-    "file": "/static/js/damc28.main.c01b215b.js",
-    "url": "https://bloxd.io/static/js/damc28.main.c01b215b.js",
-    "sha256": "2ecc77c50be37d1fa4d21fde591a57960c5816ae1daff043923b4f7fd827673e"
+    "file": "/static/js/sc9uua.main.5741bbec.js",
+    "url": "https://bloxd.io/static/js/sc9uua.main.5741bbec.js",
+    "sha256": "d802a4fb7ef4082f561b103ba866608d34562fde1a38f319b4e09db95b050610"
   },
   "lastDiff": {
     "firstRun": false,
@@ -14,7 +14,7 @@
     "idChanged": 0,
     "entryFilesChanged": 14758
   },
-  "lastRunAt": "2026-12-30T08:20:41.620Z",
+  "lastRunAt": "2026-12-30T11:49:41.210Z",
   "assetsPending": true,
   "assetFailures": [
     {
