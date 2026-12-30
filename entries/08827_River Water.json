@@ -3,7 +3,7 @@
   "name": "River Water",
   "kind": "block",
   "displayName": {
-    "key": "item:nw",
+    "key": "item:ox",
     "unresolved": true
   },
   "textureInfo": [
@@ -23,7 +23,7 @@
       "rot": null,
       "open": null,
       "halfblockPlacement": null,
-      "iK": null,
+      "xw": null,
       "treeBase": null,
       "treeCanopy": null,
       "books": null,
