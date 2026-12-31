@@ -12,14 +12,7 @@
     "added": 0,
     "removed": 0,
     "idChanged": 0,
-    "entryFilesChanged": 14758
+    "entryFilesChanged": 0
   },
-  "lastRunAt": "2026-12-31T16:00:46.156Z",
-  "assetsPending": true,
-  "assetFailures": [
-    {
-      "category": "site",
-      "error": "failed"
-    }
-  ]
+  "lastRunAt": "2026-12-31T18:09:43.677Z"
 }
