@@ -1,10 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:33:22.317Z",
+  "updatedAt": "2026-12-31T16:01:02.452Z",
   "categories": {
     "media": {
       "files": 3685,
-      "unchanged": true
+      "unchanged": false,
+      "downloadedLastRun": 10,
+      "prunedLastRun": 10
     },
     "models": {
       "files": 1675,
@@ -16,8 +18,7 @@
     },
     "translations": {
       "files": 19,
-      "unchanged": false,
-      "downloadedLastRun": 19
+      "unchanged": true
     },
     "site": {
       "files": 1641,
