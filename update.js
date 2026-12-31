@@ -2094,17 +2094,26 @@ function collectSiteAssets(sources, cosmetics, presets) {
   return cat;
 }
 
-// Fetch one binary with a single retry. 404 -> {missing}, other failures -> {error}.
+// Fetch one binary. 404 -> {missing}, other failures -> {error}.
+// 429 (CDN rate limit) gets a dedicated exponential backoff so a burst-limited
+// run can still complete instead of looping assetsPending across runs.
 async function fetchAsset(url) {
-  for (let attempt = 0; attempt < 2; attempt++) {
+  let delay = 800;
+  for (let attempt = 0; attempt < 6; attempt++) {
     try {
       const res = await rawFetch(url, { headers: HEADERS, redirect: 'follow' });
       if (res.status === 404) return { missing: true };
+      if (res.status === 429 && attempt < 5) {
+        const wait = Math.min(30000, 2000 * 2 ** attempt); // 2s, 4s, 8s, 16s, 30s
+        await new Promise((r) => setTimeout(r, wait));
+        continue;
+      }
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return { buf: Buffer.from(await res.arrayBuffer()) };
     } catch (e) {
-      if (attempt === 1) return { error: String(e.message || e) };
-      await new Promise((r) => setTimeout(r, 400));
+      if (attempt === 5) return { error: String(e.message || e) };
+      await new Promise((r) => setTimeout(r, delay));
+      delay = Math.min(10000, delay * 2);
     }
   }
   return { error: 'unreachable' };
