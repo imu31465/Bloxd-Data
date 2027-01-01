@@ -1,9 +1,9 @@
 {
   "assetsVersion": 1,
   "lastBundle": {
-    "file": "/static/js/emduab.main.0f45d2ca.js",
-    "url": "https://bloxd.io/static/js/emduab.main.0f45d2ca.js",
-    "sha256": "abd2052cd17bc10b7856abb9edf9c8273a56d63238a48a78a51e443b489306ab"
+    "file": "/static/js/uvb2m.main.710711b0.js",
+    "url": "https://bloxd.io/static/js/uvb2m.main.710711b0.js",
+    "sha256": "08513d7548193948d67207a0fbcd14d9ae618216921698c189aa637a52025f80"
   },
   "lastDiff": {
     "firstRun": false,
@@ -12,7 +12,7 @@
     "added": 0,
     "removed": 0,
     "idChanged": 0,
-    "entryFilesChanged": 0
+    "entryFilesChanged": 14758
   },
-  "lastRunAt": "2026-12-31T18:09:43.677Z"
+  "lastRunAt": "2027-01-01T19:46:49.725Z"
 }
